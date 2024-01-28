@@ -14,3 +14,7 @@ Welcome to the machines wiki!
 [[MODEMs]]
 
 [[MCU Boards]]
+
+[[Power Supplies]]
+
+[[Motherboards]]
