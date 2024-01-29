@@ -1,1 +1,2 @@
+* [RS9113 WiSeConnect Software Programming Reference Manual](https://www.silabs.com/documents/login/reference-manuals/RS9113-WiseConnect-Software-PRM.pdf) [Bootloader](https://www.silabs.com/documents/login/reference-manuals/RS9113-WiseConnect-Software-PRM.pdf#page=31)
 * [RS9113 WiSeConnect Bluetooth Low Energy Software Programming Reference Manual](https://www.silabs.com/documents/login/reference-manuals/RS9113-WiseConnect-BLE-Software-PRM-API-Guide.pdf)
