@@ -8,6 +8,7 @@
 ||SAM51 Thing Plus|SAM51|||
 |2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 ||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
+|2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 ||[ESP-WROVER-KIT](https://github.com/espressif/esp-idf/blob/release/v4.1/docs/en/hw-reference/modules-and-boards.rst)|[ESP32-WROVER-B](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf)||
 ||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4|
 ||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4|
