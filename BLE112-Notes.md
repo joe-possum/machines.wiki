@@ -7,4 +7,4 @@
 * [Bluetooth Low Energy Profile Toolkit Developer Guide](https://www.silabs.com/documents/public/user-guides/ug211-bt-low-energy-profile-toolkit.pdf)
 * [BlueGiga Bluetooth Smart Software V.1.6 API Documentation](https://www.silabs.com/documents/public/reference-manuals/Bluetooth_Smart_Software-BLE-1.6-API-RM.pdf)
 
-BLE112 module contains
+BLE112 module contains Texas Instruments [CC2540](https://www.ti.com/lit/ds/symlink/cc2540.pdf): 8051 with 128/256k flash/8k RAM.
