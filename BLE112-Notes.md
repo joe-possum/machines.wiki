@@ -1,7 +1,7 @@
 * [BLE112 Data Sheet](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)
 * [BLE112 DK Data Sheet](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)
 
-* [BLEGUI Application Uer Guide](https://www.silabs.com/documents/public/user-guides/UG208-BLEGUI-Application-User-Guide.pdf)
+* [BLEGUI Application User Guide](https://www.silabs.com/documents/public/user-guides/UG208-BLEGUI-Application-User-Guide.pdf)
 * [BGSCRIPT Scripting Language Developer Guide](https://www.silabs.com/documents/public/user-guides/ug209-bgscript-scripting-language.pdf)
 * [Bluetooth Low Energy Module Configuration Guide](https://www.silabs.com/documents/public/user-guides/UG210-Bluetooth-LE-Module-Configuration-Guide.pdf)
 * [Bluetooth Low Energy Profile Toolkit Developer Guide](https://www.silabs.com/documents/public/user-guides/ug211-bt-low-energy-profile-toolkit.pdf)
