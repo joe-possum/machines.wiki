@@ -9,10 +9,10 @@
 |2013.01.01|Nordic|nRF51|[nRF51 Series Reference Manual](https://infocenter.nordicsemi.com/pdf/nRF51_RM_v1.1.pdf)
 |2015.01.01|Nordic|nRF51802|[nRF51802 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51802_PS_v1.2.pdf)|
 |2015.11.01|Nordic|nRF51824|[nRF51824 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51824_PS_v1.0.pdf)|
-|2018.01.22|Nordic|nRF91|[Nordic nRF91 low power cellular IoT ‘sneak peek’ – cellular made easy, cellular for everything else](https://www.nordicsemi.com/Nordic-news/2018/01/Nordics-nRF91-Series)
 |2016.02.01|Nordic|nRF52832|[nRF52832 Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52832_PS_v1.4.pdf)|
 |2016.12.01|Nordic|nRF52840|[nRF52840 Objective Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52840_OPS_v0.5.pdf)|
 |2017.09.01|Nordic|nRF52810|[nRF52810 Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52810_PS_v1.5.pdf)|
+|2018.01.22|Nordic|nRF91|[Nordic nRF91 low power cellular IoT ‘sneak peek’ – cellular made easy, cellular for everything else](https://www.nordicsemi.com/Nordic-news/2018/01/Nordics-nRF91-Series)
 |2019.02.01|Nordic|nRF52811|[nRF52811 Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52811_PS_v1.2.pdf)
 |2019.02.26|Nordic|nRF52811|[Nordic introduces nRF52811 SoC supporting Bluetooth 5.1 Direction Finding and other protocols for home and industry applications requiring broad connectivity options](https://www.nordicsemi.com/Nordic-news/2019/02/Nordic-introduces-nRF52811-SoC-supporting-Bluetooth-5-1-Direction-Finding)|
 |2019.08.01|Nordic|nRF52805|[nRF52805 Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52805_PS_v1.4.pdf)
