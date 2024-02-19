@@ -9,7 +9,8 @@
 |2012.12.01|Nordic|nRF51422|[nRF51422 Multiprotocol ANT™/Bluetooth® low energy System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51422_PS_v3.3.pdf)|
 |2013.01.01|Nordic|nRF51|[nRF51 Series Reference Manual](https://infocenter.nordicsemi.com/pdf/nRF51_RM_v1.1.pdf)|
 |2013.02.05|Redpine|RS9113|[Redpine Signals Introduces First Wireless M2M Combo Chip for The Internet of Things](https://www.prnewswire.com/news-releases/redpine-signals-introduces-first-wireless-m2m-combo-chip-for-the-internet-of-things-189806371.html)|
-|2014.08.29|ACKme|AMW00x|[Embedded Wi-Fi, the Easy Solution - Presented by ACKme Networks](https://www.youtube.com/watch?v=ZZN8OPoyRHQ)|
+|2014.05.30|Bluegiga|BLE121LR|[BLUEGIGA - BLE121LR Long Range BLE Discussion](https://www.youtube.com/watch?v=vTrGoR1sRYk)(youtube)|
+|2014.08.29|ACKme|AMW00x|[Embedded Wi-Fi, the Easy Solution - Presented by ACKme Networks](https://www.youtube.com/watch?v=ZZN8OPoyRHQ)(youtube)|
 |2014.11.10|ACKme|AMS00x|[AMS001 / AMS002 Data Sheet](https://resources.zentri.com/documentation/datasheets/ADS-MS00x-107R-TruConnect.pdf)|
 |2015.01.01|Nordic|nRF51802|[nRF51802 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51802_PS_v1.2.pdf)|
 |2015.11.01|Nordic|nRF51824|[nRF51824 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51824_PS_v1.0.pdf)|
