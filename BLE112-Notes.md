@@ -8,3 +8,5 @@
 * [BlueGiga Bluetooth Smart Software V.1.6 API Documentation](https://www.silabs.com/documents/public/reference-manuals/Bluetooth_Smart_Software-BLE-1.6-API-RM.pdf)
 
 BLE112 module contains Texas Instruments [CC2540](https://www.ti.com/lit/ds/symlink/cc2540.pdf): 8051 with 128/256k flash/8k RAM.
+
+* [HOW-TO: Update the firmware on the BLED112 dongle using USB DFU](https://community.silabs.com/s/article/x-how-to-update-the-firmware-on-the-bled112-dongle-using-usb-dfu?language=en_US)
