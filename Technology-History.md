@@ -6,7 +6,9 @@
 |2011.06.29|Nordic|nRF2460|[New Nordic nRF2460 Audio Streamer IC Delivers Unique Class-Leading Cost And Power Optimization For Mono Wireless Audio Applications](https://www.rfglobalnet.com/doc/new-nordic-nrf2460-audio-streamer-ic-delivers-0001)|
 |2012.11.01|Nordic|nRF51822|[nRF51822 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51822_PS_v3.4.pdf)|
 |2012.12.01|Nordic|nRF51422|[nRF51422 Multiprotocol ANT™/Bluetooth® low energy System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51422_PS_v3.3.pdf)|
-|2013.01.01|Nordic|nRF51|[nRF51 Series Reference Manual](https://infocenter.nordicsemi.com/pdf/nRF51_RM_v1.1.pdf)
+|2013.01.01|Nordic|nRF51|[nRF51 Series Reference Manual](https://infocenter.nordicsemi.com/pdf/nRF51_RM_v1.1.pdf)|
+|2014.08.29|ACKme|AMW00x|[Embedded Wi-Fi, the Easy Solution - Presented by ACKme Networks](https://www.youtube.com/watch?v=ZZN8OPoyRHQ)|
+|2014.11.10|ACKme|AMS00x|[AMS001 / AMS002 Data Sheet](https://resources.zentri.com/documentation/datasheets/ADS-MS00x-107R-TruConnect.pdf)|
 |2015.01.01|Nordic|nRF51802|[nRF51802 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51802_PS_v1.2.pdf)|
 |2015.11.01|Nordic|nRF51824|[nRF51824 Multiprotocol Bluetooth® low energy/2.4 GHz RF System on Chip Product Specification](https://infocenter.nordicsemi.com/pdf/nRF51824_PS_v1.0.pdf)|
 |2016.02.01|Nordic|nRF52832|[nRF52832 Product Specification](https://infocenter.nordicsemi.com/pdf/nRF52832_PS_v1.4.pdf)|
