@@ -10,3 +10,4 @@
 BLE112 module contains Texas Instruments [CC2540](https://www.ti.com/lit/ds/symlink/cc2540.pdf): 8051 with 128/256k flash/8k RAM.
 
 * [HOW-TO: Update the firmware on the BLED112 dongle using USB DFU](https://community.silabs.com/s/article/x-how-to-update-the-firmware-on-the-bled112-dongle-using-usb-dfu?language=en_US)
+* [[REFERENCE]: Updating BLE module firmware using OTA DFU](https://community.silabs.com/s/article/x-reference-updating-ble-module-firmware-using-ota-dfu?language=en_US)
