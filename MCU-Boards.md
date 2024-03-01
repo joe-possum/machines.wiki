@@ -10,6 +10,7 @@
 ||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 |2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 ||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4|
+||[ublox ANT-B10-10C](https://content.u-blox.com/sites/default/files/documents/ANT-B10_ProductSummary_UBX-21047856.pdf)|[nRF52833](https://www.nordicsemi.com/Products/nRF52833)||5.4|
 ||[ESP-WROVER-KIT](https://github.com/espressif/esp-idf/blob/release/v4.1/docs/en/hw-reference/modules-and-boards.rst)|[ESP32-WROVER-B](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf)||
 ||[BlueGiga BLE112 Development Kit](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)|[BLE112-A](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)||4.0|[[BLE112 Notes]]|
 ||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4|
