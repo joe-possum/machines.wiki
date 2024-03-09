@@ -1,5 +1,6 @@
 |Date|Tag|Subtag|Article|
 |----|---|------|-------|
+|2004.03.29|Ember|CCL|[Ember buys world-leading 802.15.4 radio technology; targets fast-growing market for 'ZigBee' compliant products](https://www.design-reuse.com/news/7477/ember-buys-802-15-4-radio-technology-targets-fast-market-zigbee-compliant-products.html)|
 |2006.06.01|Nordic|nRF905|[nRF905 Single chip 433/868/915MHz Transceiver](https://infocenter.nordicsemi.com/pdf/nRF9E5_PS_v1.6.pdf)|
 |2006.06.01|Nordic|nRF9E5|[nRF9E5 433/868/915MHz RF Transceiver with Embedded 8051 Compatible Microcontroller and 4 Input, 10 Bit ADC](https://infocenter.nordicsemi.com/pdf/nRF9E5_PS_v1.6.pdf?cp=14_0_0_0)|
 |2010.07.07|Nordic|nRF24AP2|[Nordic Expands nRF24AP2 Family with Single Chip Solution for ANT USB Dongles](https://www.designnews.com/semiconductors-chips/nordic-expands-nrf24ap2-family-with-single-chip-solution-for-ant-usb-dongles)
