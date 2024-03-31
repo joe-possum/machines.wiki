@@ -1,12 +1,15 @@
 |   |Model           |MCU|WiFi|BLE|Links|
 |---|---|---|---|---|---|
+|4x|[Arduino UNO](https://store-usa.arduino.cc/products/arduino-uno-rev3)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||
+||[Arduino Nano](https://store-usa.arduino.cc/products/arduino-nano)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||
+||[Arduino DUE](https://store-usa.arduino.cc/products/arduino-due)|[AT91SAM3X8E](https://www.microchip.com/en-us/product/ATSAM3X8E)|||
+|2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 |4x|[Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/)|RP2040|||
 ||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.3|
 ||RP2040 Thing Plus|RP2040|||
 ||Feather RP2040|RP2040|||
 ||[FeatherS2](https://feathers2.io/)|ESP32 S2|2.4GHz b/g/n||
 ||SAM51 Thing Plus|SAM51|||
-|2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 ||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 |2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
 ||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4|
