@@ -1,20 +1,20 @@
-|   |Model           |MCU|WiFi|BLE|Links|
-|---|---|---|---|---|---|
-|4x|[Arduino UNO](https://store-usa.arduino.cc/products/arduino-uno-rev3)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||
-||[Arduino Nano](https://store-usa.arduino.cc/products/arduino-nano)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||
-||[Arduino DUE](https://store-usa.arduino.cc/products/arduino-due)|[AT91SAM3X8E](https://www.microchip.com/en-us/product/ATSAM3X8E)|||
-|2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
-|4x|[Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/)|RP2040|||
-||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.3|
-||RP2040 Thing Plus|RP2040|||
-||Feather RP2040|RP2040|||
-||[FeatherS2](https://feathers2.io/)|ESP32 S2|2.4GHz b/g/n||
-||SAM51 Thing Plus|SAM51|||
-||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
-|2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|
-||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4|
-||[ublox ANT-B10-10C](https://content.u-blox.com/sites/default/files/documents/ANT-B10_ProductSummary_UBX-21047856.pdf)|[nRF52833](https://www.nordicsemi.com/Products/nRF52833)||5.4|
-||[ESP-WROVER-KIT](https://github.com/espressif/esp-idf/blob/release/v4.1/docs/en/hw-reference/modules-and-boards.rst)|[ESP32-WROVER-B](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf)||
-||[BlueGiga BLE112 Development Kit](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)|[BLE112-A](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)||4.0|[[BLE112 Notes]]|
-||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4|
-||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4|
+|   |Model           |MCU|WiFi|BLE|RAM|Links|
+|---|---|---|---|---|---|---|
+|4x|[Arduino UNO](https://store-usa.arduino.cc/products/arduino-uno-rev3)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||2k|
+||[Arduino Nano](https://store-usa.arduino.cc/products/arduino-nano)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||2k|
+||[Arduino DUE](https://store-usa.arduino.cc/products/arduino-due)|[AT91SAM3X8E](https://www.microchip.com/en-us/product/ATSAM3X8E)|||96k|
+|2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|256k|
+|4x|[Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/)|RP2040|||264k|
+||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.3|256k|
+||[RP2040 Thing Plus](https://www.sparkfun.com/products/17745)|RP2040|||264k|
+||[Feather RP2040](https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview)|RP2040|||254k|
+||[FeatherS2](https://feathers2.io/)|ESP32 S2|2.4GHz b/g/n||8M|
+||[SAM51 Thing Plus](https://www.sparkfun.com/products/14713)|SAM51|||256k|
+||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3||
+|2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3||
+||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
+||[ublox ANT-B10-10C](https://content.u-blox.com/sites/default/files/documents/ANT-B10_ProductSummary_UBX-21047856.pdf)|[nRF52833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
+||[ESP-WROVER-KIT](https://github.com/espressif/esp-idf/blob/release/v4.1/docs/en/hw-reference/modules-and-boards.rst)|[ESP32-WROVER-B](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf)|||
+||[BlueGiga BLE112 Development Kit](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)|[BLE112-A](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)||4.0||[[BLE112 Notes]]|
+||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4||
+||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4||
