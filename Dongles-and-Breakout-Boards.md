@@ -5,7 +5,7 @@
 ||[Nordic PCA64105]() | [nRF8001]()| [[nRF8001 DK]] | BT 4.0 BLE |
 ||[Nordic PCA10000](Files/nRF51822_Evaluation_Kit-User_Guide-v1.2_PCA10000.pdf) | [nRF51822](https://infocenter.nordicsemi.com/pdf/nRF51822_PS_v3.4.pdf) | [Sniffer UG](https://infocenter.nordicsemi.com/pdf/nRF_Sniffer_BLE_UG_v3.1.pdf) | BT 4.0 |
 |2x|[Nordic PCA10059](https://infocenter.nordicsemi.com/pdf/nRF52840_Dongle_User_Guide_v2.1.1.pdf)|[NRF52840](https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.8.pdf)|| BT 5  IEEE 802.15.4-2006 |
-|4x|[SparkFun I2C DAC BOB-12918](https://www.sparkfun.com/products/12918)|[MCP4725](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP4725-12-Bit-Digital-to-Analog-Converter-with-EEPROM-Memory-DS20002039.pdf)||
-|2x|[Adafruit 4-channel I2C-safe Bi-directional Logic Level Converter](https://www.adafruit.com/product/757)|[BSS138](https://cdn-shop.adafruit.com/datasheets/BSS138.pdf)||
+|4x|[SparkFun I2C DAC BOB-12918](https://www.sparkfun.com/products/12918)|[MCP4725](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP4725-12-Bit-Digital-to-Analog-Converter-with-EEPROM-Memory-DS20002039.pdf)|I2C|
+|2x|[Adafruit 4-channel I2C-safe Bi-directional Logic Level Converter](https://www.adafruit.com/product/757)|[BSS138](https://cdn-shop.adafruit.com/datasheets/BSS138.pdf)|I2C|
 ||[Sparkfun Qwiic MicroPressure Sensor]()|[Honeywell MPR](https://sps.honeywell.com/us/en/products/advanced-sensing-technologies/healthcare-sensing/board-mount-pressure-sensors/micropressure-mpr-series)|[Notes](Sparkfun-MPR-Notes)||
 ||[Adafruit MPRLS Ported Pressure Sensor Breakout](https://www.adafruit.com/product/3965)|[Honeywell MPR](https://sps.honeywell.com/us/en/products/advanced-sensing-technologies/healthcare-sensing/board-mount-pressure-sensors/micropressure-mpr-series)|||
