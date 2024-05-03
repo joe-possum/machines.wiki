@@ -4,6 +4,7 @@
 ||[Arduino Nano](https://store-usa.arduino.cc/products/arduino-nano)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||2k|
 ||[Arduino DUE](https://store-usa.arduino.cc/products/arduino-due)|[AT91SAM3X8E](https://www.microchip.com/en-us/product/ATSAM3X8E)|||96k|
 |2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|256k|
+||[Arduino Nano ESP32](https://docs.arduino.cc/hardware/nano-esp32/)|[ublox NORA-W106](https://www.u-blox.com/en/product/nora-w10-series)([ESP32-S3](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf))|Wi-Fi 4 2.4 GHz (b/g/n)|5.0|512k||
 |4x|[Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/)|RP2040|||264k|
 ||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.3|256k|
 ||[RP2040 Thing Plus](https://www.sparkfun.com/products/17745)|RP2040|||264k|
