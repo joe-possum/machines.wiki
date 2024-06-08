@@ -1,5 +1,7 @@
 Welcome to the machines wiki!
 
+* [[Power Tools]]
+
 ==GeekBench==
 * [[ASUS P9X79|https://browser.geekbench.com/v5/cpu/2293488]] 863 / 4945
 * [[MacBook Pro 15|https://browser.geekbench.com/v5/cpu/2234434]] 809 / 3136
