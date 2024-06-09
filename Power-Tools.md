@@ -1,0 +1,23 @@
+## Fire
+* [[Z Grill]]
+
+## Drills
+* DCD771 Drill
+
+## Planers and Sanders
+* DW735 Thickness planer : [Instruction Manual](https://www.dewalt.com/GLOBALBOM/QU/DW735/1/Instruction_Manual/EN/N486408_DW735_NA.pdf)
+* DCW210 Random Orbit Palm Sander
+
+## Routers
+* DW618X router
+
+## Saw
+* DCS335 Jig saw
+* DWE7491RS 10-Inch Jobsite Table Saw
+* DCPS620B Pole Saw
+* CSB125 Circular saw
+* WEN 3966 Band saw (100.75 in blade)
+
+## Cordless Power
+* 2x DCB201 1500 mAh battery
+* DCB107 charger
