@@ -3,6 +3,7 @@
 
 ## Drills
 * DCD771 Drill
+* Vevor Rotary Hammer Drill --- SDS-Plus tool holder
 
 ## Planers and Sanders
 * DW735 Thickness planer : [Instruction Manual](https://www.dewalt.com/GLOBALBOM/QU/DW735/1/Instruction_Manual/EN/N486408_DW735_NA.pdf)
