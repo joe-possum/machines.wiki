@@ -8,16 +8,15 @@
 # Clothes Drier
 * Samsung DV42H5000EW/A3
 
-# Cloths Washer
+# Clothes Washer
 * Samsung WF42H5000AW/A2
 
 # Microwave
 * Samsung 19ME7041FS
 
+# Printer
+* Brother PT-2430PC Label Printer, takes TZe tape
+
 # Refrigerator
 * Whirlpool WRS571CIDM02
 * Magic Chef label inaccessible
-
-# Vacuum
-* Ridgid HD12000
-
