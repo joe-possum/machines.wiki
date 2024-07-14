@@ -13,8 +13,9 @@
 * DW618X router
 
 ## Saw
-* DCS335 Jig saw
 * DWE7491RS 10-Inch Jobsite Table Saw
+* DWS779 12 in. Double-Bevel Sliding Compound Miter Saw
+* DCS335 Jig saw
 * DCPS620B Pole Saw
 * CSB125 Circular saw
 * WEN 3966 Band saw (100.75 in blade)
