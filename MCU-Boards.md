@@ -1,5 +1,6 @@
 |   |Model           |MCU|WiFi|BLE|RAM|Links|
 |---|---|---|---|---|---|---|
+||[Adafruit Feather 32u4 Bluefruit](https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/)|[ATmega32u4](https://www.microchip.com/en-us/product/ATmega32U4)|||2k|
 |4x|[Arduino UNO](https://store-usa.arduino.cc/products/arduino-uno-rev3)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||2k|
 ||[Arduino Nano](https://store-usa.arduino.cc/products/arduino-nano)|[ATmega328P](https://www.microchip.com/en-us/product/ATMEGA328P)|||2k|
 ||[Arduino DUE](https://store-usa.arduino.cc/products/arduino-due)|[AT91SAM3X8E](https://www.microchip.com/en-us/product/ATSAM3X8E)|||96k|
