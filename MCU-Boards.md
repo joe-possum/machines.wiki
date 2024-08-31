@@ -21,3 +21,6 @@
 ||[BlueGiga BLE112 Development Kit](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)|[BLE112-A](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)||4.0||[[BLE112 Notes]]|
 ||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4||
 ||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4||
+
+## Arduino Board Manager URLs
+* https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
