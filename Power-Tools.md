@@ -5,6 +5,9 @@
 * DCD771 Drill
 * Vevor Rotary Hammer Drill --- SDS-Plus tool holder
 
+## Impact Drivers
+* [DCF887](https://www.dewalt.com/GLOBALBOM/QU/DCF887B/1/Instruction_Manual/EN/N425047_DCF887.pdf)
+
 ## Planers and Sanders
 * DW735 Thickness planer : [Instruction Manual](https://www.dewalt.com/GLOBALBOM/QU/DW735/1/Instruction_Manual/EN/N486408_DW735_NA.pdf)
 * DCW210 Random Orbit Palm Sander
