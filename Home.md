@@ -1,0 +1,35 @@
+Welcome to the machines wiki!
+
+* [[Appliances]]
+* [[Hand Tools]]
+* [[Power Tools]]
+
+# GeekBench
+Machine|v5|v6
+-------|---|---
+ASUS P9X79|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)|
+MacBook Pro 15|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|
+Mac Pro|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)|
+Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)|
+Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)
+Alienware||[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)|
+
+[[Cabinets]]
+
+[[Outback]]
+
+[[MODEMs]]
+
+[[MCU Boards]]
+
+[[Power Supplies]]
+
+[[Dongles and Breakout Boards]]
+
+[[Motherboards]]
+
+[[Technology History]]
+
+[[Flash Programmers]]
+
+[[Mac Pro]]
