@@ -1,0 +1,8 @@
+Machine|Default -O2
+---------|-----
+Dell|44193
+Alienware|31819
+e595|26254
+Wood Horse|22915
+asus|21316
+Earth Ox|15068
