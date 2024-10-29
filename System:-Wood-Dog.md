@@ -2,7 +2,6 @@
 
 |||
 |---|---|
-|Machine Name|Mac mini|
 |Machine Model|PowerMac10,2|
 |CPU Type|PowerPC G4 (1.5)|
 |Number Of CPUs|1|
