@@ -1,0 +1,14 @@
+# Hardware Overview
+|||
+|---|---|
+|  Machine Name|	iBook|
+|  Machine Model|	PowerBook4,1|
+|  CPU Type|	PowerPC 750  (22.14)|
+|  Number Of CPUs|	1|
+|  CPU Speed|	500 MHz|
+|  L2 Cache (per CPU)|	256 KB|
+|  Memory|	640 MB|
+|  Bus Speed|	67 MHz|
+|  Boot ROM Version|	4.2.0f4|
+
+* [[Open Firmware]]
