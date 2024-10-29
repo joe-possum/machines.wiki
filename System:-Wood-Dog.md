@@ -10,3 +10,5 @@
 |Memory|1 GB|
 |Bus Speed|167 MHz|
 |Boot ROM Version|4.9.4f1|
+
+* [[Open Firmware]]
