@@ -1,3 +1,29 @@
+# IOGear
+Channel | Machine
+--------|--------
+1|asus
+2|[Earth Ox](System%3a-Earth-Ox)
+3|Dell
+4|[eKL81HK](Switches#eKL81HK)
+
+Signal|Device
+------|------
+Keyboard|K-1 WiFi-USB
+Video|Dell U2412M
+Mouse|M-1 WiFi-USB
+
+# eKL81HK
+Channel | Machine
+--------|--------
+1|[Lenovo](System%3a-Lenovo)
+2|[Wood Horse](System%3a-Wood-Horse)
+
+Signal|Device
+------|------
+Keyboard|[IOGear](Switches:IOGear)
+Video|[IOGear](Switches:IOGear)
+Mouse|[IOGear](Switches:IOGear)
+
 # eKL81UA
 Channel | Machine
 --------|--------
