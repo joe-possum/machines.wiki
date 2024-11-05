@@ -19,6 +19,7 @@ Channel | Machine
 2|[Wood Horse](System%3a-Wood-Horse)
 3|[Earth Dog](System%3a-Earth-Dog)
 4|[Water Dragon](System%3a-Water-Dragon)
+6|[Wood Dog](System%3a-Wood-Dog)
 
 Signal|Device
 ------|------
