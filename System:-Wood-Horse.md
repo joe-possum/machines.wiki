@@ -17,3 +17,4 @@
   SMC Version (system):		2.24f32
   Serial Number (system):	C07T50FFG1J2
 </pre>
+* [eKL81HK](Switches#ekl81hk) channel 2
