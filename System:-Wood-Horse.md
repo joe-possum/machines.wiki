@@ -1,1 +1,19 @@
 ![WoodHorse](https://github.com/user-attachments/assets/598a8bcc-6cd4-4d94-b7a8-75eab6a17a41)
+
+# Hardware Overview:
+<pre>
+  Model Name:	Mac mini
+  Model Identifier:	Macmini7,1
+  Processor Name:	Dual-Core Intel Core i7
+  Processor Speed:	3 GHz
+  Number of Processors:	1
+  Total Number of Cores:	2
+  L2 Cache (per Core):	256 KB
+  L3 Cache:	4 MB
+  Hyper-Threading Technology:	Enabled
+  Memory:	16 GB
+  System Firmware Version:	483.0.0.0.0
+  OS Loader Version:	540.120.3~37
+  SMC Version (system):	2.24f32
+  Serial Number (system):	C07T50FFG1J2
+</pre>
