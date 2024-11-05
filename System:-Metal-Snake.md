@@ -12,3 +12,4 @@
 |  Boot ROM Version|	4.2.0f4|
 
 * [[Open Firmware]]
+* [VGA KVM](Switches#eKL81UA) channel 7
