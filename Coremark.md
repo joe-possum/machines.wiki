@@ -2,6 +2,7 @@ Machine|Default -O2
 ---------|-----
 Dell|44193
 Alienware|31819
+[Earth Dog](System%3a-Wood-Dog)|28139
 e595|26254
 Wood Horse|22915
 asus|21316
