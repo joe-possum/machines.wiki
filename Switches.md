@@ -18,6 +18,7 @@ Channel | Machine
 1|[Lenovo](System%3a-Lenovo)
 2|[Wood Horse](System%3a-Wood-Horse)
 3|[Earth Dog](System%3a-Earth-Dog)
+4|[Water Dragon](System%3a-Water-Dragon)
 
 Signal|Device
 ------|------
