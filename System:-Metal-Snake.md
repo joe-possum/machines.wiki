@@ -1,3 +1,5 @@
+![MetalSnake](https://github.com/user-attachments/assets/659eed46-af23-4865-b605-fc7b5239360f)
+
 # Hardware Overview
 |||
 |---|---|
