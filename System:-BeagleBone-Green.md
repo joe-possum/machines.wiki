@@ -36,3 +36,4 @@ BogoMIPS:                        995.32
 </pre>
 
 * [[Coremark]]: 3190
+* [Getting Started (beaglebone.org)](https://www.beagleboard.org/getting-started)
