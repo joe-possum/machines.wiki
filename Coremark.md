@@ -8,7 +8,7 @@ asus|21316
 Macbook|19259
 Earth Ox|15068
 [Wood Dog](System%3a-Wood-Dog)|3881
-[RPi3 ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214
+[RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214
 [BeagleBone Green](System%3a-BeagleBone-Green)|3190
 [RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)|2925
 [RPi Model B](system%3a-RaspberryPi-Model-B-Rev2)|1662
