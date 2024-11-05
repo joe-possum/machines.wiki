@@ -11,4 +11,5 @@
 |Bus Speed|167 MHz|
 |Boot ROM Version|4.9.4f1|
 
+* [HDMI KVM](Switches#ekl81hk) channel 6
 * [[Open Firmware]]
