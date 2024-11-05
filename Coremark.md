@@ -7,6 +7,7 @@ Wood Horse|22915
 asus|21316
 Macbook|19259
 Earth Ox|15068
+[RPi4](System%3a-RPi4)|9539
 [Wood Dog](System%3a-Wood-Dog)|3881
 [RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214
 [BeagleBone Green](System%3a-BeagleBone-Green)|3190
