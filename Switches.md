@@ -20,6 +20,7 @@ Channel | Machine
 3|[Earth Dog](System%3a-Earth-Dog)
 4|[Water Dragon](System%3a-Water-Dragon)
 6|[Wood Dog](System%3a-Wood-Dog)
+8|Bobek
 
 Signal|Device
 ------|------
