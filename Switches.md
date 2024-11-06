@@ -1,10 +1,7 @@
 # IOGear
-Channel | Machine
---------|--------
-1|asus
-2|[Earth Ox](System%3a-Earth-Ox)
-3|Dell
-4|[eKL81HK](Switches#eKL81HK)
+Channel |1|2|3|4
+--------|-|-|-|-
+Machine |asus|[Earth Ox](System%3a-Earth-Ox)|Dell|[eKL81HK](Switches#eKL81HK)
 
 Signal|Device
 ------|------
@@ -13,14 +10,9 @@ Video|Dell U2412M
 Mouse|M-1 WiFi-USB
 
 # eKL81HK
-Channel | Machine
---------|--------
-1|[Lenovo](System%3a-Lenovo)
-2|[Wood Horse](System%3a-Wood-Horse)
-3|[Earth Dog](System%3a-Earth-Dog)
-4|[Water Dragon](System%3a-Water-Dragon)
-6|[Wood Dog](System%3a-Wood-Dog)
-8|Bobek
+Channel |1|2|3|4|5|6|7|8
+--------|-|-|-|-|-|-|-|-
+Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)||[Wood Dog](System%3a-Wood-Dog)||Bobek
 
 Signal|Device
 ------|------
