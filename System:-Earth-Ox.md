@@ -18,3 +18,5 @@
   Serial Number (processor tray):	J593802F51LUE     
   Hardware UUID:			ACBCD296-2A11-5318-9FFD-67BEEA398532
 </pre>
+
+* [IOGear](Switches#iogear) channel 2
