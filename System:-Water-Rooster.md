@@ -5,4 +5,6 @@
 
 ![quadra650-rear](https://github.com/user-attachments/assets/373be916-5aa3-4b84-acc1-9e7172246d09)
 
+* [VGA KVM](Switches#eKL81UA) channel 8
+
 * [[Vintage Macintosh Links]]
