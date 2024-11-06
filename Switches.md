@@ -21,12 +21,9 @@ Video|[IOGear](Switches:IOGear)
 Mouse|[IOGear](Switches:IOGear)
 
 # eKL81UA
-Channel | Machine
---------|--------
-1|Dell
-6|[Wood Pig](System%3a-Wood-Pig)
-7|[Metal Snake](System%3a-Metal-Snake)
-8|[Water Rooster](System%3a-Water-Rooster)
+Channel |  1 |2|3|4|5|6|7|8
+--------|----|-|-|-|-|-|-|-
+Machine |Dell| | | | |[Wood Pig](System%3a-Wood-Pig)|[Metal Snake](System%3a-Metal-Snake)|[Water Rooster](System%3a-Water-Rooster)
 
 Signal|Device
 ------|------
