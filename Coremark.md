@@ -1,20 +1,20 @@
-Machine|Default -O2
----------|-----
-Dell|44193
-Alienware|31819
-[Earth Dog](System%3a-Earth-Dog)|28139
-e595|26254
-[Wood Horse](System%3a-Wood-Horse)|22915
-[asus](System%3a-p9x79)|21316
-Macbook|19259
-Earth Ox|15068
-[RPi4](System%3a-RPi4)|9539
-[StarFive](System%3a-StarFive)|5043
-[Wood Dog](System%3a-Wood-Dog)|3881
-[RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214
-[BeagleBone Green](System%3a-BeagleBone-Green)|3190
-[RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)|2925
-[RPi Model B](system%3a-RaspberryPi-Model-B-Rev2)|1662
-[Metal Snake](System%3a-Metal-Snake)|1450
-[Wood Pig](System%3a-Wood-Pig)|TBD
-[Water Rooster](System%3a-Water-Rooster)|34.4
+Machine|Default -O2|Mwhetstones/s|kDhrystones/s
+---------|---------|-------------|-------------
+Dell|44193||
+Alienware|31819||
+[Earth Dog](System%3a-Earth-Dog)|28139||
+e595|26254||
+[Wood Horse](System%3a-Wood-Horse)|22915||
+[asus](System%3a-p9x79)|21316||
+Macbook|19259||
+Earth Ox|15068||
+[RPi4](System%3a-RPi4)|9539||
+[StarFive](System%3a-StarFive)|5043||
+[Wood Dog](System%3a-Wood-Dog)|3881||
+[RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214||
+[BeagleBone Green](System%3a-BeagleBone-Green)|3190||
+[RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)|2925||
+[RPi Model B](system%3a-RaspberryPi-Model-B-Rev2)|1662||
+[Metal Snake](System%3a-Metal-Snake)|1450||
+[Wood Pig](System%3a-Wood-Pig)|TBD|53.4|118.0
+[Water Rooster](System%3a-Water-Rooster)|34.4||
