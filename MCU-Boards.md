@@ -22,7 +22,7 @@
 ||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4||
 ||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4||
 ||[Laird RM191 Dev Kit](https://www.ezurio.com/documentation/user-guide-rm1xx-development-kit)| [RM191](https://www.ezurio.com/wireless-modules/lorawan-solutions/sentrius-rm1xx-lora-ble-module), nRF51822, SX1272||4.1||
-|4x|[Olimex MOD-WIFI-ESP8266-DEV](https://www.olimex.com/Products/IoT/ESP8266/MOD-WIFI-ESP8266-DEV/open-source-hardware)|[ESP8266]()||2.4GHz (b,g,n|||
+|4x|[Olimex MOD-WIFI-ESP8266-DEV](https://www.olimex.com/Products/IoT/ESP8266/MOD-WIFI-ESP8266-DEV/open-source-hardware)|[ESP8266]()|2.4GHz (b,g,n)||||
 
 ## Arduino Board Manager URLs
 * https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
