@@ -2,6 +2,9 @@
 * [Macintosh Repostory](https://www.macintoshrepository.org/)
 * [Macintosh Garden](https://macintoshgarden.org/)
 
+# Documents
+* [MacDat](https://www.macdat.net/files/pdf/apple/servicesource/)
+
 # Apple Desktop Bus
 * [Guide to the Macintosh family Hardware, Chapter 8: Apple Desktop Bus](https://ia804505.us.archive.org/4/items/macintosh-adb/MacintoshADB_text.pdf)
 <pre>
