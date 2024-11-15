@@ -18,6 +18,7 @@
 * [[Open Firmware]]
 
 # Open Firmware
+## Version
 <pre>
 0 > dev /openprom  ok
 0 > .properties 
@@ -30,6 +31,12 @@ boot-syntax             00000001
  ok
 </pre>
 
+## Start telnet server
+<pre>
+0 > dev /packages/telnet
+0 > " enet:telnet,192.168.0.61" io
+</pre>
+## Device Tree
 <pre>
 0 > dev /  ok
 0 > ls 
