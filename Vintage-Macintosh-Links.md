@@ -1,6 +1,6 @@
 # Software
 * [Macintosh Repostory](https://www.macintoshrepository.org/)
-* [Macintosh Garden](https://macintoshgarden.org/)
+* [Macintosh Garden](https://macintoshgarden.org/) --- [AppleCare System Software Recovery](http://macintoshgarden.org/apps/applecare-support-professional-system-recovery-may-2000)
 
 # Documents
 * [MacDat](https://www.macdat.net/files/pdf/apple/servicesource/)
