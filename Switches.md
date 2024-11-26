@@ -10,9 +10,10 @@ Video|Dell U2412M
 Mouse|M-1 WiFi-USB
 
 # eKL81HK
-Channel |1|2|3|4|5|6|7|8
---------|-|-|-|-|-|-|-|-
-Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)||[Wood Dog](System%3a-Wood-Dog)||Bobek
+|Channel |1|2|3|4|5|6|7|8
+|--------|-|-|-|-|-|-|-|-
+|Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)||[Wood Dog](System%3a-Wood-Dog)|Fire Dog|Bobek
+|        |Debian 12                 |                                  |                                |                                      ||                        |  G5    | WSM10
 
 Signal|Device
 ------|------
@@ -21,9 +22,10 @@ Video|[IOGear](Switches:IOGear)
 Mouse|[IOGear](Switches:IOGear)
 
 # eKL81UA
-Channel |  1 |2|3|4|5|6|7|8
---------|----|-|-|-|-|-|-|-
-Machine |Dell| | | | |[Wood Pig](System%3a-Wood-Pig)|[Metal Snake](System%3a-Metal-Snake)|[Water Rooster](System%3a-Water-Rooster)
+|Channel |  1 |2|3|4|5|6|7|8
+|--------|----|-|-|-|-|-|-|-
+|Machine |Dell| | | |[[TDS 754C]]|[Wood Pig](System%3a-Wood-Pig)|[Metal Snake](System%3a-Metal-Snake)|[Water Rooster](System%3a-Water-Rooster)
+|        | W10| | | | oscope     |7500/100                      |                                    | Quadra 650 |
 
 Signal|Device
 ------|------
