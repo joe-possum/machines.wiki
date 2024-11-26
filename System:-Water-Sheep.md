@@ -1,4 +1,8 @@
 ![WaterSheep](https://github.com/user-attachments/assets/43966fa8-20d7-4a63-80e0-60437a61cecc)
+
+* [VGA KVM](Switches#ekl81UA) channel 4
+* [[Open Firmware]]
+
 <pre>
 0 > dev /packages/telnet  ok
 0 > " enet:telnet,192.168.0.48" io
