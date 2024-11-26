@@ -25,7 +25,7 @@ Mouse|[IOGear](Switches:IOGear)
 |Channel |  1 |2|3|4|5|6|7|8
 |--------|----|-|-|-|-|-|-|-
 |Machine |Dell| | |[Water Sheep](System%3a-Water-Sheep)|[[TDS 754C]]|[Wood Pig](System%3a-Wood-Pig)|[Metal Snake](System%3a-Metal-Snake)|[Water Rooster](System%3a-Water-Rooster)
-|        | W10| | |G4 MMD| oscope     |7500/100                      |                                    | Quadra 650 |
+|        | W10| | |G4 MMD| oscope     |7500/100                      | iBook G3                    | Quadra 650 |
 
 Signal|Device
 ------|------
