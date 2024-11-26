@@ -1,0 +1,62 @@
+## neofetch
+<pre>
+       _,met$$$$$gg.          enospc@rpi5 
+    ,g$$$$$$$$$$$$$$$P.       ----------- 
+  ,g$$P"     """Y$$.".        OS: Debian GNU/Linux 12 (bookworm) aarch64 
+ ,$$P'              `$$$.     Host: Raspberry Pi 5 Model B Rev 1.0 
+',$$P       ,ggs.     `$$b:   Kernel: 6.6.31+rpt-rpi-2712 
+`d$$'     ,$P"'   .    $$$    Uptime: 12 mins 
+ $$P      d$'     ,    $$P    Packages: 1564 (dpkg) 
+ $$:      $$.   -    ,d$$'    Shell: bash 5.2.15 
+ $$;      Y$b._   _,d$P'      Resolution: 1920x1200 
+ Y$$.    `.`"Y$$$$P"'         Terminal: /dev/pts/0 
+ `$$b      "-.__              CPU: (4) @ 2.400GHz 
+  `Y$$                        Memory: 591MiB / 8048MiB 
+   `Y$$.
+     `$$b.                                            
+       `Y$$b.                                         
+          `"Y$b._
+              `"""
+</pre>
+
+### lscpu
+<pre>
+Architecture:             aarch64
+  CPU op-mode(s):         32-bit, 64-bit
+  Byte Order:             Little Endian
+CPU(s):                   4
+  On-line CPU(s) list:    0-3
+Vendor ID:                ARM
+  Model name:             Cortex-A76
+    Model:                1
+    Thread(s) per core:   1
+    Core(s) per cluster:  4
+    Socket(s):            -
+    Cluster(s):           1
+    Stepping:             r4p1
+    CPU(s) scaling MHz:   62%
+    CPU max MHz:          2400.0000
+    CPU min MHz:          1500.0000
+    BogoMIPS:             108.00
+    Flags:                fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+Caches (sum of all):      
+  L1d:                    256 KiB (4 instances)
+  L1i:                    256 KiB (4 instances)
+  L2:                     2 MiB (4 instances)
+  L3:                     2 MiB (1 instance)
+Vulnerabilities:          
+  Gather data sampling:   Not affected
+  Itlb multihit:          Not affected
+  L1tf:                   Not affected
+  Mds:                    Not affected
+  Meltdown:               Not affected
+  Mmio stale data:        Not affected
+  Reg file data sampling: Not affected
+  Retbleed:               Not affected
+  Spec rstack overflow:   Not affected
+  Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+  Spectre v1:             Mitigation; __user pointer sanitization
+  Spectre v2:             Mitigation; CSV2, BHB
+  Srbds:                  Not affected
+  Tsx async abort:        Not affected
+</pre>
