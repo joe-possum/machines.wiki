@@ -11,6 +11,7 @@ Earth Ox|15068||
 [RPi4](System%3a-RPi4)|9539||
 [StarFive](System%3a-StarFive)|5043||
 [Wood Dog](System%3a-Wood-Dog)|3881||
+[Water Sheep](System%3a-Water-Sheep)|3247||
 [RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)|3214||
 [BeagleBone Green](System%3a-BeagleBone-Green)|3190||
 [RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)|2925||
