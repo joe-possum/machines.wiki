@@ -13,7 +13,7 @@ Mouse|M-1 WiFi-USB
 |Channel |1|2|3|4|5|6|7|8
 |--------|-|-|-|-|-|-|-|-
 |Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)||[Wood Dog](System%3a-Wood-Dog)|Fire Dog|Bobek
-|        |Debian 12                 |Mini '14                          |Mini '18                        |                                      ||                        |  G5    | WSM10
+|        |Debian 12                 |Mini '14                          |Mini '18                        |Pro '12                               ||                        |  G5    | WSM10
 
 Signal|Device
 ------|------
