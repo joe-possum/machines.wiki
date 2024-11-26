@@ -8,6 +8,7 @@ e595|26254||
 [asus](System%3a-p9x79)|21316||
 Macbook|19259||
 Earth Ox|15068||
+[RPi5](System%3a-RPi5)|18115||
 [RPi4](System%3a-RPi4)|9539||
 [StarFive](System%3a-StarFive)|5043||
 [Wood Rooster](System%3a-Wood-Rooster)|4257||
