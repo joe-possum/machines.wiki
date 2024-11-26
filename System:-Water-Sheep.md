@@ -1,5 +1,20 @@
 ![WaterSheep](https://github.com/user-attachments/assets/43966fa8-20d7-4a63-80e0-60437a61cecc)
 
+## Hardware Overview:
+<pre>
+  Machine Name:	Power Mac G4
+  Machine Model:      PowerMac3,6
+  CPU Type:	      PowerPC G4  (3.2)
+  Number Of CPUs:     2
+  CPU Speed:	      1.25 GHz
+  L2 Cache (per CPU): 256 KB
+  L3 Cache (per CPU): 2 MB
+  Memory:  2 GB
+  Bus Speed: 167 MHz
+  Boot ROM Version:	4.4.8f2
+  Serial Number:	XB31206YP93
+</pre>
+
 * [VGA KVM](Switches#ekl81UA) channel 4
 * [[Open Firmware]]
 
