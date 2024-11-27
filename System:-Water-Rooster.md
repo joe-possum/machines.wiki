@@ -8,3 +8,5 @@
 * [VGA KVM](Switches#eKL81UA) channel 8
 
 * [[Vintage Macintosh Links]]
+
+* [[BlueSCSI v2]]
