@@ -13,7 +13,7 @@
 ||[Feather RP2040](https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview)|RP2040|||254k|
 ||[FeatherS2](https://feathers2.io/)|ESP32 S2|2.4GHz b/g/n||8M|
 ||[SAM51 Thing Plus](https://www.sparkfun.com/products/14713)|SAM51|||256k|
-||[PCA10056](https://infocenter.nordicsemi.com/pdf/nRF52840_DK_User_Guide_20201203.pdf)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3||
+||[PCA10056](https://docs.nordicsemi.com/bundle/ncs-1.2.1/page/zephyr/boards/arm/nrf52840_pca10056/doc/index.html)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3||
 |2x|[Nordic nRF52840 USB Dongle](https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle/GetStarted)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3||
 ||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
 ||[ublox ANT-B10-10C](https://content.u-blox.com/sites/default/files/documents/ANT-B10_ProductSummary_UBX-21047856.pdf)|[nRF52833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
