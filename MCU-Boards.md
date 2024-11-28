@@ -18,6 +18,7 @@
 ||[ublox EVK-NINA-B406](https://content.u-blox.com/sites/default/files/EVK-NINA-B4_UserGuide_UBX-19054587.pdf)|[nRF32833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
 ||[ublox ANT-B10-10C](https://content.u-blox.com/sites/default/files/documents/ANT-B10_ProductSummary_UBX-21047856.pdf)|[nRF52833](https://www.nordicsemi.com/Products/nRF52833)||5.4||
 ||[ESP-WROVER-KIT](https://github.com/espressif/esp-idf/blob/release/v4.1/docs/en/hw-reference/modules-and-boards.rst)|[ESP32-WROVER-B](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf)|||
+||[ESP32-C3-Lyra V2.0](https://docs.espressif.com/projects/esp-adf/en/latest/design-guide/dev-boards/user-guide-esp32-c3-lyra.html)|[ESP32-C3-WROOM-02](https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf)||||
 ||[BlueGiga BLE112 Development Kit](https://www.silabs.com/documents/public/data-sheets/BLE112-DK-DataSheet.pdf)|[BLE112-A](https://www.silabs.com/documents/public/data-sheets/BLE112-DataSheet.pdf)||4.0||[[BLE112 Notes]]|
 ||[Laird Lyra 24P dongle](https://www.lairdconnect.com/documentation/user-guide-lyra-24-usb)|||5.4||
 ||[Lyra 24P Dev Kit 453-00145-K1](https://www.lairdconnect.com/documentation/user-guide-lyra-24p-development-kit)|BGM240PB32VNA3||5.4||
