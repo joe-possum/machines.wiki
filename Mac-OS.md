@@ -2,4 +2,4 @@
 * 12.7.6 Monterey [Wood Horse](System%3a-Wood-Horse)
 * 10.13.6 High Sierra [Water Dragon](System%3a-Water-Dragon), [Earth Oz](System%3a-Earth-Ox)
 * 10.5.8 Leopard [Fire Dog](System%3a-Fire-Dog)
-* 10.4.11 Tiger [Wood Dog](System%3a-Wood-Dog) [Water Sheep](System%3a-Water-Sheep)
+* 10.4.11 Tiger [Wood Dog](System%3a-Wood-Dog), [Water Sheep](System%3a-Water-Sheep)
