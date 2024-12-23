@@ -1,5 +1,5 @@
 ![WoodDog](https://github.com/user-attachments/assets/8036a8db-c0e8-4b6d-824e-fc3322963678)
-
+* [[Mac OS]] 10.4.11
 # Hardware Overview:
 <pre>
   Machine Name:		Mac mini
