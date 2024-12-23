@@ -1,5 +1,5 @@
 ![MetalSnake](https://github.com/user-attachments/assets/659eed46-af23-4865-b605-fc7b5239360f)
-
+* [[Mac OS]] 10.4.11
 # Hardware Overview
 |||
 |---|---|
