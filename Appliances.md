@@ -1,5 +1,5 @@
 # Air Fryer
-* Kalorik Maxx AF-150CD-L
+* Kalorik Maxx AF-150CD-L / AFO 47804-BK.  1600 W.  16 Qt
 
 # Blender
 * Homegeek NY-8608
