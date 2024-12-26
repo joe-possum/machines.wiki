@@ -1,5 +1,8 @@
 ![WooodRooster](https://github.com/user-attachments/assets/be8c8f9f-aaab-4ef6-87d1-925834b5f6c0)
 * [[Mac OS]] 10.5.8
+* [HDMI KVM](Switches#ekl81hk) channel 7
+* [Starview KVM](Switches#ekl81hk) channel 4
+
 ## Hardware Overview:
 <pre>
   Model Name:			Power Mac G5
