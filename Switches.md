@@ -32,3 +32,8 @@ Signal|Device
 Keyboard|K-2 WiFi-USB
 Video|NEC via VGA
 Mouse|M-2 WiFi-USB
+
+# Starview
+Channel |1|2|3|4
+--------|-|-|-|-
+Machine |[Earth Ox](System%3a-Earth-Ox)||[Water Dragon](System%3a-Water-Dragon)|[Fire Dog](System%3a-Fire-Dog)
