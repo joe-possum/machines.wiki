@@ -12,7 +12,7 @@ Mouse|M-1 WiFi-USB
 # eKL81HK
 |Channel |1|2|3|4|5|6|7|8
 |--------|-|-|-|-|-|-|-|-
-|Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)||[Wood Dog](System%3a-Wood-Dog)|[Fire Dog](System%3a-Fire-Dog)|Bobek
+|Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)|[Atlona](Switches:Atlona)|[Wood Dog](System%3a-Wood-Dog)|[Fire Dog](System%3a-Fire-Dog)|Bobek
 |        |Debian 12                 |Mini '14                          |Mini '18                        |Pro '12                               ||Mini G4                        |Pro G5   | WSM10
 
 Signal|Device
@@ -37,3 +37,6 @@ Mouse|M-2 WiFi-USB
 Channel |1|2|3|4
 --------|-|-|-|-
 Machine |[Earth Ox](System%3a-Earth-Ox)||[Water Dragon](System%3a-Water-Dragon)|[Fire Dog](System%3a-Fire-Dog)
+
+# Atlona
+![Screen Shot 2024-12-27 at 11 49 56 AM](https://github.com/user-attachments/assets/3159ccc6-07cb-45ba-9765-3a6ff346ebd1)
