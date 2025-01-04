@@ -12,4 +12,4 @@
 * [xlr8yourmac](https://www.xlr8yourmac.com/)
 * [Macintosh Repository](https://www.macintoshrepository.org/)
 * [Vintage Apple](https://vintageapple.org/)
-
+* [apple macintosh computer repair resources](http://repairyourmac.com/index.php)
