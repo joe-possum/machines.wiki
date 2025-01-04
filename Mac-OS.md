@@ -5,3 +5,10 @@
 * 10.15.7 Catalina MacBook Pro
 * 12.7.6 Monterey [Wood Horse](System%3a-Wood-Horse)
 * 14.3 Sonoma [Earth Dog](System%3a-Earth-Dog)
+
+## Links
+* [Mac OS 9 ...Lives!!](https://macos9lives.com/)
+* [Low End Mac](https://lowendmac.com/)
+* [xlr8yourmac](https://www.xlr8yourmac.com/)
+* [Macintosh Repository](https://www.macintoshrepository.org/)
+
