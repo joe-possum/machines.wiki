@@ -11,4 +11,5 @@
 * [Low End Mac](https://lowendmac.com/)
 * [xlr8yourmac](https://www.xlr8yourmac.com/)
 * [Macintosh Repository](https://www.macintoshrepository.org/)
+* [Vintage Apple](https://vintageapple.org/)
 
