@@ -14,3 +14,6 @@
 
 ## Nikon AF Zoom-Nikkor 35-70mm f/2.8D
 * [Ken Rockwell](https://www.kenrockwell.com/nikon/3570.htm)
+
+## Minota Auto Meter IV F
+* [Instruction Manual](https://www.cameramanuals.org/minolta_pdf/minolta_autometer_iv_f.pdf)
