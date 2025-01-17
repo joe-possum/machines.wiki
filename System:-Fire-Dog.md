@@ -2,6 +2,7 @@
 * [[Mac OS]] 10.5.8
 * [HDMI KVM](Switches#ekl81hk) channel 7
 * [Starview KVM](Switches#ekl81hk) channel 4
+* Geekbench 2: 2313
 
 ## Hardware Overview:
 <pre>
