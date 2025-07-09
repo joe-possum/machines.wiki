@@ -20,3 +20,6 @@
 # Refrigerator
 * Whirlpool WRS571CIDM02
 * Magic Chef label inaccessible
+
+# AC
+* Honeywell TH6110D1005
