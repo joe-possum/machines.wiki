@@ -8,7 +8,8 @@
 |2x|[Arduino Nano 33 BLE](https://store.arduino.cc/products/arduino-nano-33-ble)|[nRF52840](https://www.nordicsemi.com/Products/nRF52840)||5.3|256k|
 ||[Arduino Nano ESP32](https://docs.arduino.cc/hardware/nano-esp32/)|[ublox NORA-W106](https://www.u-blox.com/en/product/nora-w10-series)([ESP32-S3](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf))|Wi-Fi 4 2.4 GHz (b/g/n)|5.0|512k||
 |4x|[Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/)|RP2040|||264k|
-||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.3|256k|
+||[MGM240 Thing Plus](https://www.sparkfun.com/products/20270)|[MGM240](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa22vna)||5.4|256k|
+|2x|[Seeed Studio XIAO MG24](https://www.seeedstudio.com/Seeed-Studio-XIAO-MG24-p-6247.html)|[MG24](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-socs)||6.0|256k|
 ||[RP2040 Thing Plus](https://www.sparkfun.com/products/17745)|RP2040|||264k|
 ||[Feather RP2040](https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview)|RP2040|||254k|
 ||[FeatherS2](https://feathers2.io/)|ESP32 S2|2.4GHz b/g/n||8M|
