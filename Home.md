@@ -11,7 +11,7 @@ Alienware||[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||
 Earth Ox|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)||
 [Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)||[1000](https://browser.geekbench.com/v5/compute/6800680)
 Earth Dog|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[5256](https://browser.geekbench.com/v5/compute/6806412)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)
-ASUS P9X79|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)||
+[ASUS P9X79](System%3a-Asus-P9X79)|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)||
 [Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|
 Lenovo ThinkPad E595|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)||
 MacBook Pro 15|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)||
