@@ -1,3 +1,25 @@
+# neowofetch
+<pre>
+       _,met$$$$$gg.             root@asus 
+    ,g$$$$$$$$$$$$$$$P.          --------- 
+  ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.2 (trixie) x86_64 
+ ,$$P'              `$$$.        Kernel: 6.12.57+deb13-amd64 
+',$$P       ,ggs.     `$$b:      Uptime: 1 day, 16 hours, 8 mins 
+`d$$'     ,$P"'   .    $$$       Packages: 1750 (dpkg) 
+ $$P      d$'     ,    $$P       Shell: bash 5.2.37 
+ $$:      $$.   -    ,d$$'       Resolution: 1920x1200 @ 59.95Hz, 1920x1200 @ 59.95Hz 
+ $$;      Y$b._   _,d$P'         WM: Xfwm4 
+ Y$$.    `.`"Y$$$$P"'            Theme: Adwaita [GTK3] 
+ `$$b      "-.__                 Icons: Adwaita [GTK3] 
+  `Y$$                           Cursor: Adwaita [GTK3] 
+   `Y$$.                         Terminal: /dev/pts/1 
+     `$$b.                       CPU: Intel i7-3930K (12) @ 3.8GHz 
+       `Y$$b.                    GPU: AMD ATI Radeon RX 550 640SP / RX 560/560X 
+          `"Y$b._                Memory: 4.89 GiB / 15.57 GiB (31%) 
+              `"""               Network: 1 Gbps 
+                                 Bluetooth: Bluegiga Technologies BLED112 Bluetooth 4.0 Single Mode  
+                                 BIOS: American Megatrends Inc. 4.6 (08/03/2012) 
+</pre>
 # lscpu
 <pre>
 Architecture:                x86_64
