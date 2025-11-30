@@ -3,11 +3,14 @@ apt remove light-locker
 </pre>
 
 <pre>
-apt install audacity autoconf automake bear binutils-doc bison bluetooth bluez byacc clangd cmake code cproto discover dos2unix dosbox \
-ed emacs firmware-linux-free flex g++ gawk gcc gdb gimp git git-lfs glibc-doc gnuplot hdparm imagemagick ipython3 libc-devtools \
-libmosquitto-dev libncurses-dev libtool locate make minicom minimodem mosquitto neowofetch netpbm nmap p7zip p7zip-full patch \
-python3 python3-gnuplotlib python3-matplotlib python3-numpy python3-venv screen smartmontools strace wcalc wine wmctrl x11vnc \
-xdotool xfce4-screensaver xscreensaver-gl zip
+apt install audacity autoconf automake bear binutils-doc bison bluetooth bluez \
+byacc clangd cmake code cproto discover dos2unix dosbox ed emacs \
+firmware-linux-free flex g++ gawk gcc gdb gimp git git-lfs glibc-doc gnuplot \
+hdparm imagemagick ipython3 libc-devtools libmosquitto-dev libncurses-dev \
+libtool locate make minicom minimodem mosquitto neowofetch netpbm nmap p7zip \
+p7zip-full patch python3 python3-gnuplotlib python3-matplotlib python3-numpy \
+python3-venv screen smartmontools strace wcalc wine wmctrl x11vnc xdotool \
+xfce4-screensaver xscreensaver-gl zip 
 </pre>
 
 <pre>
@@ -31,5 +34,14 @@ for line in get_lines('log') :
 
 
 packages = sorted(db)
-print('apt install '+' '.join(packages))
+s = 'apt install '
+slen = len(s)
+for package in packages :
+    plen = len(package)+1
+    if slen+plen > 80 :
+        s += '\\\n'
+        slen = 0
+    s += package + ' '
+    slen += plen
+print(s)
 </pre>
