@@ -47,4 +47,5 @@ Vendor ID:                   GenuineIntel
 </pre>
 
 # Software
+* [Packages](System%3a-Asus-P9X79-Packages)
 * [Emacs](System%3a-Asus-P9X79-Emacs)
