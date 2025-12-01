@@ -14,6 +14,12 @@ xfce4-screensaver xscreensaver-gl zip
 </pre>
 
 <pre>
+dpkg --add-architecture i386
+apt update
+apt install wine32:i386
+</pre>
+
+<pre>
 import os
 
 def get_lines(filename) :
