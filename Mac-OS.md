@@ -16,6 +16,9 @@
 ### Open Firmware on Some Hardware
 * [[Open Firmware]]
 
+### AppleShare
+* [Netatalk](https://github.com/alnwlsn/Netatalk-2.x) Successfully build on Debian 13.2 after adding --disable-largefile.  No issues with Mac OS 9.1 as client.
+
 ## Links
 * [Mac OS 9 ...Lives!!](https://macos9lives.com/)
 * [Low End Mac](https://lowendmac.com/)
