@@ -1,4 +1,5 @@
 ![Screen Shot 2024-11-05 at 10 48 37 PM](https://github.com/user-attachments/assets/d81080ad-86fd-4462-b38b-a1f9d60b92be)
+<img width="300" height="519" alt="image" src="https://github.com/user-attachments/assets/61d4c5aa-a041-4448-8bf3-217c481aa667" />
 
 # Hardware Overview:
 <pre>
