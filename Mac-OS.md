@@ -8,6 +8,10 @@
 * 12.7.6 Monterey [Wood Horse](System%3a-Wood-Horse)
 * 14.3 Sonoma [Earth Dog](System%3a-Earth-Dog)
 
+### Screen Capture
+* [CMD]-[Shift]-[3] - entire screen
+* [CMD]-[Shift]-[4] - Select region
+
 ### Open Firmware on Some Hardware
 * [[Open Firmware]]
 
