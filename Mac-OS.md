@@ -9,8 +9,8 @@
 * 14.3 Sonoma [Earth Dog](System%3a-Earth-Dog)
 
 ### Screen Capture
-* [CMD]-[Shift]-[3] - entire screen
-* [CMD]-[Shift]-[4] - Select region
+* [Command/&#63743;/&#8984;]-[Shift]-[3] - entire screen
+* [Command/&#63743;/&#8984;]-[Shift]-[4] - Select region
 
 ### Open Firmware on Some Hardware
 * [[Open Firmware]]
