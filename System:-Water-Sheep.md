@@ -1,4 +1,6 @@
 ![WaterSheep](https://github.com/user-attachments/assets/43966fa8-20d7-4a63-80e0-60437a61cecc)
+<img width="250" height="361" alt="image" src="https://github.com/user-attachments/assets/43819424-d87b-45f7-b32e-f26b919b5a2a" />
+
 * [[Mac OS]] 10.4.11
 ## Hardware Overview:
 <pre>
