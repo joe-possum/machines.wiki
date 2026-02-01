@@ -16,3 +16,14 @@
 
 * [[Open Firmware]]
 * [VGA KVM](Switches#eKL81UA) channel 7
+
+### Open Firmware
+Press [option][command][o][f] during boot
+
+### Installing from DVD
+Drive is CD-RW. dd Install DVD to USB drive. Pressing [c] during boot works, but only if no OS is installed.
+
+The following worked with Flash drive image of DVD inserted in frontmost USB slot (beside display port) :
+<pre>
+boot usb0/disk1:3,\\:tbxi
+</pre>
