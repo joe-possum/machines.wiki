@@ -2,6 +2,8 @@
 <img width="250" height="361" alt="image" src="https://github.com/user-attachments/assets/43819424-d87b-45f7-b32e-f26b919b5a2a" />
 
 * [[Mac OS]] 10.4.11
+* [Apple](Apple-Computers) Power Mac G4
+
 ## Hardware Overview:
 <pre>
   Machine Name:	Power Mac G4
