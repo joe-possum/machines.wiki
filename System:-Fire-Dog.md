@@ -2,6 +2,7 @@
 <img width="235" height="451" alt="image" src="https://github.com/user-attachments/assets/e8a03e97-1efb-4a92-b9e7-b05f7dbfc336" />
 
 * [[Mac OS]] 10.5.8
+* [Apple](Apple-Computers) Mac Pro G5
 * Xcode 3.1.4
 * QuickTime: 7.3.0
 * [HDMI KVM](Switches#ekl81hk) channel 7
