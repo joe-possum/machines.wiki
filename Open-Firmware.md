@@ -1,5 +1,7 @@
 To access Open Firmware on a Power Macintosh, hold down the Command-Option-O-F key combination immediately after turning on the computer until you see the Open Firmware prompt. 
 
+On Power Macintosh the default Open Firmware console will be modem serial port, 38400 baud, even, no parity.
+
 In the OF prompt, the ' (yes, a single apostrophe) command looks up the command in front of it and puts its address on the stack.
 <pre>
 ' shut-down .
