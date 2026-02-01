@@ -3,9 +3,9 @@
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||
 |Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)||
 |Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)||
-|iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)||
-|Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)||
-|Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)||
+|iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|4.2.0f4|
+|Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|4.4.8f2|
+|Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|4.9.4f1|
 |Power Mac G5|PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|5.2.7f1|
 |Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||
 |Mac Pro Server|2x 6-Core Intel Xeon|3.46 GHz|64 GB|[Water Dragon](System%3a-Water-Dragon)||
