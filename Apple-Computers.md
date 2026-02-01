@@ -1,6 +1,6 @@
 |Model|CPU|Clock|RAM|Machine|
 |-----|---|-----|---|-------|
-|Quadra 650|68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)|
+|Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)|
 |Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|
 |Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|
 |iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|
