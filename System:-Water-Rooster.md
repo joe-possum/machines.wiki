@@ -9,6 +9,7 @@
 * [VGA KVM](Switches#eKL81UA) channel 8
 
 * [[Mac OS]] 7.6.1
+* [Apple](Apple-Computers) Quadra 650
 * [[Vintage Macintosh Links]]
 
 * [[BlueSCSI v2]]
