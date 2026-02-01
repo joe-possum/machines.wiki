@@ -7,6 +7,7 @@
 * [VGA KVM](Switches#eKL81UA) channel 6
 * [[Mac OS]] 9.0.4
 * [Apple](Apple-Computers) Power Macintosh 7500
+* [[Open Firmware]] 1.0.5
 
 # L2 Cache
 L2 Cache | Whetstone/s | Dhrystone/s | Cycle/s | Sieve/s | Sort
