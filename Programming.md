@@ -1,4 +1,4 @@
 # Compilers
 
-### Aztech C
-* [Aztech C Museum](https://aztecmuseum.ca/)
+### Aztec C
+* [Aztec C Museum](https://aztecmuseum.ca/)
