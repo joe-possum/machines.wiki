@@ -19,3 +19,4 @@
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
 * [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
 * [ProTERM](https://www.applearchives.com/software/intrec-proterm-apple-ii/)
+8 [a2tools](https://github.com/catseye/a2tools)
