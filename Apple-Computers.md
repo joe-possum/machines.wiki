@@ -1,5 +1,6 @@
 |Model|CPU|Clock|RAM|Machine|Open FW|
 |-----|---|-----|---|-------|-------|
+|IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||
 |Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|1.0.5|
 |Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|1.0.5|
