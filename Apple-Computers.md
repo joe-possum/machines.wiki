@@ -17,3 +17,4 @@
 ### Links
 * [Apple History.Com](https://apple-history.com/)
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
+* [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
