@@ -21,3 +21,7 @@
 </pre>
 
 * [IOGear](Switches#iogear) channel 2
+
+## Optical Drives
+* [Disassembling the optical drive door in a Mac Pro](https://discussions.apple.com/thread/7774238?sortBy=rank)
+* Hitachi-LG Data Storage DVD Rewriter, model: GH41N
