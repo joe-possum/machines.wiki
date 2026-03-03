@@ -20,3 +20,10 @@
 * [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
 * [ProTERM](https://www.applearchives.com/software/intrec-proterm-apple-ii/)
 8 [a2tools](https://github.com/catseye/a2tools)
+
+## macpro4,1 macpro5,1 CPU Trays
+### macpro4,1
+* Single CPU: 820-2482-A
+* Dual CPU: 820-2336-A
+### macpro5,1
+* Dual CPU: 820-2742-A
