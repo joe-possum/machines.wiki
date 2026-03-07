@@ -8,6 +8,8 @@
 * [Asus P9X79](System%3a-Asus-P9X79)
 ### i7-4578U
 * [Wood Horse](System%3a-Wood-Horse)
+### i7-8550U
+* [Ideapad]()
 ### i7-8700B
 * [Earth Dog](System%3a-Earth-Dog)
 ## Xeon
