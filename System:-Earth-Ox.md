@@ -27,6 +27,7 @@
 * Hitachi-LG Data Storage DVD Rewriter, model: GH41N
 
 ## CPU
+* 2x [Intel Xeon X5690](CPUs#X5690)
 <pre>
 machdep.cpu.max_basic: 11
 machdep.cpu.max_ext: 2147483656
