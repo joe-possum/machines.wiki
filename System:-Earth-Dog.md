@@ -2,6 +2,48 @@
 * [[Mac OS]] 14.3
 * [HDMI KVM](Switches#ekl81hk) channel 3
 
+### Hardware Overview:
+<pre>
+  Model Name:	Mac mini
+  Model Identifier:	Macmini8,1
+  Processor Name:	6-Core Intel Core i7
+  Processor Speed:	3.2 GHz
+  Number of Processors:	1
+  Total Number of Cores:	6
+  L2 Cache (per Core):	256 KB
+  L3 Cache:	12 MB
+  Hyper-Threading Technology:	Enabled
+  Memory:	64 GB
+  System Firmware Version:	2022.100.22.0.0 (iBridge: 21.16.4222.0.0,0)
+  OS Loader Version:	580~1337
+  Serial Number (system):	C07Y31NWJYW0
+  Hardware UUID:	69DF5B30-8A34-5D08-99D0-FDFB5E212936
+  Provisioning UDID:	69DF5B30-8A34-5D08-99D0-FDFB5E212936
+  Activation Lock Status:	Enabled
+</pre
+### Intel UHD Graphics 630:
+<pre>
+  Chipset Model:	Intel UHD Graphics 630
+  Type:	GPU
+  Bus:	Built-In
+  VRAM (Dynamic, Max):	1536 MB
+  Vendor:	Intel
+  Device ID:	0x3e9b
+  Revision ID:	0x0000
+  Metal Support:	Metal 3
+  Displays:
+DELL U2415:
+  Resolution:	1920 x 1200 (WUXGA - Widescreen Ultra eXtended Graphics Array)
+  UI Looks like:	1920 x 1200 @ 60.00Hz
+  Framebuffer Depth:	30-Bit Color (ARGB2101010)
+  Display Serial Number:	CFV9N87R12JU
+  Main Display:	Yes
+  Mirror:	Off
+  Online:	Yes
+  Rotation:	Supported
+  Adapter Type:	DVI or HDMI
+  Adapter Firmware Version:	 2.0a
+</pre>
 ### sysctl machdep.cpu
 <pre>
 machdep.cpu.mwait.linesize_min: 64
