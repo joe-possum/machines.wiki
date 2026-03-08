@@ -1,3 +1,10 @@
+# Advanced Micro Design
+## Opteron
+### 252
+* [S2882](System%3a-S2882)
+### 2218
+* [X2218](System%3a-X2218)
+
 # Intel
 ## Core
 ### i5-2415M
