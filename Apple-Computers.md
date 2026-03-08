@@ -12,7 +12,7 @@
 |Mac Pro Server|2x 6-Core Intel Xeon|3.46 GHz|64 GB|[Water Dragon](System%3a-Water-Dragon)||MacPro5,1|
 |MacBook Pro (15-inch, Mid 2012)|Quad-Core Intel Core i7|2.7 GHz|16 GB|[Water Snake](System%3a-Water-Snake)||MacBookPro9,1|
 |Mac Mini (Late 2014)|Dual-Core Intel Core i7|3 GHz|16 GB|[Wood Horse](System%3a-Wood-Horse)||Macmini7,1|
-|Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)|||
+|Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
 
 ### Links
 * [Apple History.Com](https://apple-history.com/)
