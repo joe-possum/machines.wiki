@@ -1,5 +1,35 @@
 # ATI
 * Radeon 9800 Pro Mac --- Boxed
-
+## Radeon
+### HD 2600 256 XT
+Bus | Memory
+----|-------
+PCIe 1.0 16x | 256MB GDDR3
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-2600-xt.c193)
+* [Earth Ox](System%3a-Earth-Ox)
+### HD 5770 1024
+Bus | Memory
+----|-------
+PCIe 2.0 16x | 1024MB GDDR5
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
+* [Water Dragon](System%3a-Water-Dragon)
+### RX 560
+Bus | Memory
+----|-------
+PCIe 3.0 8x | 4096MB GDDR5
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
+* [Asus P9X79](System%3a-Asus-P9X79)
 # Nvidia
-* 8600GT --- [Tss20](System%3a-Tss20)
+## GeForce
+### 6600
+Bus | Memory
+----|-------
+PCIe 1.0 16x | 256MB DDR
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
+* [Fire Dog](System%3a-Fire-Dog)
+### 8600 GT
+Bus | Memory
+----|-------
+PCIe 1.0 16x | 512 M GDDR3
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
+* [Tss20](System%3a-Tss20)
