@@ -13,6 +13,11 @@ Clock | L2 Cache | Memory | TPD | Node
 
 # IBM / Motorola
 ## PowerPC
+### 601
+Clock  | L2 Cache | TPD | Node
+-------|----------|-----|-----
+233-366|          |     | 600 nm
+* [Wood Pig](System%3a-Wood-Pig)
 ### 750
 Clock  | L2 Cache | TPD | Node
 -------|----------|-----|-----
