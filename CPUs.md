@@ -1,10 +1,23 @@
-# Advanced Micro Design
+# Advanced Micro Devices
 ## Opteron
 ### 252
+Clock | L2 Cache | Memory | TPD | Node
+------|----------|--------|-----|-----
+2600  | 1M       | DDR   | 92.5W| 90 nm
 * [S2882](System%3a-S2882)
 ### 2218
+Clock | L2 Cache | Memory | TPD | Node
+------|----------|--------|-----|-----
+2600  | 2x 1M    | DDR2   | 95W | 90 nm
 * [X2218](System%3a-X2218)
 
+# IBM / Motorola
+## PowerPC
+### 750
+Clock  | L2 Cache | TPD | Node
+-------|----------|-----|-----
+233-366| 256-1024k| 5.6-8.9W | 250 nm
+* [Metal Snake](System%3a-Metal-Snake)
 # Intel
 ## Core
 ### i5-2415M
