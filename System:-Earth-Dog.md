@@ -20,7 +20,7 @@
   Hardware UUID:	69DF5B30-8A34-5D08-99D0-FDFB5E212936
   Provisioning UDID:	69DF5B30-8A34-5D08-99D0-FDFB5E212936
   Activation Lock Status:	Enabled
-</pre
+</pre>
 ### Intel UHD Graphics 630:
 <pre>
   Chipset Model:	Intel UHD Graphics 630
