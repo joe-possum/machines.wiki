@@ -18,3 +18,7 @@
 ### X5690
 * [Earth Ox](System%3a-Earth-Ox)
 * [Water Dragon](System%3a-Water-Dragon)
+
+# Western Design Center
+### 65C816
+* [Fire Tiger](System%3aFire-Tiger)
