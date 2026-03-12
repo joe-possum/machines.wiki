@@ -1,6 +1,12 @@
 # ATI
-* Radeon 9800 Pro Mac --- Boxed
 ## Radeon
+### 9800 Pro Mac
+Bus | Memory
+----|-------
+AGP Pro 8x | 128MB DDR
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-9800-pro-mac-edition.c2233)
+* Boxed Nixi/ZWave
+
 ### HD 2600 256 XT
 Bus | Memory
 ----|-------
@@ -19,6 +25,13 @@ Bus | Memory
 PCIe 3.0 8x | 4096MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
+## Rage
+### 128 Pro
+Bus | Memory
+----|-------
+AGP | 16MB
+* Boxed Nixi/ZWave
+
 # Nvidia
 ## GeForce
 ### 6600
@@ -33,3 +46,10 @@ Bus | Memory
 PCIe 1.0 16x | 512 M GDDR3
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
 * [Tss20](System%3a-Tss20)
+## Quadro
+### FX 570
+Bus | Memory
+----|-------
+PCIe 1.0 16x | 256 M GDDR2
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
+* Boxed Nixi/Zwave
