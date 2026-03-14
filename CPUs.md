@@ -1,16 +1,21 @@
 # Advanced Micro Devices
 ## Opteron
 ### 252
-Clock | L2 Cache | Memory | TPD | Node
-------|----------|--------|-----|-----
-2600  | 1M       | DDR   | 92.5W| 90 nm
+Clock | L1 Cache |L2 Cache | Memory | TPD | Node
+------|----------|----------|--------|-----|-----
+2600  | 128k     | 1M       | DDR   | 92.5W| 90 nm
 * [S2882](System%3a-S2882)
 ### 2218
-Clock | L2 Cache | Memory | TPD | Node
-------|----------|--------|-----|-----
-2600  | 2x 1M    | DDR2   | 95W | 90 nm
+Clock | L1 Cache | L2 Cache | Memory | TPD | Node
+------|----------|----------|--------|-----|-----
+2600  | 128k/core| 1M/core  | DDR2   | 95W | 90 nm
 * [X2218](System%3a-X2218)
-
+## Ryzen 7
+### 3700U
+Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node
+------|----------|----------|----------|--------|-----|-----
+2300  | 96k/core | 512k/core| 4M shared| DDR4   | 15W | 12 nm
+* [E595](System%3a-E595)
 # IBM / Motorola
 ## PowerPC
 ### 601
