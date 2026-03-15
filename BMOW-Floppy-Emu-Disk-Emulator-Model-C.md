@@ -4,3 +4,7 @@
 
 ## Links
 * [BMOW](https://www.bigmessowires.com/floppy-emu/)
+
+### Categories
+* [[Floppy Drives, Emulators and Disks]]
+* [[Apple Computers]]
