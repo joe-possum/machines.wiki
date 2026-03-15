@@ -27,6 +27,7 @@
 ||[Laird RM191 Dev Kit](https://www.ezurio.com/documentation/user-guide-rm1xx-development-kit)| [RM191](https://www.ezurio.com/wireless-modules/lorawan-solutions/sentrius-rm1xx-lora-ble-module), nRF51822, SX1272||4.1||
 |4x|[Olimex MOD-WIFI-ESP8266-DEV](https://www.olimex.com/Products/IoT/ESP8266/MOD-WIFI-ESP8266-DEV/open-source-hardware)|[ESP8266]()|2.4GHz (b,g,n)||||
 ||[P-Nucleo-WB55](https://www.st.com/resource/en/user_manual/dm00517423.pdf)|[STM32WB55RG](https://www.st.com/en/microcontrollers-microprocessors/stm32wb55rg.html?ecmp=tt9470_gl_link_feb2019&rt=um&id=UM2435)||5.4|256k|
+||[BM78 PICtail](https://www.microchip.com/en-us/development-tool/BM-78-PICTAIL)|[BM78](https://www.microchip.com/en-us/product/bm78)||5.0||
 
 ## Arduino Board Manager URLs
 * https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
