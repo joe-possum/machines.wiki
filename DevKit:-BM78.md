@@ -1,3 +1,10 @@
+### BLE Advertisement
+<pre>
+34:01:49:02:4b:fd (public)
+  Packet type: Connectable, Scannable (Legacy)
+    Complete Local Name: "Dual-SPP"
+    Flags: 0b000010 LE General Discoverable Mode
+</pre>
 ### BTChatv004.exe
 BTChatv004.exe can be run using WINE.  COMx port maps to /dev/ttyACMy; see symlinks in ~/.wine/dosdevices/.
 <pre>
