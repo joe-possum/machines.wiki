@@ -4,6 +4,12 @@ BTChatv004.exe can be run using WINE.  COMx port maps to /dev/ttyACMy; see symli
 $ realpath /dev/serial/by-id/*MCP2200*
 /dev/ttyACM3
 </pre>
+<pre>
+$ ls -og ~/.wine/dosdevices/|grep ttyACM3
+lrwxrwxrwx 1 12 Mar 15 16:16 com14 -> /dev/ttyACM3
+</pre>
+
+<img width="624" height="683" alt="image" src="https://github.com/user-attachments/assets/f4927f63-f45a-4915-9eaf-2cedb0cb5319" />
 
 ### dmsg
 <pre>
