@@ -1,3 +1,17 @@
+### C64
+* User' Guide
+* Programmer's Reference Guide
+* Introduction To BASIC Part I
+
+### 1541 Floppy Drive
+Media | Capacity
+------|---------
+5¼" DD| 170k
+* User's Guide
+
+### MODEM 1200
+* 1200 baud
+
 ### Diagnostic
 * IEC Plug
 * 2x 586220 Control Port Dongle
