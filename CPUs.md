@@ -30,7 +30,7 @@ Clock  | L2 Cache | TPD | Node
 * [Metal Snake](System%3a-Metal-Snake)
 # Intel
 ### i8085
-* [MinMax8085 Kit](Kit%3a-MinMax8085-Kit)
+* [MiniMax8085 Kit](Kit%3a-MiniMax8085-Kit)
 ## Core
 ### i5-2415M
 * [Macbook Pro (13-inch, Early 2011)]()
