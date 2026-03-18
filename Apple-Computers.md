@@ -22,8 +22,10 @@
 8 [a2tools](https://github.com/catseye/a2tools)
 
 ## macpro4,1 macpro5,1 CPU Trays
+Single CPU boards are identical ... except the SCM firmware which can not be reprogrammed by mere mortals.  Issues with fans reported when SCM version mismatch between mainboard and CPU tray. 
 ### macpro4,1
-* Single CPU: 820-2482-A
-* Dual CPU: 820-2336-A
+* Single CPU: 820-2482-A --- SCM 1.39f5
+* Dual CPU: 820-2336-A --- SCM 1.39f5
 ### macpro5,1
-* Dual CPU: 820-2742-A
+* Single CPU: 820-2482-A --- SCM 1.39f11
+* Dual CPU: 820-2742-A --- SCM 1.39f11
