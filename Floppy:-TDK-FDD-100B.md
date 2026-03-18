@@ -26,3 +26,6 @@ Actually appear to contain TEAC FD-05PUW.
 1474560 bytes (1.5 MB, 1.4 MiB) copied, 27.5207 s, 53.6 kB/s
 </pre>
 Just a touch below the oft advertised 12MB/S.
+
+# Categories
+* [[Floppy Drives, Emulators and Disks]]
