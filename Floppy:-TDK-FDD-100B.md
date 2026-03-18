@@ -19,7 +19,7 @@ Actually appear to contain TEAC FD-05PUW.
 [1466409.100753] sd 6:0:0:0: [sde] Attached SCSI removable disk
 </pre>
 
-### time dd if=/dev/sde of=/dev/null 
+### dd if=/dev/sde of=/dev/null 
 <pre>
 2880+0 records in
 2880+0 records out
