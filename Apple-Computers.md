@@ -7,7 +7,7 @@
 |iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|4.2.0f4|PowerBook4,1|
 |Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|4.4.8f2|PowerMac3,6|
 |Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|4.9.4f1|PowerMac10,2|
-|Power Mac G5|PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|5.2.7f1|PowerMac11,2|
+|Power Mac G5|2x PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|5.2.7f1|PowerMac11,2|
 |Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||MacPro5,1*|
 |Mac Pro Server|2x 6-Core Intel Xeon|3.46 GHz|64 GB|[Water Dragon](System%3a-Water-Dragon)||MacPro5,1|
 |MacBook Pro (15-inch, Mid 2012)|Quad-Core Intel Core i7|2.7 GHz|16 GB|[Water Snake](System%3a-Water-Snake)||MacBookPro9,1|
