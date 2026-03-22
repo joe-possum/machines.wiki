@@ -19,7 +19,8 @@
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
 * [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
 * [ProTERM](https://www.applearchives.com/software/intrec-proterm-apple-ii/)
-8 [a2tools](https://github.com/catseye/a2tools)
+* [a2tools](https://github.com/catseye/a2tools)
+* [G4 Cube PS replacement](https://www.edretrotech.com/2021/02/power-mac-g4-cube-power-supply.html)
 
 ## macpro4,1 macpro5,1 CPU Trays
 Single CPU boards are identical ... except the SCM firmware which can not be reprogrammed by mere mortals.  Issues with fans reported when SCM version mismatch between mainboard and CPU tray. 
