@@ -114,3 +114,6 @@ hw.tbfrequency = 33330518
 hw.memsize = 17179869184
 hw.availcpu = 2
 </pre>
+
+# Software
+* [Elgato EyeTV 3](Software#Elgato%20EyeTV%203)
