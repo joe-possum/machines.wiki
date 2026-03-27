@@ -7,4 +7,4 @@
 * [[Pioneer CLD-V2800]]
 
 ## Capacitance Electronic Disc
-* [[RCA RJT 300]]
+* [[RCA SJT 300]]
