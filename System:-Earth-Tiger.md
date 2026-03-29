@@ -6,5 +6,5 @@
 
 <img width="760" height="736" alt="image" src="https://github.com/user-attachments/assets/fbb9fe43-9b4c-4b77-856c-7b0ece6f4ce6" />
 
-* [[MacOS]] 10.2.8
+* [[Mac OS]] 10.2.8
 * [[Apple Computers]]
