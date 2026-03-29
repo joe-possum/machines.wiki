@@ -19,7 +19,7 @@
 
 ###  PCI Slots
 * [[Adaptec AVA 2906]]
-* [[ATI Rage 128]]
+* [ATI Rage 128](Graphics-Cards#rage)
 
 # Links
 * [[Mac OS]] 9.2 & 10.2.8
