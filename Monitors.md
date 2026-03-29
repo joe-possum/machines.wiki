@@ -1,0 +1,1 @@
+* [NEC EA241WM](Monitor%3a-NEC-EA241WM) --- VGA, DVI
