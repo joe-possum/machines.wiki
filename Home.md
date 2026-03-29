@@ -4,10 +4,10 @@ Welcome to the machines wiki!
 * [[Hand Tools]]
 * [[Power Tools]]
 * [[Apple Computers]]
+* [[Graphics Cards]]
 * [[Keyboards]]
 * [[Mice]]
 * [[Monitors]]
-* [[Video Cards]]
 
 # GeekBench
 Machine|v5|v6|v5 GPU|v6 OpenCL|v6 Metal
