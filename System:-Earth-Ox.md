@@ -22,6 +22,17 @@
 
 * [IOGear](Switches#iogear) channel 2
 
+# Disks
+### Slot 1
+* Western Digital Ice Pack 776283
+* ADATA SU800
+### Slot 2
+* Western Digital WD2003FYYS
+### Slot 3
+* Western Digital WD2003FYPS (Missing 2 screws from skid)
+### Slot 4
+* HP (Seagate) MB4000GCWDC
+
 ## Optical Drives
 * [Disassembling the optical drive door in a Mac Pro](https://discussions.apple.com/thread/7774238?sortBy=rank)
 * Hitachi-LG Data Storage DVD Rewriter, model: GH41N
