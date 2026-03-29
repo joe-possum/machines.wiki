@@ -4,6 +4,7 @@
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
 |Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|1.0.5|68|
 |Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|1.0.5|69|
+|Power Macintosh G3|PowerPC 750|300 MHz|256 MB|Earth Tiger|(System%3a-Earth-Tiger)||PowerMac1,1|
 |iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|4.2.0f4|PowerBook4,1|
 |Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|4.4.8f2|PowerMac3,6|
 |Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|4.9.4f1|PowerMac10,2|
