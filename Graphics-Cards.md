@@ -26,6 +26,12 @@ PCIe 3.0 8x | 4096MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
 ## Rage
+### 128
+Bus | Memory
+----|-------
+AGP | 16MB
+* [Earth Tiger](System%3a-Earth-Tiger)
+
 ### 128 Pro
 Bus | Memory
 ----|-------
