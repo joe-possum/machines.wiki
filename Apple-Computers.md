@@ -9,7 +9,8 @@
 |Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|4.4.8f2|PowerMac3,6|
 |Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|4.9.4f1|PowerMac10,2|
 |Power Mac G5|2x PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|5.2.7f1|PowerMac11,2|
-|Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||MacPro5,1*|
+|Mac Mini|Intel Core Duo|1.66 GHz|512 MB|[Fire Pig](System%3a-Fire-Pig)||Macmini1,1|
+|Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||MacPro4,1*|
 |Mac Pro Server|2x 6-Core Intel Xeon|3.46 GHz|64 GB|[Water Dragon](System%3a-Water-Dragon)||MacPro5,1|
 |MacBook Pro (15-inch, Mid 2012)|Quad-Core Intel Core i7|2.7 GHz|16 GB|[Water Snake](System%3a-Water-Snake)||MacBookPro9,1|
 |Mac Pro (2013)|Intel Xeon E5-1650 v2|3.5 GHz|64 GB|[Wood Sheep](System%3a-Wood-Sheep)||Macpro6,1|
@@ -17,6 +18,7 @@
 |Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
 
 ### Links
+* [[Mac OS]]
 * [Apple History.Com](https://apple-history.com/)
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
 * [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
