@@ -1,0 +1,11 @@
+### 10.6.3
+* [Fire Dog](System%3a-Fire-Dog)
+
+<img width="642" height="340" alt="image" src="https://github.com/user-attachments/assets/02952397-7516-4eec-bee4-ed659f51ffa9" />
+
+### 12.8.3.1
+*[Earth-Ox](System%3a-Earth-Ox)
+
+<img width="712" height="409" alt="image" src="https://github.com/user-attachments/assets/39fa709c-7461-426a-8c35-9bfcdb2a8539" />
+
+* [Software](System%3a-Software#music)
