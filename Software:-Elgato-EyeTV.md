@@ -6,3 +6,11 @@ Universal Binary
 
 <img width="696" height="524" alt="image" src="https://github.com/user-attachments/assets/ab3f1d94-39d5-4152-acba-25b1f08c9b4d" />
 
+### Hardware Support
+<img width="722" height="508" alt="image" src="https://github.com/user-attachments/assets/5c85698b-2029-413a-a8b9-d41a5e22147d" />
+
+<img width="541" height="367" alt="image" src="https://github.com/user-attachments/assets/fac00ecf-8af7-410d-98b9-14d237046b89" />
+
+<img width="538" height="367" alt="image" src="https://github.com/user-attachments/assets/142c5c0f-7b19-4e74-91cc-1b39394e6b00" />
+
+<img width="537" height="368" alt="image" src="https://github.com/user-attachments/assets/d0d3a134-f69f-4041-a805-189cbef3b966" />
