@@ -10,7 +10,7 @@
 <img width="396" height="306" alt="image" src="https://github.com/user-attachments/assets/a6ba9fbf-5ff1-47cc-9f71-8edfef653a84" />
 
 ### 17.6
-* [Wood-Sheep](Syste%3a-Wood-Sheep)
+* [Wood-Sheep](System%3a-Wood-Sheep)
 
 <img width="396" height="312" alt="Screen Shot 2026-04-01 at 7 17 26 AM" src="https://github.com/user-attachments/assets/9358f35d-042d-436e-947d-c2f79d64f467" />
 
