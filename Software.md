@@ -1,6 +1,10 @@
 ### Graphics
 * [GIMP](Software%3a-GIMP)
 
+### Music
+* [iTunes](Software%3a-iTunes)
+* [Logic Pro](Software%3a-Logic-Pro)
+
 ### Video
 * [Elgato EyeTV](Software%3a-Elgato-EyeTV)
 * [VLC](Software%3a-VLC)
