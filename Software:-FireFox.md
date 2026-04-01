@@ -6,3 +6,7 @@
 ### 140.8.0esr
 * [Asus P9X79](System%3a-Asus-P9X79)
 <img width="740" height="403" alt="image" src="https://github.com/user-attachments/assets/9dfbd028-1f33-426d-91a6-0c6c4ecd1387" />
+
+### 149.0
+* [Wood-Sheep](System%3a-Wood-Sheep)
+<img width="842" height="527" alt="Screen Shot 2026-04-01 at 7 39 59 AM" src="https://github.com/user-attachments/assets/4c2e88a4-6bb2-415b-b7d9-84d6302256c9" />
