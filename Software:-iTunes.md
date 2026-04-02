@@ -8,4 +8,4 @@
 
 <img width="712" height="409" alt="image" src="https://github.com/user-attachments/assets/39fa709c-7461-426a-8c35-9bfcdb2a8539" />
 
-* [Software](System%3a-Software#music)
+* [Software](Software#music)
