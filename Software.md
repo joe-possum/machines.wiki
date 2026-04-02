@@ -1,3 +1,6 @@
+### Editor
+* [TextEdit](Software%3a-TextEdit)
+
 ### Graphics
 * [GIMP](Software%3a-GIMP)
 
@@ -7,6 +10,8 @@
 
 ### Utility
 * [Finder](Software%3a-Finder)
+* [Preview](Software%3a-Preview)
+* [Terminal](Software%3a-Terminal)
 
 ### Video
 * [Elgato EyeTV](Software%3a-Elgato-EyeTV)
