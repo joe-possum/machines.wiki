@@ -1,6 +1,6 @@
 # Terminal
 
-### 10.5.8
+### 2.0.2
 * [Fire Dog](System%3a-Fire-Dog)
 
 <img width="366" height="280" alt="image" src="https://github.com/user-attachments/assets/a07dec2e-2d35-4601-809a-38b78146cae7" />
