@@ -8,6 +8,7 @@
 ### 10.13.6
 * [Earth-Ox](System%3a-Earth-Ox)
 
+<img width="396" height="307" alt="image" src="https://github.com/user-attachments/assets/89e87efd-e4be-4bb8-a5b4-4e867ac6a7fb" />
 
 ### 12.5
 * [Wood Sheep](System%3a-Wood-Sheep)
