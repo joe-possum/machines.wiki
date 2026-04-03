@@ -1,3 +1,4 @@
+# Apple iTunes
 ### 10.6.3
 * [Fire Dog](System%3a-Fire-Dog)
 
@@ -9,3 +10,9 @@
 <img width="712" height="409" alt="image" src="https://github.com/user-attachments/assets/39fa709c-7461-426a-8c35-9bfcdb2a8539" />
 
 * [Software](Software#music)
+
+## Apple Music
+### 1.0.6.10
+* [Water-Snake](System%3a-Water-Snake)
+
+<img width="712" height="454" alt="image" src="https://github.com/user-attachments/assets/9b163876-193c-4b7d-adda-3c1719909da3" />
