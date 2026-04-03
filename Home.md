@@ -8,6 +8,7 @@ Welcome to the machines wiki!
 * [[Keyboards]]
 * [[Mice]]
 * [[Monitors]]
+* [[SCSI]]
 
 # GeekBench
 Machine|v5|v6|v5 GPU|v6 OpenCL|v6 Metal
