@@ -1,7 +1,7 @@
 * 7.6.1 [Water Rooster](System%3a-Water-Rooster)
 * 9.0.4 [Wood Pig](System%3a-Wood-Pig)
 * 9.1 [Fire Ox](System%3a-Fire-Ox)
-* 9.2.2 [Water Sheep](System%3a-Water-Sheep)
+* 9.2.2 [Earth Tiger](System%3a-Earth-Tiger), [Water Sheep](System%3a-Water-Sheep)
 * 10.2.8 [Earth Tiger](System%3a-Earth-Tiger)
 * 10.4.11 Tiger [Wood Dog](System%3a-Wood-Dog), [Water Sheep](System%3a-Water-Sheep), [Metal Snake](System%3a-Metal-Snake)
 * 10.5.1 Leopard [Fire Pig](System%3a-Fire-Pig)
