@@ -14,6 +14,7 @@
 ### Screen Capture
 * [Command/&#63743;/&#8984;]-[Shift]-[3] - entire screen
 * [Command/&#63743;/&#8984;]-[Shift]-[4] - Select region
+* [Command/&#63743;/&#8984;]-[Shift]-[4] [Space] - Select window (includes shading)
 
 ### Open Firmware on Some Hardware
 * [[Open Firmware]]
