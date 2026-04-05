@@ -1,5 +1,7 @@
 ### Bluetooth Modules
-* 2x [BM832E](https://github.com/user-attachments/files/26491235/BlueNor_BM832A_datasheets.pdf) Location: SiW917 Drawer
+* Location: Mouser box
+* 2x [BM832E](https://github.com/user-attachments/files/26491235/BlueNor_BM832A_datasheets.pdf)
+* 1x BGM113
 
 
 ### Crystals
