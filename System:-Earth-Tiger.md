@@ -17,6 +17,12 @@
 
 <img width="760" height="736" alt="image" src="https://github.com/user-attachments/assets/fbb9fe43-9b4c-4b77-856c-7b0ece6f4ce6" />
 
+### RAM
+* [MT8LSDT3264AG-13ED2](RAM#MT8LSDT3264AG-13ED2)
+* [MT8LSDT3264AG-13ED2](RAM#MT8LSDT3264AG-13ED2)
+* [MT8LSDT1664AG-133E1](RAM#MT8LSDT1664AG-133E1)
+* [KMM366S1623CT-GL](RAM#KMM366S1623CT-GL)
+
 ###  PCI Slots
 * [[Adaptec AVA 2906]]
 * [ATI Rage 128](Graphics-Cards#rage)
