@@ -27,6 +27,10 @@ Four DIMM slots support up to 1GB of PC100 SDRAM using the following DIMMs:
 * [MT8LSDT1664AG-133E1](RAM#MT8LSDT1664AG-133E1)
 * [KMM366S1623CT-GL](RAM#KMM366S1623CT-GL)
 
+### Disks
+* [Quantum Fireball EX6.4](ATA#Fireball%20EX6.4)
+* [Maxtor 51023H2](ATA#51023H2)
+
 ###  PCI Slots
 * [[Adaptec AVA 2906]]
 * [ATI Rage 128](Graphics-Cards#rage)
