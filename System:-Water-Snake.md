@@ -1,5 +1,9 @@
 <img width="590" height="232" alt="Screen Shot 2026-02-01 at 11 12 08 AM" src="https://github.com/user-attachments/assets/940fd5ae-6136-47ca-89e9-8f16ed5d52ed" />
 
+* [[Mac OS]] 10.15.7
+* [Apple](Apple-Computers) MacBook Pro (15-inch, Mid 2012)
+* [Everymac](https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-core-i7-2.7-15-mid-2012-unibody-usb3-specs.html)
+
 ## Hardware Overview
 <pre>
 Model Name:	MacBook Pro
@@ -59,5 +63,3 @@ Color LCD:
   gMux Version:	1.9.23
   Metal:	Supported, feature set macOS GPUFamily1 v4
 </pre>
-* [[Mac OS]] 10.15.7
-* [Apple](Apple-Computers) MacBook Pro (15-inch, Mid 2012)
