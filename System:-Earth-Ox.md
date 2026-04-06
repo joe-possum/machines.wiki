@@ -1,6 +1,10 @@
 ![Screen Shot 2024-11-05 at 10 48 37 PM](https://github.com/user-attachments/assets/d81080ad-86fd-4462-b38b-a1f9d60b92be)
 <img width="300" height="519" alt="image" src="https://github.com/user-attachments/assets/61d4c5aa-a041-4448-8bf3-217c481aa667" />
 
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/mac_pro/specs/mac-pro-eight-core-2.93-early-2009-nehalem-specs.html)
+* [IOGear](Switches#iogear) channel 2
+
 # Hardware Overview:
 <pre>
   Model Name:				Mac Pro
@@ -19,8 +23,6 @@
   Serial Number (processor tray):	J593802F51LUE     
   Hardware UUID:			ACBCD296-2A11-5318-9FFD-67BEEA398532
 </pre>
-
-* [IOGear](Switches#iogear) channel 2
 
 # Disks
 ### Slot 1
