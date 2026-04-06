@@ -1,6 +1,7 @@
 ![WoodDog](https://github.com/user-attachments/assets/8036a8db-c0e8-4b6d-824e-fc3322963678)
 * [[Mac OS]] 10.4.11
 * [Apple](Apple-Computers) Mac Mini G4
+* [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac_mini_g4_1.5.html)
 * Geekbench 2: 800
 * Open Mark 1.60: 500 FPS
 
