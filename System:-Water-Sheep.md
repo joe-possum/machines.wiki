@@ -3,6 +3,7 @@
 
 * [[Mac OS]] 10.4.11
 * [Apple](Apple-Computers) Power Mac G4
+* [Everymac](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.25_dp_mdd.html)
 
 ## Hardware Overview:
 <pre>
