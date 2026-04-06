@@ -7,6 +7,7 @@
 * [VGA KVM](Switches#eKL81UA) channel 6
 * [[Mac OS]] 9.0.4
 * [Apple](Apple-Computers) Power Macintosh 7500
+* [Everymac](https://everymac.com/systems/apple/powermac/specs/powermac_7500_100.html)
 * [[Open Firmware]] 1.0.5
 
 # L2 Cache
