@@ -16,6 +16,8 @@
 
 * [[Open Firmware]]
 * [VGA KVM](Switches#eKL81UA) channel 7
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/ibook/specs/ibook_500.html)
 
 ### Open Firmware
 Press [option][command][o][f] during boot
