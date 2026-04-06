@@ -3,6 +3,7 @@
 
 * [[Mac OS]] 9.1
 * [Apple](Apple-Computers) Power Macintosh 8600
+* [Everymac](https://everymac.com/systems/apple/powermac/specs/powermac_8600_300.html)
 * [[Open Firmware]] 1.0.5
 
 <img width="722" height="793" alt="image" src="https://github.com/user-attachments/assets/caaf6766-f545-4ffd-b33b-5ebc1dd8baad" />
