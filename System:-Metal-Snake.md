@@ -1,6 +1,8 @@
 ![MetalSnake](https://github.com/user-attachments/assets/659eed46-af23-4865-b605-fc7b5239360f)
 * [[Mac OS]] 10.4.11
 * [Apple](Apple-Computers) iBook
+* [Everymac](https://everymac.com/systems/apple/ibook/specs/ibook_500.html)
+
 # Hardware Overview
 |||
 |---|---|
@@ -16,8 +18,6 @@
 
 * [[Open Firmware]]
 * [VGA KVM](Switches#eKL81UA) channel 7
-* [[Apple Computers]]
-* [Everymac](https://everymac.com/systems/apple/ibook/specs/ibook_500.html)
 
 ### Open Firmware
 Press [option][command][o][f] during boot
