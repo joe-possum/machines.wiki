@@ -4,6 +4,8 @@
 * [[Mac OS]] 10.13.6 High Sierra
 * [HDMI KVM](Switches#ekl81hk) channel 4
 * [Starview KVM](Switches#ekl81hk) channel 3
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/mac_pro/specs/mac-pro-twelve-core-2.66-mid-2012-westmere-server-specs.html)
 
 Hardware Overview:
 <pre>
