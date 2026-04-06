@@ -38,3 +38,4 @@ Four DIMM slots support up to 1GB of PC100 SDRAM using the following DIMMs:
 # Links
 * [[Mac OS]] 9.2 & 10.2.8
 * [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_300_bl.html)
