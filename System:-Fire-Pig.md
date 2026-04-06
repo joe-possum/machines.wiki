@@ -1,5 +1,8 @@
 <img width="321" height="365" alt="image" src="https://github.com/user-attachments/assets/38df2050-490c-4d7f-87a1-3ade84e2159b" />
 
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac_mini_cd_1.66.html)
+
 ### Hardware Overview:                                                             
 <pre>                                                                               
   Model Name:	Mac mini                                                         
