@@ -1,3 +1,9 @@
+
+<img width="200" height="336" alt="image" src="https://github.com/user-attachments/assets/75a80b47-3d48-41a9-a11c-0db518daf500" />
+
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/mac_pro/specs/mac-pro-six-core-3.5-xeon-e5-gray-black-cylinder-late-2013-specs.html)
+
 ### Hardware Overview
 <pre>
   Model Name:	Mac Pro
