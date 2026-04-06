@@ -3,6 +3,7 @@
 
 * [[Mac OS]] 10.5.8
 * [Apple](Apple-Computers) Mac Pro G5
+* [Everymac](https://everymac.com/systems/apple/powermac_g5/specs/powermac_g5_dual_2.3.html)
 * Xcode 3.1.4
 * QuickTime: 7.3.0
 * [HDMI KVM](Switches#ekl81hk) channel 7
