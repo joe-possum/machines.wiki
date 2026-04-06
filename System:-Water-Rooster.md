@@ -10,6 +10,7 @@
 
 * [[Mac OS]] 7.6.1
 * [Apple](Apple-Computers) Macintosh Quadra 650
+* [Everymac](https://everymac.com/systems/apple/mac_quadra/specs/mac_quadra_650.html)
 * [[Vintage Macintosh Links]]
 
 * [[BlueSCSI v2]]
