@@ -1,3 +1,9 @@
+### 3.1.4
+
+* [Fire-Dog](System%3a-Fire-Dog)
+
+<img width="366" height="343" alt="image" src="https://github.com/user-attachments/assets/fade5aa5-755c-41d0-b3f7-e044f8d29e81" />
+
 ### 10.1
 * [Earth-Ox](System%3a-Earth-Ox)
 
