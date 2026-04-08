@@ -1,5 +1,5 @@
 ### Development
-* {Xcode](Software%3a-Xcode)
+* [Xcode](Software%3a-Xcode)
 
 ### Editor
 * [TextEdit](Software%3a-TextEdit)
