@@ -15,4 +15,9 @@
 
 <img width="642" height="342" alt="image" src="https://github.com/user-attachments/assets/d4ff507e-74bb-4d1d-b2c1-c9fc81ee0788" />
 
+### 26.3
+* [Earth-Dog](System%3a-Earth-Dog)
+
+<img width="642" height="331" alt="image" src="https://github.com/user-attachments/assets/dcb9696d-83f7-44bc-b899-e89d2aaef1c4" />
+
 * [Software](Software#development)
