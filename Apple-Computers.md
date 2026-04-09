@@ -2,7 +2,7 @@
 |-----|---|-----|---|-------|-------|---|
 |IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)|||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
-|Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |  |
+|Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |67|
 |Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|1.0.5|68|
 |Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|1.0.5|69|
 |Power Macintosh G3|PowerPC 750|300 MHz|256 MB|[Earth Tiger](System%3a-Earth-Tiger)||PowerMac1,1|
