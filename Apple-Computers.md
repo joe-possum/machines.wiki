@@ -22,6 +22,7 @@
 * [[Mac OS]]
 * [Apple History.Com](https://apple-history.com/)
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
+* [Apple Support](https://support.apple.com/en-us/docs/mac)
 * [pyProDOS](https://pypi.org/project/pyprodos/0.4.0/)
 * [ProTERM](https://www.applearchives.com/software/intrec-proterm-apple-ii/)
 * [a2tools](https://github.com/catseye/a2tools)
