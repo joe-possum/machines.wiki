@@ -19,6 +19,15 @@ Bus | Memory
 PCIe 2.0 16x | 1024MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
+
+### RX 580
+Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
+Bus | Memory
+----|-------
+PCIe 3.0 16x | 8192MB GDDR5
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
+* Boxed Nixi/ZWave
+
 ### RX 560
 Bus | Memory
 ----|-------
