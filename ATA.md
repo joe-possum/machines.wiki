@@ -20,6 +20,9 @@ Super Multi DVD Drive
 * ATA-5 / Ultra ATA/66
 * [Earth-Tiger](System%3a-Earth-Tiger)
 
+### Fireball Plus LM
+* 30.0 G
+
 ## Seagate
 ### Barracuda LP
 * 2 TB
