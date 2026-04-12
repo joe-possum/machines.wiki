@@ -20,3 +20,9 @@
 * [Datasheet](https://github.com/user-attachments/files/26489584/KMM366S1623CT.PDF)
 * 128MB PC100, 8x 128-Mbit
 * 1x packed Z-Wave/Nixi
+
+# DDR2
+## Crucial / Micron
+### MT8HTF12864AZ-800M1
+* 128MB PC2-6400, 8x 128-Mbit
+* 4x [D915](System%3a-D915)
