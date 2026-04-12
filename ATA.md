@@ -1,0 +1,32 @@
+# PATA/SATA Adapters, Drives and Emulators
+
+# Drives
+## LG
+### GSA-4163B
+Super Multi DVD Drive
+* ATAPI
+* ROM VER A104
+* May 2005
+* [D915](System%3a-D915)
+
+## Maxtor
+### 51023H2
+* 10.2 GB
+* [Earth-Tiger](System%3a-Earth-Tiger)
+
+## Quantum
+### Fireball EX6.4
+* 6.4 GB
+* ATA-5 / Ultra ATA/66
+* [Earth-Tiger](System%3a-Earth-Tiger)
+
+## Seagate
+### Barracuda LP
+* 2 TB
+* SATA
+* [D915](System%3a-D915)
+
+### Barracuda 7200.12
+* 250 GB
+* SATA
+* [D915](System%3a-D915)
