@@ -5,6 +5,9 @@
 ### Commodore
 * [[Floppy: Commodore 1541]]
 
+### Panasonic
+* JU-256A798PC --- [D915](System%3a-D915) 3-&frac12;"
+
 ### USB
 * [[Floppy: TDK FDD-100B]] --- 3-&frac12;"
 ### Emulators
