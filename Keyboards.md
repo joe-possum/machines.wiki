@@ -7,3 +7,5 @@
 ### USB
 * [Apple Pro Keyboard M7803](Keyboard%3a-Apple-M7803)
 
+### PS/2
+* [ASUS SK-1688](Keyboard%3a-ASUS-SK-1688)
