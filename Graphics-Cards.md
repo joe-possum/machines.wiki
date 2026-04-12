@@ -35,11 +35,13 @@ PCIe 3.0 8x | 4096MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
 ## Rage
-### 128
+### 128 GL
+* PN 109-57400-00
+* Apple? 630-2858
 Bus | Memory
 ----|-------
 AGP | 16MB
-* [Earth Tiger](System%3a-Earth-Tiger)
+* [Earth Tiger](System%3a-Earth-Tiger) --- Seems consistent with dodgy firmware: shading in OS 10.2 is broken; Open Firmware / Apple Logo progress bar do not appear, OS 9 / X boot progress is first graphic; booting from 10.4 CD, no graphics.
 
 ### 128 Pro
 Bus | Memory
