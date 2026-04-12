@@ -33,3 +33,9 @@ Super Multi DVD Drive
 * 250 GB
 * SATA
 * [D915](System%3a-D915)
+
+# Emulation
+## OWC
+### OWCSSDMXLE120
+* 120 GB
+* SATA via IDE2SATA adapter
