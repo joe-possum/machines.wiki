@@ -38,9 +38,10 @@ PCIe 3.0 8x | 4096MB GDDR5
 ### 128 GL
 * PN 109-57400-00
 * Apple? 630-2858
+
 Bus | Memory
 ----|-------
-AGP | 16MB
+PCI 32-bit 66 MHz | 16MB
 * [Earth Tiger](System%3a-Earth-Tiger) --- Seems consistent with dodgy firmware: shading in OS 10.2 is broken; Open Firmware / Apple Logo progress bar do not appear, OS 9 / X boot progress is first graphic; booting from 10.4 CD, no graphics.
 
 ### 128 Pro
