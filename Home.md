@@ -8,6 +8,7 @@ Welcome to the machines wiki!
 * [[Keyboards]]
 * [[Mice]]
 * [[Monitors]]
+* [[RAM]]
 * [[SCSI]]
 * [[Software]]
 
