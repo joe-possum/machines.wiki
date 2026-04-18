@@ -14,3 +14,4 @@
 Conversion to Mac. 
 * [Flashing an Adaptec AHA-2940UW to Mac](https://tinkerdifferent.com/threads/flashing-an-adaptec-aha-2940uw-to-mac.147/)
 * [Archived page from xlr8yourmac](https://web.archive.org/web/19990922121133/http://www.xlr8yourmac.com/tips/adaptecConvert.html)
+* [SST29EE010 Datasheet](https://github.com/user-attachments/files/26859874/SST29EE010.PDF)
