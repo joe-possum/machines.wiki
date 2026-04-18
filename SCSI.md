@@ -11,3 +11,7 @@
 ## Cables
 ### 68 pin
 * 5 ft 6 connector: taps at 19, 29, 39, 49 & 59 inches
+
+## Adapters
+### 68 pin wide to SCA 80
+* 1x
