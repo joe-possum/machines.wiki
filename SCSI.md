@@ -2,7 +2,12 @@
 
 ## Adapters
 * [Adaptec AHA-2940U2W](SCSI%3a-AVA2940U2W)
+* [Adaptec AHA-2940UW](SCSI%3a-AVA2940UW)
 * [Adaptec AVA 2906](SCSI%3a-AVA2906)
 
 ## Emulators
 * [ZuluSCSI Blaster](SCSI%3a-ZuluSCSI-Blaster)
+
+## Cables
+### 68 pin
+* 
