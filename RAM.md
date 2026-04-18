@@ -29,5 +29,6 @@
 
 ## Hynix
 ### HYMP112S64CP6-Y2 AB
+* [Datasheet](https://github.com/user-attachments/files/26858081/HYMP112S64CP6.pdf)
 * 1GB 2Rx16 PC2-5300
 * 2x 
