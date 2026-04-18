@@ -10,4 +10,4 @@
 
 ## Cables
 ### 68 pin
-* 
+* 5 ft 6 connector: taps at 19, 29, 39, 49 & 59 inches
