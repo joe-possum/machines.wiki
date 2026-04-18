@@ -29,3 +29,4 @@
 * [Macintosh Repository](https://www.macintoshrepository.org/)
 * [Vintage Apple](https://vintageapple.org/)
 * [apple macintosh computer repair resources](http://repairyourmac.com/index.php)
+* [tonymacx86](https://www.tonymacx86.com/)
