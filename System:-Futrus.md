@@ -4,6 +4,8 @@
 
 <img width="738" height="527" alt="image" src="https://github.com/user-attachments/assets/150252a9-70c6-4e80-b273-cbb62ca77aa2" />
 
+<img width="474" height="664" alt="image" src="https://github.com/user-attachments/assets/c9dee30a-6bdf-408b-ab6c-2a27216a5437" />
+
 # Links
 * [Wikipedia Futrus](https://en.wikipedia.org/wiki/Futrus)
 * [Everymac Specs](https://everymac.com/systems/apple/macbook_pro/specs/macbook_pro_2.16.html)
