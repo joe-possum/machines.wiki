@@ -2,4 +2,5 @@
 
 * Coremark 3: [917 / 1692](https://browser.geekbench.com/v3/cpu/9131430)
 # Links
-* [Wikipedia](https://en.wikipedia.org/wiki/Futrus)
+* [Wikipedia Futrus](https://en.wikipedia.org/wiki/Futrus)
+* [Everymac Specs](https://everymac.com/systems/apple/macbook_pro/specs/macbook_pro_2.16.html)
