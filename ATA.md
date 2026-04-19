@@ -1,6 +1,6 @@
 # PATA/SATA Adapters, Drives and Emulators
 
-# Drives
+# Internal Drives
 ## LG
 ### GSA-4163B
 Super Multi DVD Drive
@@ -41,6 +41,16 @@ Super Multi DVD Drive
 * 5400 RPM
 * [Futrus](System%3a-Futrus)
 
+### Momentus 7200.3 ST9320421ASG
+* 320 GB
+* SATA 2.6
+* Shipping
+
+### Momentus 7200.4 ST9500420ASG
+* 500 GB
+* SATA 2.6
+* Shipping 
+
 ## Western Digital
 ### WD800
 * 80 GB
@@ -52,3 +62,9 @@ Super Multi DVD Drive
 ### OWCSSDMXLE120
 * 120 GB
 * SATA via IDE2SATA adapter
+
+# External Drives
+### LaCie Quadra
+* 1 TB
+* USB 2.0 / Firewire 800 / Firewire 400 / eSATA
+* Location: by desk
