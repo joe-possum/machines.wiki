@@ -34,6 +34,12 @@ Super Multi DVD Drive
 * SATA
 * [D915](System%3a-D915)
 
+### Momentus 5300.2 ST9100824AS
+* 100 GB
+* SATA II
+* 5300 RPM
+* [Futrus](System%3a-Futrus)
+
 ## Western Digital
 ### WD800
 * 80 GB
