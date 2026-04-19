@@ -34,6 +34,12 @@ Super Multi DVD Drive
 * SATA
 * [D915](System%3a-D915)
 
+## Western Digital
+### WD800
+* 80 GB
+* ATA/100 / ATA-6
+* 2x [Water-Sheep](System%3a-Water-Sheep)
+
 # Emulation
 ## OWC
 ### OWCSSDMXLE120
