@@ -34,10 +34,11 @@ Super Multi DVD Drive
 * SATA
 * [D915](System%3a-D915)
 
-### Momentus 5300.2 ST9100824AS
+### Momentus 5400.2 ST9100824AS
+* [Product Manual](https://github.com/user-attachments/files/26874279/st9100824as.pdf)
 * 100 GB
 * SATA II
-* 5300 RPM
+* 5400 RPM
 * [Futrus](System%3a-Futrus)
 
 ## Western Digital
