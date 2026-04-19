@@ -1,5 +1,10 @@
 # GNU Image Manipulation Program
 
+### 2.8.22
+* [Futrus](System%3a-Futrus)
+
+<img width="307" height="385" alt="image" src="https://github.com/user-attachments/assets/b0b29ccc-1a84-4737-977d-503f6d408e8f" />
+
 ### 2.10.30
 * [Water-Snake](System%3a-Water-Snake)
 
