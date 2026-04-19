@@ -1,6 +1,9 @@
 <img width="474" height="412" alt="image" src="https://github.com/user-attachments/assets/34cd8c4d-33c4-4ce9-ba5d-5c422202dea0" />
 
 * Coremark 3: [917 / 1692](https://browser.geekbench.com/v3/cpu/9131430)
+
+<img width="738" height="527" alt="image" src="https://github.com/user-attachments/assets/150252a9-70c6-4e80-b273-cbb62ca77aa2" />
+
 # Links
 * [Wikipedia Futrus](https://en.wikipedia.org/wiki/Futrus)
 * [Everymac Specs](https://everymac.com/systems/apple/macbook_pro/specs/macbook_pro_2.16.html)
