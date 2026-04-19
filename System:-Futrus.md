@@ -7,3 +7,4 @@
 # Links
 * [Wikipedia Futrus](https://en.wikipedia.org/wiki/Futrus)
 * [Everymac Specs](https://everymac.com/systems/apple/macbook_pro/specs/macbook_pro_2.16.html)
+* [Windows 7 Software List](https://github.com/n1d3v/w7sl)
