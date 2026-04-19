@@ -5,6 +5,10 @@
 * [Apple](Apple-Computers) Power Mac G4
 * [Everymac](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.25_dp_mdd.html)
 
+Machine boots to Open Firmware.
+* mac-boot starts OS 9
+* multi-boot allows selection of OS 9 or Mac OS X.
+
 ## Hardware Overview:
 <pre>
   Machine Name:	Power Mac G4
