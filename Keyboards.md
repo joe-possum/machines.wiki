@@ -1,5 +1,6 @@
 ### Apple Desktop Bus
 * [AppleDesign Keyboard](Keyboard%3a-Apple-M2980)
+* [Apple 658-4081](Keyboard%3a-Apple-658-4081)
 
 ### Bluetooth
 * [Apple Wireless Keyboard (3rd Gen)](Keyboard%3a-Apple-A1314)
