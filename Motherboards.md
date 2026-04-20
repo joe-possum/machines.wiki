@@ -7,6 +7,7 @@
 * [P2L97-DS](Logic%3a-ASUS-P2L97-DS) Dual Pentium II, AGP, 4x PCI, 2x ISA, 2x IDE, SCSI, Floppy
 
 ## Elite Computer Systems
+* [8517 V3.3](Logic%3a-ECS-8517-V3.3)
 * [US 3486](Logic%3a-ECS-US3486) 386DX/486DX, 6x ISA 16 bit
 
 ## Juko
