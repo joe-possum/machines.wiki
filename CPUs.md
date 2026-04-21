@@ -31,6 +31,9 @@ Clock  | L2 Cache | TPD | Node
 # Intel
 ### i8085
 * [MiniMax8085 Kit](Kit%3a-MiniMax8085-Kit)
+## Pentium II
+### 300 MHz
+* 2x [P2L97-DS](Logic%3a-ASUS-P2L97-DS)
 ## Core
 ### i5-2415M
 * [Macbook Pro (13-inch, Early 2011)]()
