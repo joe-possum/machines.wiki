@@ -54,6 +54,10 @@ Clock  | L2 Cache | TPD | Node
 * [Earth Ox](System%3a-Earth-Ox)
 * [Water Dragon](System%3a-Water-Dragon)
 
+# Nippon Electric Company
+### V20
+* [XT Turbo](Logic%3a-Juko-XT-Turbo)
+
 # Western Design Center
 ### 65C816
 * [Fire Tiger](System%3aFire-Tiger)
