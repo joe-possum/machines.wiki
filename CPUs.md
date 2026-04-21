@@ -54,3 +54,6 @@ Clock  | L2 Cache | TPD | Node
 # Western Design Center
 ### 65C816
 * [Fire Tiger](System%3aFire-Tiger)
+
+# Links
+* [Cosmodoc](https://cosmodoc.org/topics/processor-detection/) --- Determining CPU type on pre CPUID x86 architectures.
