@@ -11,7 +11,7 @@
 * [US 3486](Logic%3a-ECS-US3486) 386DX/486DX, 6x ISA 16 bit
 
 ## Juko
-* [XT Turbo](Logic%3a-Juko-XT-Turbo) V20, 6x ISA 8 bit
+* [XT Turbo](Logic%3a-Juko-XT-Turbo) [V20](CPUs#v20), 6x ISA 8 bit
  
 |Model|CPU 2x4|PCI 2x3|Data|
 |-----|-------|-------|----|
