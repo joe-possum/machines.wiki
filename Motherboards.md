@@ -4,7 +4,7 @@
 * [Power Macintosh 8600](Logic%3a-820-0931-A)
 
 ## ASUS
-* [P2L97-DS](Logic%3a-ASUS-P2L97-DS) Dual Pentium II, AGP, 4x PCI, 2x ISA, 2x IDE, SCSI, Floppy
+* [P2L97-DS](Logic%3a-ASUS-P2L97-DS) Dual [Pentium II](CPUs#pentium%20ii), AGP, 4x PCI, 2x ISA, 2x IDE, SCSI, Floppy
 
 ## Elite Computer Systems
 * [8517 V3.3](Logic%3a-ECS-8517-V3.3)
