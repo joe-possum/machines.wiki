@@ -1,5 +1,14 @@
 # PATA/SATA Adapters, Drives and Emulators
 
+# Adaptors
+## Adaptec 
+### AHA-1542C
+* ISA 16 bit
+
+## Intra Server Technologies
+### 2105-00
+* PCI
+
 # Internal Drives
 ## LG
 ### GSA-4163B
