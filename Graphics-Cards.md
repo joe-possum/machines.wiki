@@ -20,6 +20,16 @@ PCIe 2.0 16x | 1024MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
+## Mach
+### Graphics Ultra+
+* Mach 32
+* ISA 16 bit
+* Location: attic
+
+### Mach64 CT
+* PCI 32 bit
+* Location: attic
+
 ### RX 580
 Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
 Bus | Memory
@@ -34,7 +44,11 @@ Bus | Memory
 PCIe 3.0 8x | 4096MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
+
 ## Rage
+### 128
+* AGP
+
 ### 128 GL
 * PN 109-57400-00
 * Apple? 630-2858
@@ -49,6 +63,12 @@ Bus | Memory
 ----|-------
 AGP | 16MB
 * Boxed Nixi/ZWave
+
+# Matrox
+## Millennium II
+* 8M
+* 32 bit PCI
+* Location: attic
 
 # Nvidia
 ## GeForce
@@ -71,3 +91,8 @@ Bus | Memory
 PCIe 1.0 16x | 256 M GDDR2
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
 * Boxed Nixi/Zwave
+
+# WDC
+### Basic VGA
+* PN 62-003137-061
+* ISA 8 bit
