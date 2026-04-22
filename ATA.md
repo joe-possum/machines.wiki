@@ -1,13 +1,10 @@
 # PATA/SATA Adapters, Drives and Emulators
 
 # Adaptors
-## Adaptec 
-### AHA-1542C
-* ISA 16 bit
-
-## Intra Server Technologies
-### 2105-00
+## LSI Logic 
+### MegaRAID i4 Series 511
 * PCI
+* 4 channel IDE raid
 
 # Internal Drives
 ## LG
