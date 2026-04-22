@@ -5,3 +5,6 @@ No obvious identifications except FX-3000D between ISA
 * 6x 16 bit ISA
 * 40 MHz am386DX in socket
 * 32 MB RAM
+
+# Links
+* [[Motherboards]]
