@@ -6,6 +6,7 @@
 * [Quick Hardware Setup Guide](https://github.com/user-attachments/files/26971940/352_mr_i4_qhsg.pdf)
 * PCI
 * 4 channel IDE raid
+* Has Silicon Image SiI0649 controllers, Ultra ATA/100
 
 # Internal Drives
 ## LG
