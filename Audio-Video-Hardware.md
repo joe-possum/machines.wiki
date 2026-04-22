@@ -1,3 +1,7 @@
+# Sound Card
+## ISA
+* [[Advanced Gravis Ultrasound Max 2.1]]
+
 # TV Tuner
 ## USB
 * [[Elgato EyeTV Hybrid]]
