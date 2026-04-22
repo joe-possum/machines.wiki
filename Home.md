@@ -9,6 +9,7 @@ Welcome to the machines wiki!
 * [[Mice]]
 * [[Monitors]]
 * [[Network]]
+* [[Power Supply Units]]
 * [[RAM]]
 * [[SCSI]]
 * [[Software]]
