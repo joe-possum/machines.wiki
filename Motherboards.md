@@ -12,6 +12,10 @@
 
 ## Juko
 * [XT Turbo](Logic%3a-Juko-XT-Turbo) [V20](CPUs#v20), 6x ISA 8 bit
+
+## Shuttle
+### 386
+* [Shuttle HOT-307](Logic%3a-Shuttle-HOT-307) 
  
 |Model|CPU 2x4|PCI 2x3|Data|
 |-----|-------|-------|----|
