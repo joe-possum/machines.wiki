@@ -3,6 +3,7 @@
 # Adaptors
 ## LSI Logic 
 ### MegaRAID i4 Series 511
+* [Quick Hardware Setup Guide](https://github.com/user-attachments/files/26971940/352_mr_i4_qhsg.pdf)
 * PCI
 * 4 channel IDE raid
 
