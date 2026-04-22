@@ -3,6 +3,7 @@
 * [MAME](https://adb.arcadeitalia.net/?mame=ecs8517)
 * 5x 16 bit ISA
 * 1x 8 bit ISA
+* 4 slots: 4 MB 
 
 # Links
 * [[Motherboards]]
