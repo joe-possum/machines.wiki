@@ -52,12 +52,12 @@ Super Multi DVD Drive
 ### Momentus 7200.3 ST9320421ASG
 * 320 GB
 * SATA 2.6
-* Shipping
+* Bad
 
 ### Momentus 7200.4 ST9500420ASG
 * 500 GB
 * SATA 2.6
-* Shipping 
+* Location: G3 Drive drawer 
 
 ## Western Digital
 ### WD800
