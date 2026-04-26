@@ -12,3 +12,4 @@
 * [ASUS SK-1688](Keyboard%3a-ASUS-SK-1688)
 * 2x DIN5M to MD6F Plug PS/2 keyboard into AT motherboard
 * [PS/2 Mouse/Keyboard Protocol](https://www.burtonsys.com/ps2_chapweske.htm) --- Adam Chapweske's documentation
+* [PS/2 Keyboard Commands](https://wiki.osdev.org/PS/2_Keyboard) --- OS Dev wiki
