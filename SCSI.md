@@ -1,6 +1,8 @@
 # SCSI Adapters, Drives and Emulators
 
 ## Adapters
+### Adaptec
+Adaptec BIOS maps SCSI LBA to CHS with 1 !MB cylinders of 64 heads and 32 sectors per track.  Given BIOS limit of 1024 cylinder, this allows up to 1 GB access.  For larger disks, there is an optional mode using 255 heads, 63 sectors/track for 8.2 MB/cylinder, up to 8 GB.  Bochs allows a maximum of 16 heads, however does allow greater than 10
 * [Adaptec AHA-1542C](SCSI%3a-AHA1542C) ISA
 * [Adaptec AVA 2906](SCSI%3a-AVA2906) PCI
 * [Adaptec AHA-2940U2W](SCSI%3a-AVA2940U2W) PCI
