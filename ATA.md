@@ -8,6 +8,9 @@
 * 4 channel IDE raid
 * Has Silicon Image SiI0649 controllers, Ultra ATA/100
 
+## Unbranded
+### USB 3.0 to SATA&IDE Hard Drive Converter
+
 # Internal Drives
 ## LG
 ### GSA-4163B
@@ -30,6 +33,7 @@ Super Multi DVD Drive
 
 ### Fireball Plus LM
 * 30.0 G
+* hdparm reports C/H/S 28629/64/32
 
 ## Seagate
 ### Barracuda LP
