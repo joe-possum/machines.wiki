@@ -9,6 +9,7 @@
 * Hardware Monitor has register in range 0x290-0x297
 * IrDA (UART2)
 * SMB header (see below)
+* Location: [Freya](System%3a-Freya)
 
 <img width="585" height="776" alt="Screen Shot 2026-05-03 at 12 33 10 PM" src="https://github.com/user-attachments/assets/477290ed-64b0-4d8c-a16d-61b2951386aa" />
 
