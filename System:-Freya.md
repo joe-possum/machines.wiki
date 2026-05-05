@@ -4,3 +4,54 @@
 * IDE0-M: [Quantum Fireball+ LM30](ATA#fireball-plus-lm)
 * IDE1-M: LG DVD
 * Debian 12
+
+# lspci
+<pre>
+00:00.0 Host bridge: Intel Corporation 440LX/EX - 82443LX/EX Host bridge (rev 03)
+00:01.0 PCI bridge: Intel Corporation 440LX/EX - 82443LX/EX AGP bridge (rev 03)
+00:04.0 ISA bridge: Intel Corporation 82371AB/EB/MB PIIX4 ISA (rev 01)
+00:04.1 IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)
+00:04.2 USB controller: Intel Corporation 82371AB/EB/MB PIIX4 USB (rev 01)
+00:04.3 Bridge: Intel Corporation 82371AB/EB/MB PIIX4 ACPI (rev 01)
+00:06.0 SCSI storage controller: Adaptec AIC-7880U
+00:09.0 Ethernet controller: 3Com Corporation 3c900 10Mbps Combo [Boomerang]
+00:0c.0 VGA compatible controller: Matrox Electronics Systems Ltd. MGA 2164W [Millennium II]
+</pre>
+
+### lscpu
+<pre>
+Architecture:                i686
+  CPU op-mode(s):            32-bit
+  Address sizes:             36 bits physical, 32 bits virtual
+  Byte Order:                Little Endian
+CPU(s):                      2
+  On-line CPU(s) list:       0,1
+Vendor ID:                   GenuineIntel
+  Model name:                Pentium II (Klamath)
+    CPU family:              6
+    Model:                   3
+    Thread(s) per core:      1
+    Core(s) per socket:      1
+    Socket(s):               2
+    Stepping:                4
+    BogoMIPS:                601.37
+    Flags:                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov mmx cpuid pti
+Vulnerabilities:             
+  Gather data sampling:      Not affected
+  Indirect target selection: Not affected
+  Itlb multihit:             KVM: Mitigation: VMX unsupported
+  L1tf:                      Mitigation; PTE Inversion
+  Mds:                       Vulnerable: Clear CPU buffers attempted, no microcode; SMT disabled
+  Meltdown:                  Mitigation; PTI
+  Mmio stale data:           Unknown: No mitigations
+  Reg file data sampling:    Not affected
+  Retbleed:                  Not affected
+  Spec rstack overflow:      Not affected
+  Spec store bypass:         Vulnerable
+  Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+  Spectre v2:                Mitigation; Retpolines; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+  Srbds:                     Not affected
+  Tsa:                       Not affected
+  Tsx async abort:           Not affected
+  Vmscape:                   Not affected
+</pre>
