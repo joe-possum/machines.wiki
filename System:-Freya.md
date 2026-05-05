@@ -5,7 +5,28 @@
 * IDE1-M: LG DVD
 * Debian 12
 
-# lspci
+### neofetch
+<pre>
+       _,met$$$$$gg.          root@freya 
+    ,g$$$$$$$$$$$$$$$P.       ---------- 
+  ,g$$P"     """Y$$.".        OS: Debian GNU/Linux 12 (bookworm) i686 
+ ,$$P'              `$$$.     Host: System Name 
+',$$P       ,ggs.     `$$b:   Kernel: 6.1.0-45-686-pae 
+`d$$'     ,$P"'   .    $$$    Uptime: 33 mins 
+ $$P      d$'     ,    $$P    Packages: 1398 (dpkg) 
+ $$:      $$.   -    ,d$$'    Shell: bash 5.2.15 
+ $$;      Y$b._   _,d$P'      CPU: Pentium II (Klamath) (2) @ 300MHz 
+ Y$$.    `.`"Y$$$$P"'         GPU: 00:0c.0 Matrox Electronics Systems Ltd. MGA 2164W [Millennium II] 
+ `$$b      "-.__              Memory: 201MiB / 490MiB 
+  `Y$$
+   `Y$$.                                              
+     `$$b.                                            
+       `Y$$b.
+          `"Y$b._
+              `"""
+</pre>
+
+### lspci
 <pre>
 00:00.0 Host bridge: Intel Corporation 440LX/EX - 82443LX/EX Host bridge (rev 03)
 00:01.0 PCI bridge: Intel Corporation 440LX/EX - 82443LX/EX AGP bridge (rev 03)
