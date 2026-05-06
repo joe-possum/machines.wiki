@@ -11,6 +11,9 @@
 ## Unbranded
 ### USB 3.0 to SATA&IDE Hard Drive Converter
 
+### CF-IDE40 V.EO
+* CF card to IDE adapter
+
 # Internal Drives
 ## LG
 ### GSA-4163B
