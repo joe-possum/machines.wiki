@@ -481,4 +481,4 @@ contain too many modules. Skip the appropriate ones!
 Do you want to add these lines automatically to /etc/modules? (yes/NO)
 
 Unloading cpuid... OK
->/pre>
+</pre>
