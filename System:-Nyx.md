@@ -1,6 +1,6 @@
 # neowofetch
 <pre>
-       _,met$$$$$gg.             root@asus 
+       _,met$$$$$gg.             root@nyx 
     ,g$$$$$$$$$$$$$$$P.          --------- 
   ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.2 (trixie) x86_64 
  ,$$P'              `$$$.        Kernel: 6.12.57+deb13-amd64 
@@ -51,8 +51,8 @@ Vendor ID:                   GenuineIntel
 * [ASUS P9X79](Logic%3a-ASUS-P9X79)
 
 # Software
-* [Packages](System%3a-Asus-P9X79-Packages)
-* [Emacs](System%3a-Asus-P9X79-Emacs)
+* [Packages](System%3a-Nyx-Packages)
+* [Emacs](System%3a-Nyx-Emacs)
 
 # Back panel
 ![Screen Shot 2024-11-06 at 2 29 59 PM](https://github.com/user-attachments/assets/fb5893c3-77f9-41a7-ab81-e0673e8c7d0d)
