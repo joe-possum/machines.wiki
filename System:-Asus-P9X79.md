@@ -46,6 +46,10 @@ Vendor ID:                   GenuineIntel
     BogoMIPS:                6403.99
 </pre>
 
+# Hardware
+### Logic Board
+* [ASUS P9X79](Logic%3a-ASUS-P9X79)
+
 # Software
 * [Packages](System%3a-Asus-P9X79-Packages)
 * [Emacs](System%3a-Asus-P9X79-Emacs)
