@@ -68,7 +68,12 @@ AGP | 16MB
 ## Millennium II
 * 8M
 * 32 bit PCI
-* Location: attic
+* Location: Z-Wave/Nixi
+
+## Millennium G450 PCI
+* 32M
+* 32 bit PCI
+* Location: [Freya](System%3a-Freya)
 
 # Nvidia
 ## GeForce
