@@ -1,4 +1,9 @@
 # FireFox
+### 2.0
+* [Freya](System%3a-Freya)
+
+<img width="306" height="454" alt="firefox-2v0" src="https://github.com/user-attachments/assets/756fb1ec-772e-4cc4-9842-9118b9168977" />
+
 ### 115.34.0esr
 * [Earth-Ox](System%3a-Earth-Ox)
 <img width="842" height="499" alt="image" src="https://github.com/user-attachments/assets/3d059253-6bbd-4cb6-a754-7e9796978452" />
