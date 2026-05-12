@@ -1,5 +1,10 @@
 # GNU Image Manipulation Program
 
+### 2.2.10
+* [Freya](System%3a-Freya)
+
+<img width="300" height="290" alt="gimp-2v2p10" src="https://github.com/user-attachments/assets/acfdc8e8-8925-4e37-9999-07cfee70d6db" />
+
 ### 2.8.22
 * [Futrus](System%3a-Futrus)
 
