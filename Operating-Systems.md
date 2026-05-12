@@ -6,4 +6,4 @@
 * [[Windows]]
 
 ### Nearest Neighbors
-* [[Cygwin]]
+* [Cygwin](Software%3a-Cygwin)
