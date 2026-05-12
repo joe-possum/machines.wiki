@@ -19,6 +19,7 @@ Earth Ox|15068||
 [RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)|2925||
 [RPi Model B](system%3a-RaspberryPi-Model-B-Rev2)|1662||
 [Metal Snake](System%3a-Metal-Snake)|1450||
+[Freya](System%3a-Freya)|534||
 8600/300|TBD|177.4|483.3
 [Wood Pig](System%3a-Wood-Pig)|286|53.4|118.0
 ERF32BG13|133||
