@@ -21,7 +21,7 @@
 * DCS335 Jig saw
 * DCPS620B Pole Saw
 * CSB125 Circular saw
-* WEN 3966 Band saw (100.75 in blade)
+* WEN 3966 [Band saw](Craft%3a-Band-Saw) (100.75 in blade)
 
 ## Dust Extraction
 * [Ridgid HD12000](https://www.ridgid.com/us/en/12-gallon-nxt-wet-dry-vac) --- 12 Gallon, 5 H.P., 144 CPM 
