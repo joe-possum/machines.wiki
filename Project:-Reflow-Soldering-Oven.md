@@ -9,3 +9,6 @@
 
 ### Heating
 * 1 kW at 115 V would require 8.7 A, or a 13.23 &Omega; resistive load.
+
+# Links
+* [[Projects]]
