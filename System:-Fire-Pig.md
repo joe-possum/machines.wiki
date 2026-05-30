@@ -247,5 +247,6 @@ FireWire:
   Media Subtype:	Auto Select
 </pre>
                                                    
-                                                                               
+# Links
+* [t2700 upgrade](https://forums.macrumors.com/threads/mac-mini-intel-with-a-2-33-t2700-core-duo.216681/page-2)                                                                               
                                                                              
