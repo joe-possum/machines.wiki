@@ -14,6 +14,7 @@ Bochs allows a maximum of 16 heads, however does allow greater than 1024 cylinde
 
 ## Emulators
 * [ZuluSCSI Blaster](SCSI%3a-ZuluSCSI-Blaster)
+* [LM PiSCSI](SCSI%3a-LM-PiSCSI))
 
 ## Cables
 ### 68 pin
