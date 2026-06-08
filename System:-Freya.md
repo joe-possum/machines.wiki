@@ -26,6 +26,8 @@
               `"""
 </pre>
 
+<img width="419" height="177" alt="image" src="https://github.com/user-attachments/assets/ee33ff17-b9a6-4e34-90b0-1b33670ad4fd" />
+
 ### lspci
 <pre>
 00:00.0 Host bridge: Intel Corporation 440LX/EX - 82443LX/EX Host bridge (rev 03)
