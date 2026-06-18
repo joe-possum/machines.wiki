@@ -15,6 +15,9 @@
 * [iTunes](Software%3a-iTunes)
 * [Logic Pro](Software%3a-Logic-Pro)
 
+### Network
+* [Wireshark](Software%3a-Wireshark)
+
 ### Utility
 * [Finder](Software%3a-Finder)
 * [Preview](Software%3a-Preview)
