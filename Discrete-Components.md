@@ -12,3 +12,9 @@
 
 * 2x [ATMEGA1284P-PU](https://www.microchip.com/en-us/product/ATmega1284p)
 
+## Capacitors
+### Loreso Monolithic Multilayer Ceramic Chip
+* 10pF - 10uF
+
+### Electrolytic
+* .1uF - 1000uF
