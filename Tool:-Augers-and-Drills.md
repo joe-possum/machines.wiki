@@ -30,3 +30,8 @@
 * &frac14; in quick change shank
 * length: 4 in
 * &frac14;, &frac38;, &frac12;, &frac58;, &frac34;, 1 in
+
+## Concrete
+### 1/4 in x 7 in
+* Tapcon 5/16 in
+* SDS Plus
