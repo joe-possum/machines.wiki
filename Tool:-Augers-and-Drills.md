@@ -33,5 +33,7 @@
 
 ## Concrete
 ### 1/4 in x 7 in
+<img width="1096" height="240" alt="image" src="https://github.com/user-attachments/assets/700fd5fc-1fe2-4b39-9dac-60a35c61bddd" />
+
 * Tapcon 5/16 in
 * SDS Plus
