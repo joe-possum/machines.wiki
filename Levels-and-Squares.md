@@ -15,3 +15,9 @@
 * Model Laser Levelpro 3
 * Probably better than nothing
 * Location: tool drawer
+
+### iGaging Square Set
+<img width="485" height="360" alt="image" src="https://github.com/user-attachments/assets/9ab78c1c-aa82-48b7-bae8-53aa35a3372e" />
+
+* 6 in
+* 4 in
