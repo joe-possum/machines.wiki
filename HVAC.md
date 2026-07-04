@@ -1,0 +1,12 @@
+# Heating, ventilation, and air conditioning
+
+## Condenser
+### Goodman GSX140241LA
+* [Service Manual](https://github.com/user-attachments/files/29665825/goodman-gsx14-service-instructions.pdf)
+* Refrigerant: [R-410A](Refrigerant%3a-R&dash;410A)
+
+* Observations 7/4/2026:
+  - Ambient: 92 &deg;F
+  - Hot side: 110 &deg;F
+  - Cold side: 57 &deg;F
+  - indoor vents: 65 &deg;F
