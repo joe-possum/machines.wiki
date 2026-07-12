@@ -11,9 +11,10 @@ Mouse|M-1 WiFi-USB
 
 # eKL81HK
 |Channel |1|2|3|4|5|6|7|8
-|--------|-|-|-|-|-|-|-|-
-|Machine |[Lenovo](System%3a-Lenovo)|[Wood Horse](System%3a-Wood-Horse)|[Earth Dog](System%3a-Earth-Dog)|[Water Dragon](System%3a-Water-Dragon)|[Atlona](Switches:Atlona)|[Wood Dog](System%3a-Wood-Dog)|[Fire Dog](System%3a-Fire-Dog)|Bobek
-|        |Debian 12                 |Mini '14                          |Mini '18                        |Pro '12                               ||Mini G4                        |Pro G5   | WSM10
+|--------|--------------------------|----------------------------------|--------------------------------|------------------------------- |--------------------------------|------------------------------|------------------------------|-
+|Machine |Bobek|[Wood Horse](System%3a-Wood-Horse)|[Atlona](Switches:Atlona)|[Water Dragon](System%3a-Water-Dragon)|[Wood Sheep](System%3a-Wood-Sheep)|[Earth Dog](System%3a-Earth-Dog)|[Fire Dog](System%3a-Fire-Dog)|[Lenovo](System%3a-Lenovo)
+|6/12/2026|verified|not|not|not|verified|verified|verified|verified
+|        |WSM10                 |Mini '14                          |                        |Pro '12                               |Pro '13|Mini '18                        |Pro G5   | 
 
 Signal|Device
 ------|------
@@ -25,7 +26,7 @@ Mouse|[IOGear](Switches:IOGear)
 |Channel |  1 |2|3|4|5|6|7|8
 |--------|----|-|-|-|-|-|-|-
 |Machine |Dell| | |[Water Sheep](System%3a-Water-Sheep)|[[TDS 754C]]|[Wood Pig](System%3a-Wood-Pig)|[Metal Snake](System%3a-Metal-Snake)|[Water Rooster](System%3a-Water-Rooster)
-|        | W10| | |G4 MMD| oscope     |7500/100                      | iBook G3                    | Quadra 650 |
+|        | W11| | |G4 MMD| oscope     |7500/100                      | iBook G3                    | Quadra 650 |
 
 Signal|Device
 ------|------
