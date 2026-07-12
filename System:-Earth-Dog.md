@@ -3,7 +3,7 @@
 * [[Mac OS]] 15.7.4
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac-mini-core-i7-3.2-late-2018-specs.html)
-* [HDMI KVM](Switches#ekl81hk) channel 3
+* [HDMI KVM](Switches#ekl81hk) channel 6
 
 ### Hardware Overview:
 <pre>
