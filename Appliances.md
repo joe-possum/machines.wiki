@@ -17,9 +17,15 @@
 # Printer
 * Brother PT-2430PC Label Printer, takes TZe tape
 
+# Range
+* Whirlpool WFG745H0FS1
+
 # Refrigerator
 * Whirlpool WRS571CIDM02
 * Magic Chef label inaccessible
 
 # AC
-* Honeywell TH6110D1005
+* Thermostat: 2x Honeywell TH6110D1005
+* Condenser/compressor: Goodman GSX140241LA
+  - 2 ton
+  - 24000 BTU 
