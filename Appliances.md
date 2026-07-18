@@ -24,8 +24,6 @@
 * Whirlpool WRS571CIDM02
 * Magic Chef label inaccessible
 
-# AC
-* Thermostat: 2x Honeywell TH6110D1005
-* Condenser/compressor: Goodman GSX140241LA
+# [[HVAC]]
   - 2 ton
   - 24000 BTU 
