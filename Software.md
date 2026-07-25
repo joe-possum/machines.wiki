@@ -20,6 +20,7 @@
 
 ### Utility
 * [Finder](Software%3a-Finder)
+* [Obsidian](Software%3a-Obsidian)
 * [Preview](Software%3a-Preview)
 * [Terminal](Software%3a-Terminal)
 
