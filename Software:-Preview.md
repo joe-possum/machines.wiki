@@ -11,6 +11,10 @@
 <img width="396" height="307" alt="image" src="https://github.com/user-attachments/assets/89e87efd-e4be-4bb8-a5b4-4e867ac6a7fb" />
 
 ### 11.0
+* [Water Snake](System%3a-Water-Snake)
+
+<img width="352" height="249" alt="image" src="https://github.com/user-attachments/assets/8ef8ecf2-6ca7-48a8-a531-a35e5f133bad" />
+
 * [Wood Sheep](System%3a-Wood-Sheep)
 
 <img width="396" height="312" alt="Screen Shot 2026-04-01 at 10 12 13 PM" src="https://github.com/user-attachments/assets/7798eb23-00a6-4c4e-b7fd-427eb3209ca5" />
