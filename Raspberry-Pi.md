@@ -12,6 +12,7 @@
 
 ### Raspberry Pi 5 Model B Rev 1.0 
 * [RPi5](System%3a-RPi5)
+* 2x camera cables 300 mm
 
 ### Camera Modules
 * [Camera Module 2](Camera%3a-Raspberry-Pi-Camera-Module-2)
