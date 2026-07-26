@@ -8,6 +8,7 @@
 * [RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)
 
 ### Raspberry Pi 4 Model B Rev 1.4
+* [Home Assistant](System%3a-Home-Assistant)
 * [RPi4](System%3a-RPi4)
 
 ### Raspberry Pi 5 Model B Rev 1.0 
