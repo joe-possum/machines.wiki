@@ -1,7 +1,7 @@
 ### Raspberry Pi Model B
 * [RPi Model B](system%3a-RaspberryPi-Model-B-Rev2)
 
-### Raspberry Pi Model B
+### Raspberry Pi 2 Model B Rev 1.2 
 * [RPi2 Model B](system%3a-RaspberryPi2-Model-B-Rev1v2)
 
 * [RPi3 Model B ](system%3a-RaspberryPi3-Model-B-Rev1v3)
