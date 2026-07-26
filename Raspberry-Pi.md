@@ -10,6 +10,13 @@
 ### Raspberry Pi 4 Model B Rev 1.4
 * [RPi4](System%3a-RPi4)
 
+### Raspberry Pi 5 Model B Rev 1.0 
 * [RPi5](System%3a-RPi5)
+
+### Camera Modules
+* [Camera Module 2](Camera%3a-Raspberry-Pi-Camera-Module-2)
+
+### Hats
+* [Waveshare RPi Relay Board](RPi-Hat%3a-RPi-Relay-Board)
 
 * [[Raspberry Pi GPIO|GPIO]]
