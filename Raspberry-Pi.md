@@ -17,6 +17,7 @@
 
 ### Camera Modules
 * [Camera Module 2](Camera%3a-Raspberry-Pi-Camera-Module-2)
+* [Camera Module 3](Camera%3a-Raspberry-Pi-Camera-Module-3)
 
 ### Hats
 * [Waveshare RPi Relay Board](RPi-Hat%3a-RPi-Relay-Board)
