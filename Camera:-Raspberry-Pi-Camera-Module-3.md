@@ -1,0 +1,1 @@
+* 1x [Standard](https://www.raspberrypi.com/products/camera-module-3/)
