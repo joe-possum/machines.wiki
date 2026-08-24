@@ -14,4 +14,9 @@
   - Hot side: 110 &deg;F
   - Cold side: 57 &deg;F
   - indoor vents: 65 &deg;F
+* 8/23/2026
+    - Ambient 100 &deg;F
+    - Hot side: 112 &deg;F
+    - Cold side: 60 &deg;F
+    - indoor vents: 58 &deg;F
 
