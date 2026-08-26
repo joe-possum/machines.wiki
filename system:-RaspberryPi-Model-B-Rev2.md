@@ -1,3 +1,8 @@
+
+<img width="631" height="480" alt="image" src="https://github.com/user-attachments/assets/1b901bf4-ea8a-4f6d-b9fd-5b93fe18236d" />
+<img width="540" height="480" alt="image" src="https://github.com/user-attachments/assets/8049b09c-a0cb-4814-901d-84823dfa1661" />
+
+
 <pre>
   `.::///+:/-.        --///+//-:``    bofh@raspberrypi 
  `+oooooooooooo:   `+oooooooooooo:    ---------------- 
