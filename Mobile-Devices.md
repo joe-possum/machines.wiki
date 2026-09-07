@@ -4,3 +4,7 @@
 ### iPhone
 * [Xs](Mobile%3a-iPhone-Xs)
 * [Xr](Mobile%3a-iPhone-Xr)
+
+## Motorola
+### Moto
+* [g24](Mobile%3a-Motorola-Moto-G24)
