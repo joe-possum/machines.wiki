@@ -1,0 +1,6 @@
+### Geekbench 6
+| Single core | Multicore | Metal |
+|-------------|-----------|-------|
+|    1310     |   1982    |       |
+
+<img width="828" height="7001" alt="image" src="https://github.com/user-attachments/assets/b015a221-4200-4355-abf6-eac27c21a7bb" />
