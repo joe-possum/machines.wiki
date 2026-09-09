@@ -29,6 +29,7 @@ Lenovo ThinkPad E595|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)
 Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||
 [Wood Horse](System%3a-Wood-Horse)||[888 / 2061](https://browser.geekbench.com/v6/cpu/8099295)||[4172](https://browser.geekbench.com/v6/compute/2868162)|
 Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|
+[iPad Mini 4](https://github.com/joe-possum/machines/wiki/Mobile%3a-iPad-Mini-4)||[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||
 
 [[Cabinets]]
 
