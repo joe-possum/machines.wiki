@@ -25,8 +25,8 @@
 |Lenovo ThinkPad E595|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)|||
 |[Wood Sheep](System%3a-Wood-Sheep)|[793 / 3756](https://browser.geekbench.com/v6/cpu/17316539)|[27608](https://browser.geekbench.com/v6/compute/6107311)|[34281](https://browser.geekbench.com/v6/compute/6107349)|
 |[Wood Horse](System%3a-Wood-Horse)|[888 / 2061](https://browser.geekbench.com/v6/cpu/8099295)|[4172](https://browser.geekbench.com/v6/compute/2868162)||
-|[iPhone Xs](Mobile%3a-iPhone-Xs)|||
-|[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||
+|[iPhone Xs](Mobile%3a-iPhone-Xs)|[1194 / 2429](https://browser.geekbench.com/v6/cpu/19160506)||[6811](https://browser.geekbench.com/v6/compute/6879025)|
+|[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)|
 |Lenovo Thinkstation S20|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|||
 |[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
 
