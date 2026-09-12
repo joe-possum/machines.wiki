@@ -16,6 +16,18 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node
 ------|----------|----------|----------|--------|-----|-----
 2300  | 96k/core | 512k/core| 4M shared| DDR4   | 15W | 12 nm
 * [E595](System%3a-E595)
+
+# Apple
+## A8
+* [iPad Mini 4](Mobile%3a-iPad-Mini-4)
+
+## A12
+* [iPhone Xs](Mobile%3a-iPhone-Xs)
+* [iPhone Xr](Mobile%3a-iPhone-Xr)
+
+## A16
+* [iPad A16](Mobile%3a-iPad-A16)
+
 # IBM / Motorola
 ## PowerPC
 ### 601
