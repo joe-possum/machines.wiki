@@ -28,7 +28,7 @@
 |[iPhone Xs](Mobile%3a-iPhone-Xs)|||
 |[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||
 |Lenovo Thinkstation S20|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|||
-|[iPad Mini 4](https://github.com/joe-possum/machines/wiki/Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
+|[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
 
 ## Geekbench 7
 |Machine|CPU|OpenCL|Metal|Vulcan|
