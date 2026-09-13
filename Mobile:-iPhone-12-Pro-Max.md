@@ -1,4 +1,4 @@
-* [[iOS]] 26.6
+* [[iOS]] 26.6.2
 * [Apple A14 Bionic](CPUs#A14%20Bionic) 2.99 GHz
 * 5.56 GB
 
