@@ -1,6 +1,7 @@
 * [[Android]] 14
 * [Mediatek MT6769](CPUs#MT6769) 1.80 GHz
 * 7.61 GB
+* Bluetooth 5.4
 
 ### Geekbench 7
 | Single core | Multi core | OpenCL | Vulcan |
