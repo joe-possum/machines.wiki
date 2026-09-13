@@ -21,7 +21,7 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node
 ## A8
 * [iPad Mini 4](Mobile%3a-iPad-Mini-4)
 
-## A12
+## A12 Bionic
 * [iPhone Xs](Mobile%3a-iPhone-Xs)
 * [iPhone Xr](Mobile%3a-iPhone-Xr)
 
