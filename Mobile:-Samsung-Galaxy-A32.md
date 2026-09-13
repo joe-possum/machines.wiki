@@ -5,7 +5,7 @@
 ### Geekbench 7
 | Single core | Multi core | OpenCL | Vulcan |
 |-------------|------------|--------|--------|
-|[388](https://browser.geekbench.com/v7/cpu/330213)|[1288](https://browser.geekbench.com/v7/cpu/330213)|[152](https://browser.geekbench.com/v7/gpu/155414)|[947](https://browser.geekbench.com/v7/gpu/155643)
+|[547](https://browser.geekbench.com/v7/cpu/296284)|[1864](https://browser.geekbench.com/v7/cpu/296284)|[1294](https://browser.geekbench.com/v7/gpu/155375)|[1357](https://browser.geekbench.com/v7/gpu/155557)|
 
 * [User Guide](https://github.com/user-attachments/files/31935792/SAM_A326_EN_UM_OS13_041223_FINAL.pdf)
 
