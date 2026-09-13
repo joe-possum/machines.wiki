@@ -67,11 +67,18 @@ Clock  | L2 Cache | TPD | Node
 * [Water Dragon](System%3a-Water-Dragon)
 
 # MediaTek
-
+## Helio G81
 ### MT6769
+Clock  | Node
+-------|-----
+2000   | 12 nm
 * [Motorola Moto g24](Mobile%3a-Motorola-Moto-G24)
 
+## Dimensity 720
 ### MT6853V/NZA
+Clock  | Node
+-------|-----
+2000   | 7 nm
 * [Samsung Galaxy A32](Mobile%3a-Samsung-Galaxy-A32)
 
 # Nippon Electric Company
