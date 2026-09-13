@@ -1,6 +1,6 @@
-* [[Android]] 13
-* [Mediatek MT6853V/NZA](CPUs#MT6853V) 2.00 GHz
-* 3.44 GB
+* [[Android]] 14
+* [Mediatek MT6769](CPUs#MT6769) 1.80 GHz
+* 7.61 GB
 
 ### Geekbench 7
 | Single core | Multi core | OpenCL | Vulcan |
