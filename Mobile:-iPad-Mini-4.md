@@ -1,5 +1,5 @@
 * [[iOS]] 15.8.8
-* Apple A8 1.5 GHz
+* [Apple A8](CPUs#A8) 1.5 GHz
 * 1.94 GB
 
 ### Geekbench 6
