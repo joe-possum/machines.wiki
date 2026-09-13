@@ -66,6 +66,14 @@ Clock  | L2 Cache | TPD | Node
 * [Earth Ox](System%3a-Earth-Ox)
 * [Water Dragon](System%3a-Water-Dragon)
 
+# MediaTek
+
+### MT6769
+* [Motorola Moto g24](Mobile%3a-Motorola-Moto-G24)
+
+### MT6853V/NZA
+* [Samsung Galaxy A32](Mobile%3a-Samsung-Galaxy-A32)
+
 # Nippon Electric Company
 ### V20
 * [XT Turbo](Logic%3a-Juko-XT-Turbo)
