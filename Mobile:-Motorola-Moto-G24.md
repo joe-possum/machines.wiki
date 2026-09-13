@@ -1,3 +1,12 @@
+* [[Android]] 13
+* [Mediatek MT6853V/NZA](CPUs#MT6853V) 2.00 GHz
+* 3.44 GB
+
+### Geekbench 7
+| Single core | Multi core | OpenCL | Vulcan |
+|-------------|------------|--------|--------|
+|[388](https://browser.geekbench.com/v7/cpu/330213)|[1288](https://browser.geekbench.com/v7/cpu/330213)|[152](https://browser.geekbench.com/v7/gpu/155414)|[947](https://browser.geekbench.com/v7/gpu/155643)
+
 * [User Guide](https://github.com/user-attachments/files/31922122/help-moto-g24-14-global-en-us.pdf)
 
 <img width="609" height="392" alt="image" src="https://github.com/user-attachments/assets/0dbdbc11-f006-4640-813b-be0611f9ef7b" />
