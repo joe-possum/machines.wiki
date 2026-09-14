@@ -14,3 +14,4 @@
 ## Samsung
 ### Galaxy
 * [A32](Mobile%3a-Samsung-Galaxy-A32)
+* [Tab A8](Mobile%3a-Samsung-Galaxy-Tab-A8)
