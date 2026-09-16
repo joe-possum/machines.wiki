@@ -36,6 +36,7 @@
 |[iPad A16](Mobile%3a-iPad-A16)|[2398 / 5974](https://browser.geekbench.com/v7/cpu/290430)||[16773](https://browser.geekbench.com/v7/gpu/138283)||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[1962 / 4849](https://browser.geekbench.com/v7/cpu/331974)||[13658](https://browser.geekbench.com/v7/gpu/156156)||
 |[iPhone Xs](Mobile%3a-iPhone-Xs)|[1306 / 2778](https://browser.geekbench.com/v7/cpu/331525)||[6669](https://browser.geekbench.com/v7/gpu/155949)||
+|[Loki](System%3a-Loki)|[1224 / 4431](https://browser.geekbench.com/v7/cpu/358902)|[3818](https://browser.geekbench.com/v7/gpu/167762)||[3973](https://browser.geekbench.com/v7/gpu/167829)|
 |[iPhone Xr](Mobile%3a-iPhone-Xr)|[1292 / 2315](https://browser.geekbench.com/v7/cpu/331308)||[5166](https://browser.geekbench.com/v7/gpu/155737)||
 |[Samsung Galaxy A32](Mobile%3a-Samsung-Galaxy-A32)|[547 / 1864](https://browser.geekbench.com/v7/cpu/296284)|[1294](https://browser.geekbench.com/v7/gpu/155375)||[1357](https://browser.geekbench.com/v7/gpu/155557)|
 |[Galaxy Tab A8](Mobile%3a-Samsung-Galaxy-Tab-A8)|[423 / 1406](https://browser.geekbench.com/v7/cpu/342539)|[142](https://browser.geekbench.com/v7/gpu/160509)||[881](https://browser.geekbench.com/v7/gpu/160564)|
