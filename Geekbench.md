@@ -31,7 +31,7 @@
 |[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
 
 ## Geekbench 7
-|Machine|CPU|OpenCL|Metal|Vulcan|
+|Machine|CPU|OpenCL|Metal|Vulkan|
 |-------|---|------|-----|------|
 |[iPad A16](Mobile%3a-iPad-A16)|[2398 / 5974](https://browser.geekbench.com/v7/cpu/290430)||[16773](https://browser.geekbench.com/v7/gpu/138283)||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[1962 / 4849](https://browser.geekbench.com/v7/cpu/331974)||[13658](https://browser.geekbench.com/v7/gpu/156156)||
