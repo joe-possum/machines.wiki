@@ -29,6 +29,7 @@
 |[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)|
 |Lenovo Thinkstation S20|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|||
 |[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
+|Acer Aspire|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)||||
 
 ## Geekbench 7
 |Machine|CPU|OpenCL|Metal|Vulkan|CUDA|
