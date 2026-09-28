@@ -13,6 +13,7 @@
 |[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)||
 |Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||
 |Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)||
+|Acer Aspire|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||
 
 ## Geekbench 6
 |Machine|CPU|OpenCL|Metal|
