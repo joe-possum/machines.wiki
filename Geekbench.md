@@ -10,6 +10,7 @@
 
 |Machine|CPU|
 |-------|---|
+|[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |Acer Aspire|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
 
 ## Geekbench 5
