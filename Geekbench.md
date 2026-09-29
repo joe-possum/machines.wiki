@@ -4,13 +4,13 @@
 
 |Machine|CPU|
 |-------|---|
-|[Earth Ox](System%3a-Earth-Ox)|[25096](https://browser.geekbench.com/geekbench2/2745173)||
+|[Earth Ox](System%3a-Earth-Ox)|[25096](https://browser.geekbench.com/geekbench2/2745173) <sup>32-bit</sup>|
 
 ## Geekbench 3
 
 |Machine|CPU|
 |-------|---|
-|[Earth Ox](System%3a-Earth-Ox)|[2477 / 28254](https://browser.geekbench.com/v3/cpu/9140077)||
+|[Earth Ox](System%3a-Earth-Ox)|[2477 / 28254](https://browser.geekbench.com/v3/cpu/9140077) <sup>32-bit</sup>|
 |Acer Aspire|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
 
 ## Geekbench 4
