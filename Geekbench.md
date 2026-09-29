@@ -1,5 +1,11 @@
 * [Legacy Versions](https://www.geekbench.com/legacy/)
 
+## Geekbench 2
+
+|Machine|CPU|
+|-------|---|
+|[Earth Ox](System%3a-Earth-Ox)|[25096](https://browser.geekbench.com/geekbench2/2745173)||
+
 ## Geekbench 3
 
 |Machine|CPU|
