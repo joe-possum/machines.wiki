@@ -1,5 +1,17 @@
 * [Legacy Versions](https://www.geekbench.com/legacy/)
 
+## Geekbench 3
+
+|Machine|CPU|
+|-------|---|
+|Acer Aspire|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
+
+## Geekbench 4
+
+|Machine|CPU|
+|-------|---|
+|Acer Aspire|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
+
 ## Geekbench 5
 
 |Machine|CPU|GPU|
