@@ -10,7 +10,7 @@
 * 10.15.7 Catalina [Water Snake](System%3a-Water-Snake)
 * 12.6 Monterey [Wood Sheep](System%3a-Wood-Sheep)
 * 12.7.6 Monterey [Wood Horse](System%3a-Wood-Horse)
-* 15.7.7 Sequoia [Earth Dog](System%3a-Earth-Dog)
+* 15.8.1 Sequoia [Earth Dog](System%3a-Earth-Dog)
 
 ### Screen Capture
 * [Command/&#63743;/&#8984;]-[Shift]-[3] - entire screen
