@@ -13,6 +13,7 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2477 / 28254](https://browser.geekbench.com/v3/cpu/9140077) <sup>32-bit</sup>|
 |Acer Aspire|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[2234 / 4655](https://browser.geekbench.com/v3/cpu/9140350) <sup>32-bit</sup>|
 
 ## Geekbench 4
 
@@ -20,6 +21,7 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |Acer Aspire|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)||
 
 ## Geekbench 5
 
@@ -34,6 +36,7 @@
 |[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)||
 |Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||
 |Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)||
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)||
 |Acer Aspire|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||
 
 ## Geekbench 6
