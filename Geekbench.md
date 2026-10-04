@@ -5,6 +5,7 @@
 |Machine|CPU|
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[25096](https://browser.geekbench.com/geekbench2/2745173) <sup>32-bit</sup>|
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[5938]()https://browser.geekbench.com/geekbench2/2745212) <sup>32-bit</sup>|
 
 ## Geekbench 3
 
