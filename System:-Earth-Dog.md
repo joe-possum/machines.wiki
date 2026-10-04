@@ -1,4 +1,4 @@
-<img width="280" height="527" alt="image" src="https://github.com/user-attachments/assets/e684e78d-41db-4489-8583-8a59b881bbb2" />
+<img width="348" height="595" alt="image" src="https://github.com/user-attachments/assets/6fff9bde-e1e4-49fc-be4e-3125cd00bd72" />
 
 * [[Mac OS]] 15.7.7
 * [[Apple Computers]]
