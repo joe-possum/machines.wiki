@@ -1,6 +1,6 @@
 <img width="348" height="595" alt="image" src="https://github.com/user-attachments/assets/6fff9bde-e1e4-49fc-be4e-3125cd00bd72" />
 
-* [[Mac OS]] 15.7.7
+* [[Mac OS]] 15.8.1
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac-mini-core-i7-3.2-late-2018-specs.html)
 * [HDMI KVM](Switches#ekl81hk) channel 6
