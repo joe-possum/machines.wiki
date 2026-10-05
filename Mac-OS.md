@@ -8,8 +8,7 @@
 * 10.5.8 Leopard [Fire Dog](System%3a-Fire-Dog)
 * 10.13.6 High Sierra [Water Dragon](System%3a-Water-Dragon), [Earth Ox](System%3a-Earth-Ox), [Metal Rabbit](System%3a-Metal-Rabbit)
 * 10.15.7 Catalina [Water Snake](System%3a-Water-Snake)
-* 12.6 Monterey [Wood Sheep](System%3a-Wood-Sheep)
-* 12.7.6 Monterey [Wood Horse](System%3a-Wood-Horse)
+* 12.7.6 Monterey [Wood Sheep](System%3a-Wood-Sheep), [Wood Horse](System%3a-Wood-Horse)
 * 15.8.1 Sequoia [Earth Dog](System%3a-Earth-Dog)
 
 ### Screen Capture
