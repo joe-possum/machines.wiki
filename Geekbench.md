@@ -14,7 +14,7 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2477 / 28254](https://browser.geekbench.com/v3/cpu/9140077) <sup>32-bit</sup>|
 |[e595](System%3a-E595)|[4070 / 13813](https://browser.geekbench.com/v3/cpu/9140359)|
-|Acer Aspire|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
+|[AEgir](System%3a-AEgir)|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2234 / 4655](https://browser.geekbench.com/v3/cpu/9140350) <sup>32-bit</sup>|
 
 ## Geekbench 4
@@ -23,7 +23,7 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[e595](System%3a-E595)|[4720 / 13404](https://browser.geekbench.com/v4/cpu/19895620)|
-|Acer Aspire|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
+|[AEgir](System%3a-AEgir)|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)||
 
 ## Geekbench 5
@@ -40,7 +40,7 @@
 |Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||
 |Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)||
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)||
-|Acer Aspire|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||
+|[AEgir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||
 
 ## Geekbench 6
 |Machine|CPU|OpenCL|Metal|
@@ -57,7 +57,7 @@
 |[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)|
 |Lenovo Thinkstation S20|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|||
 |[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
-|Acer Aspire|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)||||
+|[AEgir](System%3a-AEgir)|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)||||
 
 ## Geekbench 7
 |Machine|CPU|OpenCL|Metal|Vulkan|CUDA|
