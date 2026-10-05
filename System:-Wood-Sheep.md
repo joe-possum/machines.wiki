@@ -1,8 +1,9 @@
 
 <img width="200" height="336" alt="image" src="https://github.com/user-attachments/assets/75a80b47-3d48-41a9-a11c-0db518daf500" />
+<img width="654" height="400" alt="image" src="https://github.com/user-attachments/assets/62421ac4-e936-4917-bdf9-d487a93cde04" />
 
 * [HDMI KVM](Switches#ekl81hk) channel 6
-* [[Mac OS]] 12.6
+* [[Mac OS]] 12.7.6
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_pro/specs/mac-pro-six-core-3.5-xeon-e5-gray-black-cylinder-late-2013-specs.html)
 
