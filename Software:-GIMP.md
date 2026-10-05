@@ -17,6 +17,7 @@
 
 ### 3.2.6
 * [Earth-Dog](System%3a-Earth-Dog)
+* [Wood Sheep](System%3a-Wood-Sheep)
 
 <img width="488" height="550" alt="image" src="https://github.com/user-attachments/assets/e277dda3-15dd-4b44-bc0f-2067eeddc271" />
 
