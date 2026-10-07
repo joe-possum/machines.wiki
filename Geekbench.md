@@ -38,7 +38,7 @@
 |[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|||
 |[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)|||
 |[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|||
-|[Iblis](System%3a-Iblis)|[815 / 2263](https://browser.geekbench.com/v5/cpu/24698498)|||
+|[Iblis](System%3a-Iblis)|[815 / 2263](https://browser.geekbench.com/v5/cpu/24698498)|[5968](https://browser.geekbench.com/v5/compute/6964570)||
 |Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)|||
 |[Thor](System%3a-Thor)|[562 / 2279](https://browser.geekbench.com/v5/cpu/24698050)||[366](https://browser.geekbench.com/v5/compute/6964549)|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)|||
