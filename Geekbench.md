@@ -23,6 +23,7 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[e595](System%3a-E595)|[4720 / 13404](https://browser.geekbench.com/v4/cpu/19895620)|
+|[Iblis](System%3a-Iblis)|[4875 / 10055](https://browser.geekbench.com/v4/cpu/19898350)|
 |[Thor](System%3a-Thor)|[2658 / 8864](https://browser.geekbench.com/v4/cpu/19898203)|
 |[&AElig;gir](System%3a-AEgir)|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)|
