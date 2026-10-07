@@ -60,7 +60,7 @@
 |[iPhone Xs](Mobile%3a-iPhone-Xs)|[1194 / 2429](https://browser.geekbench.com/v6/cpu/19160506)||[7009](https://browser.geekbench.com/v6/compute/6879032)||
 |[Wood Horse](System%3a-Wood-Horse)|[888 / 2061](https://browser.geekbench.com/v6/cpu/8099295)|[4172](https://browser.geekbench.com/v6/compute/2868162)|||
 |[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)||
-|[Thor](System%3a-Thor)|[491 / 1695](https://browser.geekbench.com/v6/cpu/19311614)||||
+|[Thor](System%3a-Thor)|[491 / 1695](https://browser.geekbench.com/v6/cpu/19311614)|||[282](https://browser.geekbench.com/v6/compute/6929600)|
 |[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)||
 |[&AElig;gir](System%3a-AEgir)|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)|||||
 
