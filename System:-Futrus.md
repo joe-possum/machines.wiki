@@ -1,6 +1,13 @@
 <img width="474" height="412" alt="image" src="https://github.com/user-attachments/assets/34cd8c4d-33c4-4ce9-ba5d-5c422202dea0" />
 
-* Coremark 3: [917 / 1692](https://browser.geekbench.com/v3/cpu/9131430)
+## Benchmarks
+### Geekbench
+* [Geekbench 2](Geekbench#geekbench-2) --- 2270
+* [Geekbench 3](Geekbench#geekbench-3) --- 921 / 1677
+
+### CrystalMark
+<img width="906" height="510" alt="crystal" src="https://github.com/user-attachments/assets/d489698c-5205-45b0-9beb-e1cc50c04ebd" />
+
 
 <img width="738" height="527" alt="image" src="https://github.com/user-attachments/assets/150252a9-70c6-4e80-b273-cbb62ca77aa2" />
 
