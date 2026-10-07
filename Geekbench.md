@@ -78,3 +78,4 @@
 |Machine|CPU Core ML|GPU Core ML|
 |-------|-----------|-----------|
 |[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)|[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|
+|[Thor](System%3a-Thor)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/591867)|[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|
