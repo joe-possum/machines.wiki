@@ -14,10 +14,11 @@
 |Machine|CPU|
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2477 / 28254](https://browser.geekbench.com/v3/cpu/9140077) <sup>32-bit</sup>|
-|[e595](System%3a-E595)|[4070 / 13813](https://browser.geekbench.com/v3/cpu/9140359)|
+|[e595](System%3a-E595)|[4070 / 13813](https://browser.geekbench.com/v3/cpu/9140359) <sup>32-bit</sup>|
 |[Iblis](System%3a-Iblis)|[2190 / 7893](https://browser.geekbench.com/v3/cpu/9140505) <sup>32-bit</sup>|
-|[&AElig;gir](System%3a-AEgir)|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055)|
+|[&AElig;gir](System%3a-AEgir)|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055) <sup>32-bit</sup>|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2234 / 4655](https://browser.geekbench.com/v3/cpu/9140350) <sup>32-bit</sup>|
+|[Futrus](System%3a-Futrus)|[921 / 1677](https://browser.geekbench.com/v3/cpu/9140510)|
 
 ## Geekbench 4
 
