@@ -23,41 +23,42 @@
 |-------|---|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[e595](System%3a-E595)|[4720 / 13404](https://browser.geekbench.com/v4/cpu/19895620)|
+|[Thor](System%3a-Thor)|[2658 / 8864](https://browser.geekbench.com/v4/cpu/19898203)|
 |[&AElig;gir](System%3a-AEgir)|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)|
-|[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)||
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)|
 
 ## Geekbench 5
 
-|Machine|CPU|GPU|
-|-------|---|---|
-|[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)||
-|[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)|
-|[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)|
-|[Nyx](System%3a-Nyx)|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)||
-|[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)||
-|[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)||
-|[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)||
-|Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||
-|Lenovo Thinkstation S20|[560 / 2261](https://browser.geekbench.com/v5/cpu/13809750)||
-|[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)||
-|[&AElig;gir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||
+|Machine|CPU|OpenCL|Vulkan|
+|-------|---|------|------|
+|[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)|||
+|[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)||
+|[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)||
+|[Nyx](System%3a-Nyx)|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)|||
+|[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|||
+|[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)|||
+|[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|||
+|Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)|||
+|[Thor](System%3a-Thor)|[562 / 2279](https://browser.geekbench.com/v5/cpu/24698050)||[366](https://browser.geekbench.com/v5/compute/6964549)|
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)|||
+|[&AElig;gir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)|||
 
 ## Geekbench 6
-|Machine|CPU|OpenCL|Metal|
-|-------|--|---------|--------|
-|Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)|||
-|[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)|
-|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
-|[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)|
-|[Nyx](System%3a-Nyx)|[644 / 3229](https://browser.geekbench.com/v6/cpu/17036035)|||
-|[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)|||
-|[Wood Sheep](System%3a-Wood-Sheep)|[793 / 3756](https://browser.geekbench.com/v6/cpu/17316539)|[27608](https://browser.geekbench.com/v6/compute/6107311)|[34281](https://browser.geekbench.com/v6/compute/6107349)|
-|[Wood Horse](System%3a-Wood-Horse)|[888 / 2061](https://browser.geekbench.com/v6/cpu/8099295)|[4172](https://browser.geekbench.com/v6/compute/2868162)||
-|[iPhone Xs](Mobile%3a-iPhone-Xs)|[1194 / 2429](https://browser.geekbench.com/v6/cpu/19160506)||[7009](https://browser.geekbench.com/v6/compute/6879032)|
-|[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)|
-|Lenovo Thinkstation S20|[477 / 1632](https://browser.geekbench.com/v6/cpu/7754744)|||
-|[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)|
-|[&AElig;gir](System%3a-AEgir)|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)||||
+|Machine|CPU|OpenCL|Metal|Vulkan|
+|-------|--|---------|---|------|
+|Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||||
+|[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
+|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)||
+|[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
+|[Nyx](System%3a-Nyx)|[644 / 3229](https://browser.geekbench.com/v6/cpu/17036035)||||
+|[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)||||
+|[Wood Sheep](System%3a-Wood-Sheep)|[793 / 3756](https://browser.geekbench.com/v6/cpu/17316539)|[27608](https://browser.geekbench.com/v6/compute/6107311)|[34281](https://browser.geekbench.com/v6/compute/6107349)||
+|[Wood Horse](System%3a-Wood-Horse)|[888 / 2061](https://browser.geekbench.com/v6/cpu/8099295)|[4172](https://browser.geekbench.com/v6/compute/2868162)|||
+|[iPhone Xs](Mobile%3a-iPhone-Xs)|[1194 / 2429](https://browser.geekbench.com/v6/cpu/19160506)||[7009](https://browser.geekbench.com/v6/compute/6879032)||
+|[iPhone Xr](Mobile%3a-iPhone-Xr)|[1310 / 1982](https://browser.geekbench.com/v6/cpu/19127382)||[9552](https://browser.geekbench.com/v6/compute/6879012)||
+|[Thor](System%3a-Thor)|[491 / 1695](https://browser.geekbench.com/v6/cpu/19311614||||
+|[iPad Mini 4](Mobile%3a-iPad-Mini-4)|[425 / 599](https://browser.geekbench.com/v6/cpu/19127479)||[568](https://browser.geekbench.com/v6/compute/6868044)||
+|[&AElig;gir](System%3a-AEgir)|[358 / 568](https://browser.geekbench.com/v6/cpu/19269510)|||||
 
 ## Geekbench 7
 |Machine|CPU|OpenCL|Metal|Vulkan|CUDA|
