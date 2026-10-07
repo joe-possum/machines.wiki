@@ -78,4 +78,4 @@
 |Machine|CPU Core ML|CPU TensorFlow Lite|GPU Core ML|
 |-------|-----------|-------------------|-----------|
 |[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|
-|[Thor](System%3a-Thor)|[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)|||
+|[Thor](System%3a-Thor)||[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)||
