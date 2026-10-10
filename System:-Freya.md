@@ -28,6 +28,17 @@
 
 <img width="419" height="177" alt="image" src="https://github.com/user-attachments/assets/ee33ff17-b9a6-4e34-90b0-1b33670ad4fd" />
 
+### llsblk -o NAME,FSTYPE,FSVER,LABEL,SIZE,MOUNTPOINT,UUID
+```
+NAME   FSTYPE FSVER LABEL        SIZE MOUNTPOINT   UUID
+sda                            476.9G              
+├─sda1                             1K              
+├─sda3 vfat   FAT16 MSDOS-6V22 448.4M /mnt/msdos   3A55-1A24
+├─sda4 vfat   FAT32              3.9G /mnt/win98se 094C-1B18
+├─sda5 swap   1                  953M [SWAP]       72d0d3ee-d020-4321-a4da-93e3fff1b9b9
+└─sda6 ext4   1.0              279.4G /            dac746b8-3738-48a5-b630-34395dd09884
+sr0                              3.7G              
+```
 ### lspci
 <pre>
 00:00.0 Host bridge: Intel Corporation 440LX/EX - 82443LX/EX Host bridge (rev 03)
