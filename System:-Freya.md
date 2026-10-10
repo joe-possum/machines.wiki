@@ -39,6 +39,12 @@ sda                            476.9G
 └─sda6 ext4   1.0              279.4G /            dac746b8-3738-48a5-b630-34395dd09884
 sr0                              3.7G              
 ```
+
+## Benchmarks
+* [[Coremark]] 531
+* [[CrystalMark]] 
+* [[Geekbench]] Versions 2-4 crash due  to invalid op-code.
+
 ### lspci
 <pre>
 00:00.0 Host bridge: Intel Corporation 440LX/EX - 82443LX/EX Host bridge (rev 03)
