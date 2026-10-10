@@ -12,14 +12,13 @@
 <td><p>Geekbench 2.2.7 for Mac OS X PPC (64-bit)</p></td>
 <td></td>
 <td></td>
-<td><p><a href="javascript:void(0);">What does this score
-mean?</a></p></td>
+<td><p>2313</p></td>
 </tr>
 <tr class="odd">
 <td><p>Integer</p></td>
 <td><p>Processor integer performance</p></td>
 <td><p>2009</p></td>
-<td><p>2313</p></td>
+<td></td>
 </tr>
 <tr class="even">
 <td><p>Floating Point</p></td>
