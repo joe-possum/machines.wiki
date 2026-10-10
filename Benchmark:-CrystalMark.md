@@ -1,8 +1,13 @@
 |Machine|Score|
 |-------|-----|
+|Alienware|[15674](Benchmark%3-CrystalMark#Alienware)|
 |[Iblis](System%3a-Iblis)|[1388](Benchmark%3-CrystalMark#Iblis)|
 |[Futrus](System%3a-Futrus)|[306](Benchmark%3-CrystalMark#futrus)|
 |[Freya](System%3a-Freya)|[72](Benchmark%3-CrystalMark#freya)|
+
+### Alienware
+<img width="1202" height="663" alt="alien-crystal" src="https://github.com/user-attachments/assets/e5903337-96f2-429b-af12-ade056116e93" />
+
 
 ### Iblis
 <img width="1202" height="663" alt="crystal" src="https://github.com/user-attachments/assets/9c55bd4d-d0f4-47fd-be04-83baab77eafd" />
