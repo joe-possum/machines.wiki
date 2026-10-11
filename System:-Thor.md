@@ -1,3 +1,6 @@
+* [User Guide](https://github.com/user-attachments/files/33308754/User_Guide-Thinkstation_S20.pdf)
+
+
 ### neowofetch
 ``` 
        _,met$$$$$gg.             root@thor 
