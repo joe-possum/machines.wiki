@@ -83,7 +83,8 @@
 |[Motorola Moto g24](Mobile%3a-Motorola-Moto-G24)|[388 / 1288](https://browser.geekbench.com/v7/cpu/330213)|[152](https://browser.geekbench.com/v7/gpu/155414)||[947](https://browser.geekbench.com/v7/gpu/155643)||
 
 ### Geekbench AI
-|Machine|CPU Core ML|CPU TensorFlow Lite|GPU Core ML|
-|-------|-----------|-------------------|-----------|
-|[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|
-|[Thor](System%3a-Thor)||[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)||
+|Machine|CPU Core ML|CPU TensorFlow Lite|CPU ONNX|CPU OpenVINO|GPU Core ML|GPU ONNX DirectML|
+|-------|-----------|-------------------|--------|------------|-----------|-----------------|
+|Alienware|||[2064 / 953 / 2882](https://browser.geekbench.com/ai/v1/597510)|[2591 / 2486 / 3387](https://browser.geekbench.com/ai/v1/597526)||[14489 / 22454 / 10166](https://browser.geekbench.com/ai/v1/597517)|
+|[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|
+|[Thor](System%3a-Thor)||[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)||||
