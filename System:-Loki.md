@@ -11,3 +11,8 @@ Enter BIOS by repeatedly pressing \[F1\] during Lenovo logo display.
     altname enp0s31f6
     altname enxe86a64bc1343
 ```
+
+# Packages
+```
+apt install avahi-daemon libnss-mdns
+```
