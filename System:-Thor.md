@@ -1,4 +1,5 @@
 * [User Guide](https://github.com/user-attachments/files/33308754/User_Guide-Thinkstation_S20.pdf)
+* [Hardware Maintenance Manual](https://github.com/user-attachments/files/33308970/Hardware_Maintenance_Manual-ThinkStation_S20.pdf)
 
 
 ### neowofetch
@@ -29,3 +30,7 @@
 * [Geekbench 6](Geekbench#geekbench-6) --- 491 / 1695
 * [Geekbench 7](Geekbench#geekbench-7) --- 
 * [Geekbench AI](Geekbench#geekbench-ai) --- CPU TensorFlow Lite 16 /16 / 13
+
+<img width="603" height="821" alt="image" src="https://github.com/user-attachments/assets/2e57d33a-e1fb-4aa8-b33f-94b4869596db" />
+<img width="631" height="641" alt="image" src="https://github.com/user-attachments/assets/141f3b8a-4ce7-4ac5-970f-5aece508bb7d" />
+
