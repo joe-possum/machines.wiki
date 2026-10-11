@@ -10,6 +10,9 @@
 
 ## Unbranded
 ### USB 3.0 to SATA&IDE Hard Drive Converter
+<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/0472a234-4182-4eee-8e18-b195ac2c3070" />
+<img width="435" height="320" alt="image" src="https://github.com/user-attachments/assets/8f86d17d-64bb-4d42-9d54-fed5295a1a86" />
+* Requires a USB male A cable
 
 ### CF-IDE40 V.EO
 * CF card to IDE adapter
