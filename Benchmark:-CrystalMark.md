@@ -3,7 +3,7 @@
 |Alienware|[15674](Benchmark%3-CrystalMark#Alienware)|
 |[Iblis](System%3a-Iblis)|[1388](Benchmark%3-CrystalMark#Iblis)|
 |[Futrus](System%3a-Futrus)|[306](Benchmark%3-CrystalMark#futrus)|
-|[Freya](System%3a-Freya)|[72](Benchmark%3-CrystalMark#freya)|
+|[Freya](System%3a-Freya)|[74](Benchmark%3-CrystalMark#freya)|
 
 ### Alienware
 <img width="1202" height="663" alt="alien-crystal" src="https://github.com/user-attachments/assets/e5903337-96f2-429b-af12-ade056116e93" />
@@ -16,4 +16,4 @@
 <img width="906" height="510" alt="crystal" src="https://github.com/user-attachments/assets/d489698c-5205-45b0-9beb-e1cc50c04ebd" />
 
 ### Freya
-<img width="982" height="590" alt="image" src="https://github.com/user-attachments/assets/4b5371fc-a13b-4073-86eb-e1a2238d3270" />
+<img width="1163" height="656" alt="image" src="https://github.com/user-attachments/assets/fd9b3248-599a-48fb-bce9-fd3c9550f3e5" />
