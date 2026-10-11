@@ -89,7 +89,7 @@ Bus | Memory
 ----|-------
 PCIe 1.0 16x | 512 M GDDR3
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
-* [Tss20](System%3a-Tss20)
+* [Thor](System%3a-Thor)
 ## Quadro
 ### FX 570
 Bus | Memory
