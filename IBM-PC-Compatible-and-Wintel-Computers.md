@@ -1,4 +1,5 @@
 |Machine|Motherboard|CPU|RAM|GPU|ISA|PCI|PCIe|IDE|SCSI|SATA|M.2|
 |-------|-----------|---|---|---|---|---|----|---|----|----|---|
-|[Freya](System%3a-Freya)|[P2L97-DS](Logic%3a-P2L97-DS)|2x Pentium II 300MHz|512M|[Matrox Millenium G450](Graphics-Cards#millennium-g450-pci)|2x 16|4x||||512MB||
+|[Freya](System%3a-Freya)|[P2L97-DS](Logic%3a-P2L97-DS)|2x [Intel Pentium II](CPUs#pentium-ii) 300MHz|512M|[Matrox Millenium G450](Graphics-Cards#millennium-g450-pci)|2x 16|4x||||512MB||
+|[Thor](System%3a-Thor)||[Intel Xeon W3520](CPUs#w3520) 2.6GHz|12GB|[NVIDIA GeForce 8600 GT](Graphics-Cards#8600-gt)||1x|2x x16, 1x x4, 1x x1|||512 GB||
 |[Nyx](System%3a-Nyx)|[ASUS P9X79](Logic%3a-ASUS-P9X79)|Intel i7-3930K 3.2GHz|16GB|[ATI Radeon RX 560](Graphics-Cards#rx-560)||1x|2x 2.0,3x 3.0|||4x 512GB|1TB|
