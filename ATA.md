@@ -51,12 +51,12 @@ Super Multi DVD Drive
 ### Barracuda LP
 * 2 TB
 * SATA
-* [D915](System%3a-D915)
+* Disk crate
 
 ### Barracuda 7200.12
 * 250 GB
 * SATA
-* [D915](System%3a-D915)
+* Disk crate
 
 ### Momentus 5400.2 ST9100824AS
 * [Product Manual](https://github.com/user-attachments/files/26874279/st9100824as.pdf)
