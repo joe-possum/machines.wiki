@@ -18,13 +18,19 @@
 * CF card to IDE adapter
 
 # Internal Drives
+## ADATA
+### ASU800SS-128GT
+* 2.5in
+* SATA 6Gb/s
+* 128 GB
+
 ## LG
 ### GSA-4163B
 Super Multi DVD Drive
 * ATAPI
 * ROM VER A104
 * May 2005
-* [D915](System%3a-D915)
+* [Freya](System%3a-Freya)
 
 ## Maxtor
 ### 51023H2
