@@ -1,10 +1,10 @@
 |Machine|Score|
 |-------|-----|
 |Alienware|[15674](Benchmark%3-CrystalMark#Alienware)|
-|[Loki](System%3a-Loki)|[4104](Benchmark%3-CrystalMark#loki)|
-|[Iblis](System%3a-Iblis)|[1388](Benchmark%3-CrystalMark#iblis)|
-|[Futrus](System%3a-Futrus)|[306](Benchmark%3-CrystalMark#futrus)|
-|[Freya](System%3a-Freya)|[74](Benchmark%3-CrystalMark#freya)|
+|[Loki](System%3a-Loki)|[4104](Benchmark%3a-CrystalMark#loki)|
+|[Iblis](System%3a-Iblis)|[1388](Benchmark%3a-CrystalMark#iblis)|
+|[Futrus](System%3a-Futrus)|[306](Benchmark%3a-CrystalMark#futrus)|
+|[Freya](System%3a-Freya)|[74](Benchmark%3a-CrystalMark#freya)|
 
 ### Alienware
 <img width="1202" height="663" alt="alien-crystal" src="https://github.com/user-attachments/assets/e5903337-96f2-429b-af12-ade056116e93" />
