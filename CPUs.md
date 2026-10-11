@@ -61,7 +61,7 @@ Clock  | L2 Cache | TPD | Node
 * [Earth Dog](System%3a-Earth-Dog)
 ## Xeon
 ### W3520
-* [Tss20](System%3a-Tss20)
+* [Thor](System%3a-Thor)
 ### X5690
 * [Earth Ox](System%3a-Earth-Ox)
 * [Water Dragon](System%3a-Water-Dragon)
