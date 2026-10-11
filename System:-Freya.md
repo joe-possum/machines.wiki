@@ -41,8 +41,8 @@ sr0                              3.7G
 ```
 
 ## Benchmarks
-* [[Coremark]] 531
-* [[CrystalMark]] 
+* [Coremark](Benchmark%3a-Coremark) 531
+* [CrystalMark](Benchmark%3a-CrystalMark#freya) 
 * [[Geekbench]] Versions 2-4 crash due  to invalid op-code.
 
 ### lspci
