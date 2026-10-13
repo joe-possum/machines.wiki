@@ -17,6 +17,12 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node
 2300  | 96k/core | 512k/core| 4M shared| DDR4   | 15W | 12 nm
 * [E595](System%3a-E595)
 
+### 3700X
+Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node
+------|----------|----------|----------|--------|-----|-----
+3590  | 32+32k/core | 512k/core| 32M   | DDR4   | 65W | 7 nm
+* Alienware
+
 # Apple
 ## A8
 * [iPad Mini 4](Mobile%3a-iPad-Mini-4)
