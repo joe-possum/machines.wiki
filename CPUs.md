@@ -1,4 +1,12 @@
 # Advanced Micro Devices
+## am386
+### am386DX/DXL-33
+* [Shuttle HOT-307](Logic%3a-Shuttle-HOT-307)
+### am386DX40
+* [Elite Computer Systems, Ltd US 3486](Logic%3a-ECS-US3486)
+### am386SX/SXL-33
+* [Elite Computer Systems, Ltd. 8517 V3.3](Logic%3a-ECS-8517-V3.3)
+
 ## Opteron
 ### 252
 Clock | L1 Cache |L2 Cache | Memory | TPD | Node
