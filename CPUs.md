@@ -95,6 +95,15 @@ Clock  | Node
 2000   | 7 nm
 * [Samsung Galaxy A32](Mobile%3a-Samsung-Galaxy-A32)
 
+# Motorola
+## 68k
+### 68040
+Clock  | Node
+-------|-----
+25-40  | 800 nm
+
+* [Water Rooster](System%3a-Water-Rooster)
+
 # Nippon Electric Company
 ### V20
 * [XT Turbo](Logic%3a-Juko-XT-Turbo)
