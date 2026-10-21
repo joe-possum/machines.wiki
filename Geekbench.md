@@ -28,6 +28,7 @@
 |Machine|CPU|OpenCL|
 |-------|---|------|
 |[Earth Dog](System%3a-Earth-Dog)|[5633 / 24595](https://browser.geekbench.com/v4/cpu/19904575)|[22928](https://browser.geekbench.com/v4/compute/5327051)|
+|[Nyx](System%3a-Nyx)|[3877 / 18778](https://browser.geekbench.com/v4/cpu/19912050)||
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[e595](System%3a-E595)|[4720 / 13404](https://browser.geekbench.com/v4/cpu/19895620)||
 |[Iblis](System%3a-Iblis)|[4875 / 10055](https://browser.geekbench.com/v4/cpu/19898350)|[23195](https://browser.geekbench.com/v4/compute/5326254)|
