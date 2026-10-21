@@ -63,7 +63,7 @@ Vendor ID:                   GenuineIntel
 # Log
 ## 10/21/2026
 * added 16 GB RAM
-* added [GenesysLogic PCE5U2C-R01](PCIe-Card%3aGenesysLogic-PCE5U2C-R01) in PCIe 1x.  Need to connect SATA power.
+* added [GenesysLogic PCE5U2C-R01](PCIe-Card%3a-GenesysLogic-PCE5U2C-R01) in PCIe 1x.  Need to connect SATA power.
 ### Old neowofech
 <pre>
        _,met$$$$$gg.             root@nyx 
