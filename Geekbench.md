@@ -45,6 +45,7 @@
 |[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)||
 |[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)||
 |[Nyx](System%3a-Nyx)|[862 / 4913](https://browser.geekbench.com/v5/cpu/24741807)||[16367](https://browser.geekbench.com/v5/compute/6966169)|
+|[Loki](System%3a-Loki)|[1020 / 4234](https://browser.geekbench.com/v5/cpu/24742057)|||
 |[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|||
 |[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)|||
 |[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|||
@@ -61,6 +62,7 @@
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
 |[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)||[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
+|[Loki](System%3a-Loki)|[1312 / 4341](https://browser.geekbench.com/v6/cpu/19373722)||||
 |[Nyx](System%3a-Nyx)|[721 / 3421](https://browser.geekbench.com/v6/cpu/19373441)|||[21199](https://browser.geekbench.com/v6/compute/6946012)|
 |[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)||||
 |[Wood Sheep](System%3a-Wood-Sheep)|[793 / 3756](https://browser.geekbench.com/v6/cpu/17316539)|[27608](https://browser.geekbench.com/v6/compute/6107311)|[34281](https://browser.geekbench.com/v6/compute/6107349)||
