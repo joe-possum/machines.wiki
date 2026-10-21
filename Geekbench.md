@@ -55,7 +55,7 @@
 |-------|--|---------|---|------|
 |Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||||
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
-|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)||
+|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)||[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
 |[Nyx](System%3a-Nyx)|[644 / 3229](https://browser.geekbench.com/v6/cpu/17036035)||||
 |[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)||||
@@ -73,7 +73,7 @@
 |-------|---|------|-----|------|----|
 |Alienware|[1507 / 9302](https://browser.geekbench.com/v7/cpu/414080)|[96785](https://browser.geekbench.com/v7/gpu/192965)||[106257](https://browser.geekbench.com/v7/gpu/192976)|[112033](https://browser.geekbench.com/v7/gpu/192978)|
 |[Earth Dog](System%3a-Earth-Dog) Linux|[1602 / 6952](https://browser.geekbench.com/v7/cpu/682288)||[4865](https://browser.geekbench.com/v7/gpu/310558)||
-|[Earth Dog](System%3a-Earth-Dog)|[1506 / 6271](https://browser.geekbench.com/v7/cpu/540019)|[4386](https://browser.geekbench.com/v7/gpu/249356)|[5642](https://browser.geekbench.com/v7/gpu/249378)||
+|[Earth Dog](System%3a-Earth-Dog) MacOS|[1506 / 6271](https://browser.geekbench.com/v7/cpu/540019)|[4386](https://browser.geekbench.com/v7/gpu/249356)|[5642](https://browser.geekbench.com/v7/gpu/249378)||
 |[iPad A16](Mobile%3a-iPad-A16)|[2398 / 5974](https://browser.geekbench.com/v7/cpu/290430)||[16773](https://browser.geekbench.com/v7/gpu/138283)|||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[1962 / 4849](https://browser.geekbench.com/v7/cpu/331974)||[13658](https://browser.geekbench.com/v7/gpu/156156)|||
 |[Loki](System%3a-Loki)|[1224 / 4431](https://browser.geekbench.com/v7/cpu/358902)|[3818](https://browser.geekbench.com/v7/gpu/167762)||[3973](https://browser.geekbench.com/v7/gpu/167829)||
