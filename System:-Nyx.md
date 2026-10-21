@@ -1,24 +1,24 @@
 # neowofetch
 <pre>
-       _,met$$$$$gg.             root@nyx 
+      _,met$$$$$gg.             root@asus 
     ,g$$$$$$$$$$$$$$$P.          --------- 
-  ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.2 (trixie) x86_64 
- ,$$P'              `$$$.        Kernel: 6.12.57+deb13-amd64 
-',$$P       ,ggs.     `$$b:      Uptime: 1 day, 16 hours, 8 mins 
-`d$$'     ,$P"'   .    $$$       Packages: 1750 (dpkg) 
+  ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.3 (trixie) x86_64 
+ ,$$P'              `$$$.        Kernel: 6.12.73+deb13-amd64 
+',$$P       ,ggs.     `$$b:      Uptime: 4 mins 
+`d$$'     ,$P"'   .    $$$       Packages: 369 (pip), 3424 (dpkg) 
  $$P      d$'     ,    $$P       Shell: bash 5.2.37 
- $$:      $$.   -    ,d$$'       Resolution: 1920x1200 @ 59.95Hz, 1920x1200 @ 59.95Hz 
+ $$:      $$.   -    ,d$$'       Resolution: 1920x1200 @ 59.95Hz, 1920x1200 @ 5 
  $$;      Y$b._   _,d$P'         WM: Xfwm4 
  Y$$.    `.`"Y$$$$P"'            Theme: Adwaita [GTK3] 
  `$$b      "-.__                 Icons: Adwaita [GTK3] 
   `Y$$                           Cursor: Adwaita [GTK3] 
-   `Y$$.                         Terminal: /dev/pts/1 
+   `Y$$.                         Terminal: /dev/pts/2 
      `$$b.                       CPU: Intel i7-3930K (12) @ 3.8GHz 
        `Y$$b.                    GPU: AMD ATI Radeon RX 550 640SP / RX 560/560X 
-          `"Y$b._                Memory: 4.89 GiB / 15.57 GiB (31%) 
+          `"Y$b._                Memory: 1.12 GiB / 31.30 GiB (3%) 
               `"""               Network: 1 Gbps 
-                                 Bluetooth: Bluegiga Technologies BLED112 Bluetooth 4.0 Single Mode  
-                                 BIOS: American Megatrends Inc. 4.6 (08/03/2012) 
+                                 Bluetooth: Nordic Semiconductor ASA nRF Sniffe 
+                                 BIOS: American Megatrends Inc. 4.6 (08/03/2012 
 </pre>
 # lscpu
 <pre>
@@ -59,3 +59,30 @@ Vendor ID:                   GenuineIntel
 
 # Slots
 ![Screen Shot 2024-11-10 at 2 42 34 PM](https://github.com/user-attachments/assets/fd46136a-5eab-43e8-a149-cb1d4b1b0ec2)
+
+# Log
+## 10/21/2026
+* added 16 GB RAM
+* added USB 3.c 2xC 3xA card in PCIe 1x
+### Old neowofech
+<pre>
+       _,met$$$$$gg.             root@nyx 
+    ,g$$$$$$$$$$$$$$$P.          --------- 
+  ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.2 (trixie) x86_64 
+ ,$$P'              `$$$.        Kernel: 6.12.57+deb13-amd64 
+',$$P       ,ggs.     `$$b:      Uptime: 1 day, 16 hours, 8 mins 
+`d$$'     ,$P"'   .    $$$       Packages: 1750 (dpkg) 
+ $$P      d$'     ,    $$P       Shell: bash 5.2.37 
+ $$:      $$.   -    ,d$$'       Resolution: 1920x1200 @ 59.95Hz, 1920x1200 @ 59.95Hz 
+ $$;      Y$b._   _,d$P'         WM: Xfwm4 
+ Y$$.    `.`"Y$$$$P"'            Theme: Adwaita [GTK3] 
+ `$$b      "-.__                 Icons: Adwaita [GTK3] 
+  `Y$$                           Cursor: Adwaita [GTK3] 
+   `Y$$.                         Terminal: /dev/pts/1 
+     `$$b.                       CPU: Intel i7-3930K (12) @ 3.8GHz 
+       `Y$$b.                    GPU: AMD ATI Radeon RX 550 640SP / RX 560/560X 
+          `"Y$b._                Memory: 4.89 GiB / 15.57 GiB (31%) 
+              `"""               Network: 1 Gbps 
+                                 Bluetooth: Bluegiga Technologies BLED112 Bluetooth 4.0 Single Mode  
+                                 BIOS: American Megatrends Inc. 4.6 (08/03/2012) 
+</pre>
