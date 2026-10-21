@@ -40,11 +40,10 @@
 
 |Machine|CPU|OpenCL|Vulkan|
 |-------|---|------|------|
-|[Nyx](System%3a-Nyx)|[]()||[16367](https://browser.geekbench.com/v5/compute/6966169)|
 |[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)|||
 |[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)||
 |[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)||
-|[Nyx](System%3a-Nyx)|[863 / 4945](https://browser.geekbench.com/v5/cpu/2293488)|||
+|[Nyx](System%3a-Nyx)|[862 / 4913](https://browser.geekbench.com/v5/cpu/24741807)||[16367](https://browser.geekbench.com/v5/compute/6966169)|
 |[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|||
 |[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)|||
 |[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|||
