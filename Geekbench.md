@@ -60,7 +60,7 @@
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
 |[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)||[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
-|[Nyx](System%3a-Nyx)|[721 / 3421](https://browser.geekbench.com/v6/cpu/19373441)||||
+|[Nyx](System%3a-Nyx)|[721 / 3421](https://browser.geekbench.com/v6/cpu/19373441)|||[21199](https://browser.geekbench.com/v6/compute/6946012)|
 |[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)||||
 |[Wood Sheep](System%3a-Wood-Sheep)|[793 / 3756](https://browser.geekbench.com/v6/cpu/17316539)|[27608](https://browser.geekbench.com/v6/compute/6107311)|[34281](https://browser.geekbench.com/v6/compute/6107349)||
 |[Iblis](System%3a-Iblis)|[914 / 2581](https://browser.geekbench.com/v6/cpu/19312088)|[5310](https://browser.geekbench.com/v6/compute/6929520)||[5365](https://browser.geekbench.com/v6/compute/6929530)|
