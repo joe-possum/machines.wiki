@@ -96,6 +96,8 @@
 |-------|-----------|-------------------|--------|------------|-----------|-----------------|-------------|
 |Alienware|||[2064 / 953 / 2882](https://browser.geekbench.com/ai/v1/597510)|[2591 / 2486 / 3387](https://browser.geekbench.com/ai/v1/597526)||[14489 / 22454 / 10166](https://browser.geekbench.com/ai/v1/597517)||
 |[iPad A16](Mobile%3a-iPad-A16)|[3689 / 6577 / 5385](https://browser.geekbench.com/ai/v1/611783)||||[3450 / 3581 / 3318](https://browser.geekbench.com/ai/v1/611795)||[3703 / 22726 / 26976](https://browser.geekbench.com/ai/v1/611800)|
-|[iPhone Xs](Mobile%3a-iPhone-Xs)|[630 / 1035 / 938](https://browser.geekbench.com/ai/v1/611833)||||[646 / 719 / 284](https://browser.geekbench.com/ai/v1/611846)||[424 / 1956 / 302](https://browser.geekbench.com/ai/v1/611859)||[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)||
+|[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2847 / 5048 / 4212](https://browser.geekbench.com/ai/v1/612094)||||[2140 / 2409 / 2291](https://browser.geekbench.com/ai/v1/612127)||[2860 / 12374 / 12344](https://browser.geekbench.com/ai/v1/612158)|
+|[iPhone Xs](Mobile%3a-iPhone-Xs)|[630 / 1035 / 938](https://browser.geekbench.com/ai/v1/611833)||||[646 / 719 / 284](https://browser.geekbench.com/ai/v1/611846)||[424 / 1956 / 302](https://browser.geekbench.com/ai/v1/611859)|
+|[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)||
 |[Nyx](System%3a-Nyx)||[31 / 31 / 23](https://browser.geekbench.com/ai/v1/611975)|[1367 / 432 / 848](https://browser.geekbench.com/ai/v1/610351)|[667 / 666 / 1637](https://browser.geekbench.com/ai/v1/610740)||||
 [Thor](System%3a-Thor)||[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)|||||
