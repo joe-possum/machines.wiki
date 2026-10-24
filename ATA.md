@@ -58,6 +58,13 @@ Super Multi DVD Drive
 * SATA
 * Disk crate
 
+### Momentus 5400.2 ST96812AS
+* [Product Manual](https://github.com/user-attachments/files/26874279/st9100824as.pdf)
+* 60 GB
+* SATA II
+* 5400 RPM
+* [Fire Pig](System%3a-Fire-Pig)
+
 ### Momentus 5400.2 ST9100824AS
 * [Product Manual](https://github.com/user-attachments/files/26874279/st9100824as.pdf)
 * 100 GB
