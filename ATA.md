@@ -72,6 +72,13 @@ Super Multi DVD Drive
 * 5400 RPM
 * [Futrus](System%3a-Futrus)
 
+### Momentus 5400.2 ST9120821AS
+* [Product Manual](https://github.com/user-attachments/files/26874279/st9100824as.pdf)
+* 120 GB
+* SATA II
+* 5400 RPM
+* ordered 10/24
+
 ### Momentus 7200.3 ST9320421ASG
 * 320 GB
 * SATA 2.6
