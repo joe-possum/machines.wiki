@@ -8,7 +8,8 @@
 
 # Apple
 * [Minebea Electronics AF000111](PSU%3a-Minebea-AF000111) --- internal Power Macintosh 8600/9600
-* [Apple 85W Portable Power Adapter](PSU%3a-Apple-A1172) --- external MacBook magnetic
+* [Apple 85W Portable Power Adapter A1105](PSU%3a-Apple-A1105) --- external Mac Mini G4 & Core Duo
+* [Apple 85W Portable Power Adapter A1172](PSU%3a-Apple-A1172) --- external MacBook magnetic
 
 # Frequency Inc.
 * [Frequency 200W](PSU%3a-Frequency-200W) --- internal AT
