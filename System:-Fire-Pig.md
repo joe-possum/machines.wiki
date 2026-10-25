@@ -3,6 +3,14 @@
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac_mini_cd_1.66.html)
 
+### Benchmarks
+* [Geekbench 2](Geekbench#geekbench-2) --- 2136 MacOS
+
+# Linux
+Last Debian version supported is Bookworm/12.  Installing Debian requires a special debian-mac-12.15.0-i386-netinst.iso.  This works on CDROM, not sure about USB.
+
+# MacOS
+
 ### Hardware Overview:                                                             
 <pre>                                                                               
   Model Name:	Mac mini                                                         
