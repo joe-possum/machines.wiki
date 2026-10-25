@@ -12,3 +12,4 @@
 
 # Frequency Inc.
 * [Frequency 200W](PSU%3a-Frequency-200W) --- internal AT
+* Location: attic
