@@ -24,6 +24,13 @@
 * SATA 6Gb/s
 * 128 GB
 
+## Intel
+### SSDSC2BB120G7R
+* [Data sheet](https://github.com/user-attachments/files/33932125/ssd-dc-s3500-spec.pdf)
+* 2.5in
+* SATA 6Gb/s
+* 120 GB
+
 ## LG
 ### GSA-4163B
 Super Multi DVD Drive
