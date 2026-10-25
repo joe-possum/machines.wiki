@@ -24,6 +24,13 @@
 * SATA 6Gb/s
 * 128 GB
 
+## Fujitsu
+### MTH2080AT
+* [Datasheet](https://github.com/user-attachments/files/33932634/MTH2080AT.pdf)
+* 80 GB
+* ATA-6
+* G3 drive drawer
+
 ## Intel
 ### SSDSC2BB120G7R
 * [Data sheet](https://github.com/user-attachments/files/33932125/ssd-dc-s3500-spec.pdf)
@@ -92,9 +99,15 @@ Super Multi DVD Drive
 * Bad
 
 ### Momentus 7200.4 ST9500420ASG
+* [Data sheet](https://github.com/user-attachments/files/33932374/ds_momentus_7200_4.pdf)
 * 500 GB
 * SATA 2.6
 * Location: G3 Drive drawer 
+
+## Toshiba
+### THNSNH512GCST
+* 512 GB
+* G3 drive drawer
 
 ## Western Digital
 ### WD800
