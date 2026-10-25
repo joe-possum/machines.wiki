@@ -12,8 +12,8 @@ Mouse|M-1 WiFi-USB
 # eKL81HK
 |Channel |1|2|3|4|5|6|7|8
 |--------|--------------------------|----------------------------------|--------------------------------|------------------------------- |--------------------------------|------------------------------|------------------------------|-
-|Machine |Bobek|[Freya](System%3a-Freya)|[Atlona](Switches:Atlona)|[Water Dragon](System%3a-Water-Dragon)|[Wood Sheep](System%3a-Wood-Sheep)|[Earth Dog](System%3a-Earth-Dog)|[Fire Dog](System%3a-Fire-Dog)|[Thor](System%3a-Thor)
-|6/12/26|10/24/26|not|not|not|verified|verified|verified|verified
+|Machine |Bobek  |[Freya](System%3a-Freya)|[Atlona](Switches:Atlona)|[Water Dragon](System%3a-Water-Dragon)|[Wood Sheep](System%3a-Wood-Sheep)|[Earth Dog](System%3a-Earth-Dog)|[Fire Dog](System%3a-Fire-Dog)|[Thor](System%3a-Thor)
+|Verified|6/12/26|10/24/26                |not                      |not                                   |                            not verifi|verified                        |10/24/26                      |10/24/26
 |        |WSM10                 |Mini '14                          |                        |Pro '12                               |Pro '13|Mini '18                        |Pro G5   | 
 
 Signal|Device
