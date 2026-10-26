@@ -5,7 +5,7 @@ Alienware|31819||
 [Earth Dog](System%3a-Earth-Dog)|28139||
 e595|26254||
 [Wood Horse](System%3a-Wood-Horse)|22915||
-[Asus P9X79](System%3a-Asus-P9X79)|21316|4612|
+[Nyx](System%3a-Nyx)|21316|4612|
 Macbook|19259||
 [RPi5](System%3a-RPi5)|18115||
 Earth Ox|15068||
