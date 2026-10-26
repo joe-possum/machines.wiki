@@ -4,6 +4,12 @@
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac-mini-core-i7-3.0-late-2014-specs.html)
 * [eKL81HK](Switches#ekl81hk) channel 3
 
+## Benchmarks
+* [Geekbench 2](Geekbench#geekbench-2) 
+* [Geekbench 3](Geekbench#geekbench-3) 
+* [Geekbench 4](Geekbench#geekbench-4) 
+* [Geekbench 5](Geekbench#geekbench-5) 
+
 # Hardware Overview:
 <pre>
   Model Name:			Mac mini
