@@ -2,7 +2,7 @@
 * [[Mac OS]] 12.7.6
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac-mini-core-i7-3.0-late-2014-specs.html)
-* [eKL81HK](Switches#ekl81hk) channel 2
+* [eKL81HK](Switches#ekl81hk) channel 3
 
 # Hardware Overview:
 <pre>
