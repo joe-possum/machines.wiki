@@ -25,3 +25,6 @@ Earth Ox|15068||
 [Wood Pig](System%3a-Wood-Pig)|286|53.4|118.0
 ERF32BG13|133||
 [Water Rooster](System%3a-Water-Rooster)|34.4||
+
+# Links
+[EEMBC CoreMark Scores](https://www.eembc.org/coremark/scores.php)
