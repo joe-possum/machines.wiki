@@ -10,6 +10,7 @@ Macbook|19259||
 [RPi5](System%3a-RPi5)|18115||
 Earth Ox|15068||
 [RPi4](System%3a-RPi4)|9539||
+[Fire Pig](System%3a-Fire-Pig)|6641||
 [StarFive](System%3a-StarFive)|5043||
 [Fire Dog](System%3a-Fire-Dog)|4257||
 [Wood Dog](System%3a-Wood-Dog)|3881||
