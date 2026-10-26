@@ -4,6 +4,7 @@
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac_mini_cd_1.66.html)
 
 ### Benchmarks
+* [Coremark](Benchmark%3a-Coremark) --- 6641 GCC 12.2
 * [Geekbench 2](Geekbench#geekbench-2) --- 2136 MacOS
 * [Geekbench 3](Geekbench#geekbench-3) --- 723 / 1353 Debian 12
 
