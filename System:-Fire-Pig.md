@@ -31,6 +31,25 @@ Last Debian version supported is Bookworm/12.  Installing Debian requires a spec
           `"Y$b._                                     
               `"""
 ```
+## Bluetooth HCI MacBookPro (HID mode)
+If BlueZ is not installed, Bluetooth device is placed in HID mode to allow wireless keyboard/mouse during boot menus.  See [Bluetooth Fix](https://www.insanelymac.com/forum/topic/12293-bluetooth-fix/)
+### lsusb
+```
+Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 005 Device 003: ID 05ac:8240 Apple, Inc. Built-in IR Receiver
+Bus 005 Device 002: ID 05ac:1000 Apple, Inc. Bluetooth HCI MacBookPro (HID mode)
+Bus 005 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+Bus 004 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+Bus 003 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+Bus 001 Device 003: ID 05ac:0204 Apple, Inc. Apple Extended USB Keyboard
+Bus 001 Device 002: ID 05ac:1002 Apple, Inc. Extended Keyboard Hub [Mitsumi]
+Bus 001 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+```
+BlueZ package includes a UDEV rule to switch Bluetooth device to HCI mode.  Replacing HID device.
+```
+Bus 005 Device 004: ID 05ac:8205 Apple, Inc. Bluetooth HCI
+```
+
 # MacOS
 
 ### Hardware Overview:                                                             
