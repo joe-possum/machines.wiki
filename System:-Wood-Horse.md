@@ -5,10 +5,9 @@
 * [eKL81HK](Switches#ekl81hk) channel 3
 
 ## Benchmarks
-* [Geekbench 2](Geekbench#geekbench-2) 
-* [Geekbench 3](Geekbench#geekbench-3) 
-* [Geekbench 4](Geekbench#geekbench-4) 
-* [Geekbench 5](Geekbench#geekbench-5) 
+* [Geekbench 4](Geekbench#geekbench-4) 3958 / 7690
+* [Geekbench 5](Geekbench#geekbench-5) 846 / 1808
+* [Geekbench 6](Geekbench#geekbench-6) 888 / 2061
 
 # Hardware Overview:
 <pre>
