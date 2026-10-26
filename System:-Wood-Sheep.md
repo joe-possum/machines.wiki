@@ -183,3 +183,6 @@ machdep.cpu.processor_flag: 0
 machdep.cpu.core_count: 6
 machdep.cpu.thread_count: 12
 </pre>
+
+# Links
+* [Full GPU Acceleration for Ollama on Mac Pro 2013 (Dual FirePro D700) - Linux](https://www.reddit.com/r/ollama/comments/1rd5ely/full_gpu_acceleration_for_ollama_on_mac_pro_2013/)
