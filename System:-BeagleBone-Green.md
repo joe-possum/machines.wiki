@@ -35,5 +35,5 @@ CPU min MHz:                     300.0000
 BogoMIPS:                        995.32
 </pre>
 
-* [[Coremark]]: 3190
+* [Coremark](Benchmark%3a-Coremark): 3190
 * [Getting Started (beaglebone.org)](https://www.beagleboard.org/getting-started)
