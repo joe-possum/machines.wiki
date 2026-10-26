@@ -55,7 +55,7 @@
 |[Iblis](System%3a-Iblis)|[815 / 2263](https://browser.geekbench.com/v5/cpu/24698498)|[5968](https://browser.geekbench.com/v5/compute/6964570)|[5479](https://browser.geekbench.com/v5/compute/6964571)|
 |Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)|||
 |[Thor](System%3a-Thor)|[562 / 2279](https://browser.geekbench.com/v5/cpu/24698050)||[366](https://browser.geekbench.com/v5/compute/6964549)|
-|[Wood Horse](System%3a-Wood-Horse)|[846 / 1808](https://browser.geekbench.com/v5/cpu/24754394)|||
+|[Wood Horse](System%3a-Wood-Horse)|[846 / 1808](https://browser.geekbench.com/v5/cpu/24754394)|[4552](https://browser.geekbench.com/v5/compute/6966646)||
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)|||
 |[&AElig;gir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)|||
 
