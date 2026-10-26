@@ -10,6 +10,26 @@
 # Linux
 Last Debian version supported is Bookworm/12.  Installing Debian requires a special debian-mac-12.15.0-i386-netinst.iso.  This works on CDROM, not sure about USB.
 
+### neofetch
+```
+       _,met$$$$$gg.          root@Fire-Pig 
+    ,g$$$$$$$$$$$$$$$P.       ------------- 
+  ,g$$P"     """Y$$.".        OS: Debian GNU/Linux 12 (bookworm) i686 
+ ,$$P'              `$$$.     Host: Macmini1,1 1.0 
+',$$P       ,ggs.     `$$b:   Kernel: 6.1.0-54-686-pae 
+`d$$'     ,$P"'   .    $$$    Uptime: 5 hours, 38 mins 
+ $$P      d$'     ,    $$P    Packages: 1311 (dpkg) 
+ $$:      $$.   -    ,d$$'    Shell: bash 5.2.15 
+ $$;      Y$b._   _,d$P'      Resolution: 1920x1200 
+ Y$$.    `.`"Y$$$$P"'         Terminal: /dev/pts/1 
+ `$$b      "-.__              CPU: Genuine Intel T2300 (2) @ 1.667GHz 
+  `Y$$                        GPU: Intel Mobile 945GM/GMS/GME, 943/940GML Express 
+   `Y$$.                      Memory: 205MiB / 417MiB 
+     `$$b.
+       `Y$$b.                                         
+          `"Y$b._                                     
+              `"""
+```
 # MacOS
 
 ### Hardware Overview:                                                             
