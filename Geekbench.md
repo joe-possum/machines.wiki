@@ -23,6 +23,7 @@
 |[&AElig;gir](System%3a-AEgir)|[2308 / 4828](https://browser.geekbench.com/geekbench3/9140055) <sup>32-bit</sup>|
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2234 / 4655](https://browser.geekbench.com/v3/cpu/9140350) <sup>32-bit</sup>|
 |[Futrus](System%3a-Futrus)|[921 / 1677](https://browser.geekbench.com/v3/cpu/9140510)|
+|[Fire Pig](System%3a-Fire-Pig)|[729 / 1353](http://browser.geekbench.com/geekbench3/9141431) <sup>32-bit</sup>|
 
 ## Geekbench 4
 
