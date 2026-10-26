@@ -5,6 +5,7 @@
 
 ### Benchmarks
 * [Geekbench 2](Geekbench#geekbench-2) --- 2136 MacOS
+* [Geekbench 3](Geekbench#geekbench-3) --- 723 / 1353 Debian 12
 
 # Linux
 Last Debian version supported is Bookworm/12.  Installing Debian requires a special debian-mac-12.15.0-i386-netinst.iso.  This works on CDROM, not sure about USB.
