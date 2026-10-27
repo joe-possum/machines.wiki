@@ -8,7 +8,7 @@
 * QuickTime: 7.3.0
 * [HDMI KVM](Switches#ekl81hk) channel 7
 * [Starview KVM](Switches#ekl81hk) channel 4
-* Geekbench 2: 2313
+* [Geekbench 2](Geekbench#geekbench-2): 2313
 
 ## Hardware Overview:
 <pre>
