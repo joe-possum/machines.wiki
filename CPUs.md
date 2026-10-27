@@ -63,6 +63,8 @@ Clock  | L2 Cache | TPD | Node
 ## Core
 ### i5-2415M
 * [Macbook Pro (13-inch, Early 2011)]()
+### i5-8500T
+* [Loki](System%3a-Loki)
 ### i7-3820QM
 * [Water Snake](System%3a-Water-Snake)
 ### i7-3930K
@@ -73,7 +75,18 @@ Clock  | L2 Cache | TPD | Node
 * [Ideapad]()
 ### i7-8700B
 * [Earth Dog](System%3a-Earth-Dog)
+
+## Core Duo 
+### T2300
+* [Fire Pig](System%3a-Fire-Pig)
 ## Xeon
+
+### E5-2650 V2
+* [Wood Sheep](System%3a-Wood-Sheep)
+
+### E5-2697 V2
+* Ordered 10/27/1026
+
 ### W3520
 * [Thor](System%3a-Thor)
 ### X5690
