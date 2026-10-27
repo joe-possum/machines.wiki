@@ -8,6 +8,9 @@
 * [Geekbench 2](Geekbench#geekbench-2) --- 2136 MacOS
 * [Geekbench 3](Geekbench#geekbench-3) --- 723 / 1353 Debian 12
 
+# Boot
+Boot is via EFI (version MM11.88Z.0055.B08.0610121326).  Installed [rEFInd](https://sourceforge.net/projects/refind/) version 0.14 from Mac OS.  Subsequently, rEFInd scans for EFI bootable OS.
+
 # Linux
 Last Debian version supported is Bookworm/12.  Installing Debian requires a special debian-mac-12.15.0-i386-netinst.iso.  This works on CDROM, not sure about USB.
 
