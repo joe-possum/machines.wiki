@@ -10,7 +10,7 @@
 |Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|Open FW 4.4.8f2|PowerMac3,6|
 |Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|Open FW 4.9.4f1|PowerMac10,2|
 |Power Mac G5|2x PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|Open FW 5.2.7f1|PowerMac11,2|
-|Mac Mini|Intel Core Duo|1.66 GHz|512 MB|[Fire Pig](System%3a-Fire-Pig)|EFI MM11.88Z.0055.B08.0610121326|Macmini1,1|
+|Mac Mini|Intel Core Duo|1.66 GHz|512 MB|[Fire Pig](System%3a-Fire-Pig)|EFI MM11.88Z.0055.B08 0610121326|Macmini1,1|
 |MacBook Pro|Intel Core Duo|2.16 GHz|2 GB|[Futrus](System%3a-Futrus)||MacBookPro1,1|
 |MacBook Pro (13-inch, Early 2011)|Intel Core i5-2415M|2.30 GHz|8 GB|[Metal Rabbit](System%3a-Metal-Rabbit)||MacBookPro8,1|
 |Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||MacPro4,1*|
