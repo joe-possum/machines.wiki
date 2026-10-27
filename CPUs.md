@@ -62,13 +62,13 @@ Clock  | L2 Cache | TPD | Node
 * 2x [P2L97-DS](Logic%3a-ASUS-P2L97-DS)
 ## Core
 ### i5-2415M
-* [Macbook Pro (13-inch, Early 2011)]()
+* [Metal Rabbit](System%3a-Metal-Rabbit)
 ### i5-8500T
 * [Loki](System%3a-Loki)
 ### i7-3820QM
 * [Water Snake](System%3a-Water-Snake)
 ### i7-3930K
-* [Asus P9X79](System%3a-Asus-P9X79)
+* [Nyx](System%3a-Nyx)
 ### i7-4578U
 * [Wood Horse](System%3a-Wood-Horse)
 ### i7-8550U
