@@ -72,7 +72,7 @@ Clock  | L2 Cache | TPD | Node
 ### i7-4578U
 * [Wood Horse](System%3a-Wood-Horse)
 ### i7-8550U
-* [Ideapad]()
+* [Iblis](System%3a-Iblis)
 ### i7-8700B
 * [Earth Dog](System%3a-Earth-Dog)
 
