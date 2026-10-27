@@ -1,16 +1,16 @@
-|Model|CPU|Clock|RAM|Machine|Open FW|ID|
-|-----|---|-----|---|-------|-------|---|
+|Model|CPU|Clock|RAM|Machine|Boot|ID|
+|-----|---|-----|---|-------|----|---|
 |IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)|||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
 |Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |67|
-|Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|1.0.5|68|
-|Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|1.0.5|69|
+|Power Macintosh 7500|PowerPC 601|100 MHz|96 MB|[Wood Pig](System%3a-Wood-Pig)|Open FW 1.0.5|68|
+|Power Macintosh 8600|PowerPC 603ev|300 MHz|576 MB|[Fire Ox](System%3a-Fire-Ox)|Open FW 1.0.5|69|
 |Power Macintosh G3|PowerPC 750|300 MHz|256 MB|[Earth Tiger](System%3a-Earth-Tiger)||PowerMac1,1|
-|iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|4.2.0f4|PowerBook4,1|
-|Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|4.4.8f2|PowerMac3,6|
-|Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|4.9.4f1|PowerMac10,2|
-|Power Mac G5|2x PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|5.2.7f1|PowerMac11,2|
-|Mac Mini|Intel Core Duo|1.66 GHz|512 MB|[Fire Pig](System%3a-Fire-Pig)||Macmini1,1|
+|iBook G3|PowerPC 750|500 MHz|640 MB|[Metal Snake](System%3a-Metal-Snake)|Open FW 4.2.0f4|PowerBook4,1|
+|Power Mac G4|2x PowerPC G4|1.25 GHz|2 GB|[Water Sheep](System%3a-Water-Sheep)|Open FW 4.4.8f2|PowerMac3,6|
+|Mac Mini G4|PowerPC G4|1.5 GHz|1 GB|[Wood Dog](System%3a-Wood-Dog)|Open FW 4.9.4f1|PowerMac10,2|
+|Power Mac G5|2x PowerPC G5|2.3 GHz|16 GB|[Fire Dog](System%3a-Fire-Dog)|Open FW 5.2.7f1|PowerMac11,2|
+|Mac Mini|Intel Core Duo|1.66 GHz|512 MB|[Fire Pig](System%3a-Fire-Pig)|EFI MM11.88Z.0055.B08.0610121326|Macmini1,1|
 |MacBook Pro|Intel Core Duo|2.16 GHz|2 GB|[Futrus](System%3a-Futrus)||MacBookPro1,1|
 |MacBook Pro (13-inch, Early 2011)|Intel Core i5-2415M|2.30 GHz|8 GB|[Metal Rabbit](System%3a-Metal-Rabbit)||MacBookPro8,1|
 |Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)||MacPro4,1*|
