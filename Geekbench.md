@@ -103,6 +103,6 @@
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2847 / 5048 / 4212](https://browser.geekbench.com/ai/v1/612094)||||[2140 / 2409 / 2291](https://browser.geekbench.com/ai/v1/612127)|||[2860 / 12374 / 12344](https://browser.geekbench.com/ai/v1/612158)|
 |[iPhone Xs](Mobile%3a-iPhone-Xs)|[630 / 1035 / 938](https://browser.geekbench.com/ai/v1/611833)||||[646 / 719 / 284](https://browser.geekbench.com/ai/v1/611846)|||[424 / 1956 / 302](https://browser.geekbench.com/ai/v1/611859)|
 |[Earth Dog](System%3a-Earth-Dog)|[929 / 114 / 93](https://browser.geekbench.com/ai/v1/588285)||||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|||
-|[Galaxy Tab A8](Mobile%3a-Samsung-Galaxy-Tab-A8)||[306 / 548 / 564](https://browser.geekbench.com/ai/v1/622199)|||[24 / 367 / 282](https://browser.geekbench.com/ai/v1/622279)|||
+|[Galaxy Tab A8](Mobile%3a-Samsung-Galaxy-Tab-A8)||[306 / 548 / 564](https://browser.geekbench.com/ai/v1/622199)||||[24 / 367 / 282](https://browser.geekbench.com/ai/v1/622279)||
 |[Nyx](System%3a-Nyx)||[31 / 31 / 23](https://browser.geekbench.com/ai/v1/611975)|[1367 / 432 / 848](https://browser.geekbench.com/ai/v1/610351)|[667 / 666 / 1637](https://browser.geekbench.com/ai/v1/610740)||||
 [Thor](System%3a-Thor)||[16 / 16 / 13](https://browser.geekbench.com/ai/v1/591867)||||||
