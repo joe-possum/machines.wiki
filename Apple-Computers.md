@@ -20,6 +20,12 @@
 |Mac Mini (Late 2014)|Dual-Core Intel Core i7|3 GHz|16 GB|[Wood Horse](System%3a-Wood-Horse)|EFI 483.0.0.0.0|Macmini7,1|
 |Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
 
+# m68k
+* [Linux/mac68k](http://mac.linux-m68k.org/)
+# PowerPC
+# Intel
+# ARM
+
 ### Links
 * [[Mac OS]]
 * [Apple History.Com](https://apple-history.com/)
