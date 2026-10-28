@@ -15,6 +15,11 @@
 * 256MB PC133, 16x 128-Mbit
 * 4x [Earth-Tiger](System%3a-Earth-Tiger#ram)
 
+### MT18LSDT3272AG-133E3
+* [Datasheet](https://github.com/user-attachments/files/34087154/297-04693-0-MT18LSDT3272.pdf)
+* 256MB PC133, 18x 128-Mbit
+* 2x For [Freya](System%3a-Freya)
+
 ## Samsung
 ### KMM366S1623CT-GL
 * [Datasheet](https://github.com/user-attachments/files/26489584/KMM366S1623CT.PDF)
