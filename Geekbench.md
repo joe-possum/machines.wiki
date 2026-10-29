@@ -29,7 +29,6 @@
 
 |Machine|CPU|OpenCL|
 |-------|---|------|
-|[Earth Pig](System%3a-Earth-Pig)|[5633 / 24595]()|[22928]()|
 |[Earth Dog](System%3a-Earth-Dog)|[5633 / 24595](https://browser.geekbench.com/v4/cpu/19904575)|[22928](https://browser.geekbench.com/v4/compute/5327051)|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[Nyx](System%3a-Nyx)|[3877 / 18778](https://browser.geekbench.com/v4/cpu/19912050)||
