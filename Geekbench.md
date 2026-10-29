@@ -29,6 +29,7 @@
 
 |Machine|CPU|OpenCL|
 |-------|---|------|
+|[Earth Pig](System%3a-Earth-Pig)|[5633 / 24595]()|[22928]()|
 |[Earth Dog](System%3a-Earth-Dog)|[5633 / 24595](https://browser.geekbench.com/v4/cpu/19904575)|[22928](https://browser.geekbench.com/v4/compute/5327051)|
 |[Earth Ox](System%3a-Earth-Ox)|[2807 / 23828](https://browser.geekbench.com/v4/cpu/19890440)||
 |[Nyx](System%3a-Nyx)|[3877 / 18778](https://browser.geekbench.com/v4/cpu/19912050)||
@@ -44,6 +45,7 @@
 
 |Machine|CPU|OpenCL|Vulkan|
 |-------|---|------|------|
+|[Earth Pig](System%3a-Earth-Pig)|[1191 / 5876]()|[5256]()||
 |[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)|||
 |[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)||
 |[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)||
@@ -62,6 +64,7 @@
 ## Geekbench 6
 |Machine|CPU|OpenCL|Metal|Vulkan|
 |-------|--|---------|---|------|
+|[Earth Pig](System%3a-Earth-Pig)|[1469 / 6087]()||[4699]()|[6507]()|
 |Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||||
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
 |[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)||[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
