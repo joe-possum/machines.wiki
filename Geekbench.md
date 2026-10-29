@@ -81,6 +81,7 @@
 ## Geekbench 7
 |Machine|CPU|OpenCL|Metal|Vulkan|CUDA|
 |-------|---|------|-----|------|----|
+|[Earth Pig](System%3a-Earth-Pig)|[1376 / 13308](https://browser.geekbench.com/v7/cpu/756454)|[96785](https://browser.geekbench.com/v7/gpu/192965)||[106257]
 |Alienware|[1507 / 9302](https://browser.geekbench.com/v7/cpu/414080)|[96785](https://browser.geekbench.com/v7/gpu/192965)||[106257](https://browser.geekbench.com/v7/gpu/192976)|[112033](https://browser.geekbench.com/v7/gpu/192978)|
 |[Earth Dog](System%3a-Earth-Dog) Linux|[1602 / 6952](https://browser.geekbench.com/v7/cpu/682288)|||[4865](https://browser.geekbench.com/v7/gpu/310558)|
 |[Earth Dog](System%3a-Earth-Dog) MacOS|[1506 / 6271](https://browser.geekbench.com/v7/cpu/540019)|[4386](https://browser.geekbench.com/v7/gpu/249356)|[5642](https://browser.geekbench.com/v7/gpu/249378)||
