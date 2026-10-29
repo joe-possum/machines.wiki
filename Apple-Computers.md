@@ -19,7 +19,7 @@
 |Mac Pro (2013)|Intel Xeon E5-1650 v2|3.5 GHz|64 GB|[Wood Sheep](System%3a-Wood-Sheep)|EFI 430.140.2.0.0|Macpro6,1|
 |Mac Mini (Late 2014)|Dual-Core Intel Core i7|3 GHz|16 GB|[Wood Horse](System%3a-Wood-Horse)|EFI 483.0.0.0.0|Macmini7,1|
 |Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
-|Mac Pro |16 Core Xeon|3.2 GHz|192 GB|[Earth Pig](System%3a-Earth-Pig)||MacPro9,1|
+|Mac Pro (Late 2019)|16-Core Intel Xeon W-3245|3.2 GHz|192 GB|[Earth Pig](System%3a-Earth-Pig)||MacPro7,1|
 
 # m68k
 * [Linux/mac68k](http://mac.linux-m68k.org/)
