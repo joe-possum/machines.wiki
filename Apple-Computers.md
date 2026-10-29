@@ -23,7 +23,11 @@
 # m68k
 * [Linux/mac68k](http://mac.linux-m68k.org/)
 * [Retro68](https://github.com/autc04/Retro68) &mdash; A GCC-based cross-compilation environment for 68K and PowerPC Macs. 
+
 # PowerPC
+### Open Firmware
+Press `[option][command][o][f]` during boot.
+
 # Intel
 ## macpro4,1 macpro5,1 CPU Trays
 Single CPU boards are identical ... except the SCM firmware which can not be reprogrammed by mere mortals.  Issues with fans reported when SCM version mismatch between mainboard and CPU tray. 
