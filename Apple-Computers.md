@@ -1,5 +1,5 @@
 |Model|CPU|Clock|RAM|Machine|Boot|ID|
-|-----|---|-----|---|-------|----|---|System%3a-Earth-
+|-----|---|-----|---|-------|----|---|
 |IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)|||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
 |Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |67|
