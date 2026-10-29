@@ -1,5 +1,5 @@
 |Model|CPU|Clock|RAM|Machine|Boot|ID|
-|-----|---|-----|---|-------|----|---|
+|-----|---|-----|---|-------|----|---|System%3a-Earth-
 |IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)|||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
 |Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |67|
@@ -19,7 +19,7 @@
 |Mac Pro (2013)|Intel Xeon E5-1650 v2|3.5 GHz|64 GB|[Wood Sheep](System%3a-Wood-Sheep)|EFI 430.140.2.0.0|Macpro6,1|
 |Mac Mini (Late 2014)|Dual-Core Intel Core i7|3 GHz|16 GB|[Wood Horse](System%3a-Wood-Horse)|EFI 483.0.0.0.0|Macmini7,1|
 |Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
-|Mac Pro |16 Core Xeon|3.2 GHz|192 GB|[Earth Pig](System%3a-Earth-Pig)|MacPro9,1|
+|Mac Pro |16 Core Xeon|3.2 GHz|192 GB|[Earth Pig](System%3a-Earth-Pig)||MacPro9,1|
 
 # m68k
 * [Linux/mac68k](http://mac.linux-m68k.org/)
