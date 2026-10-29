@@ -64,10 +64,10 @@
 ## Geekbench 6
 |Machine|CPU|OpenCL|Metal|Vulkan|
 |-------|--|---------|---|------|
-|[Earth Pig](System%3a-Earth-Pig)|[1431 / 11717](https://browser.geekbench.com/v6/cpu/19408887)||[80545](https://browser.geekbench.com/v6/compute/6956026)|[135563](https://browser.geekbench.com/v6/compute/6956030)|
+|[Earth Pig](System%3a-Earth-Pig)|[1431 / 11717](https://browser.geekbench.com/v6/cpu/19408887)|[80545](https://browser.geekbench.com/v6/compute/6956026)|[135563](https://browser.geekbench.com/v6/compute/6956030)||
 |Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||||
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
-|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)||[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)|
+|[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
 |[Loki](System%3a-Loki)|[1312 / 4341](https://browser.geekbench.com/v6/cpu/19373722)|||[572](https://browser.geekbench.com/v6/compute/6946121)|
 |[Nyx](System%3a-Nyx)|[721 / 3421](https://browser.geekbench.com/v6/cpu/19373441)|||[21199](https://browser.geekbench.com/v6/compute/6946012)|
