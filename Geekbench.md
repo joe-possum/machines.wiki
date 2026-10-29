@@ -102,7 +102,7 @@
 ### Geekbench AI
 |Machine|CPU Core ML|CPU TensorFlow Lite|CPU ONNX|CPU OpenVINO|GPU Core ML|GPU TensorFlow Lite|GPU ONNX DirectML|Neural CoreML|
 |-------|-----------|-------------------|--------|------------|-----------|-------------------|-----------------|-------------|
-|[Earth Pig](System%3a-Earth-Pig)|[1224 / 821 / 491](https://browser.geekbench.com/ai/v1/624032)||||[638 / 622 / 355](https://browser.geekbench.com/ai/v1/588310)|||
+|[Earth Pig](System%3a-Earth-Pig)|[1224 / 821 / 491](https://browser.geekbench.com/ai/v1/624032)||||[5577 / 5843 / 1312](https://browser.geekbench.com/ai/v1/624038)|||
 |Alienware|||[2064 / 953 / 2882](https://browser.geekbench.com/ai/v1/597510)|[2591 / 2486 / 3387](https://browser.geekbench.com/ai/v1/597526)|||[14489 / 22454 / 10166](https://browser.geekbench.com/ai/v1/597517)||
 |[iPad A16](Mobile%3a-iPad-A16)|[3689 / 6577 / 5385](https://browser.geekbench.com/ai/v1/611783)||||[3450 / 3581 / 3318](https://browser.geekbench.com/ai/v1/611795)|||[3703 / 22726 / 26976](https://browser.geekbench.com/ai/v1/611800)|
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2847 / 5048 / 4212](https://browser.geekbench.com/ai/v1/612094)||||[2140 / 2409 / 2291](https://browser.geekbench.com/ai/v1/612127)|||[2860 / 12374 / 12344](https://browser.geekbench.com/ai/v1/612158)|
