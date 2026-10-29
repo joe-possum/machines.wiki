@@ -16,7 +16,7 @@
 |Mac Pro (Early 2009)|2x 6-Core Intel Xeon|3.46 GHz|32 GB|[Earth Ox](System%3a-Earth-Ox)|EFI MP51.0089.B00|MacPro4,1*|
 |Mac Pro Server|2x 6-Core Intel Xeon|3.46 GHz|64 GB|[Water Dragon](System%3a-Water-Dragon)||MacPro5,1|
 |MacBook Pro (15-inch, Mid 2012)|Quad-Core Intel Core i7|2.7 GHz|16 GB|[Water Snake](System%3a-Water-Snake)|EFI 429.0.0.0.0|MacBookPro9,1|
-|Mac Pro (2013)|Intel Xeon E5-1650 v2|3.5 GHz|64 GB|[Wood Sheep](System%3a-Wood-Sheep)||Macpro6,1|
+|Mac Pro (2013)|Intel Xeon E5-1650 v2|3.5 GHz|64 GB|[Wood Sheep](System%3a-Wood-Sheep)|EFI 430.140.2.0.0|Macpro6,1|
 |Mac Mini (Late 2014)|Dual-Core Intel Core i7|3 GHz|16 GB|[Wood Horse](System%3a-Wood-Horse)|EFI 483.0.0.0.0|Macmini7,1|
 |Mac Mini (2018)|6-Core Intel Core i7|3 GHz|64 GB|[Earth Dog](System%3a-Earth-Dog)||Macmini8,1|
 
