@@ -43,23 +43,23 @@
 
 ## Geekbench 5
 
-|Machine|CPU|OpenCL|Vulkan|
-|-------|---|------|------|
-|[Earth Pig](System%3a-Earth-Pig)|[1172 / 15991](https://browser.geekbench.com/v5/cpu/24766668)|[86443](https://browser.geekbench.com/v5/compute/6967108)||
-|[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)|||
-|[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)||
-|[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)||
-|[Nyx](System%3a-Nyx)|[862 / 4913](https://browser.geekbench.com/v5/cpu/24741807)||[16367](https://browser.geekbench.com/v5/compute/6966169)|
-|[Loki](System%3a-Loki)|[1020 / 4234](https://browser.geekbench.com/v5/cpu/24742057)|||
-|[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)|||
-|[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)|||
-|[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)|||
-|[Iblis](System%3a-Iblis)|[815 / 2263](https://browser.geekbench.com/v5/cpu/24698498)|[5968](https://browser.geekbench.com/v5/compute/6964570)|[5479](https://browser.geekbench.com/v5/compute/6964571)|
-|Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)|||
-|[Thor](System%3a-Thor)|[562 / 2279](https://browser.geekbench.com/v5/cpu/24698050)||[366](https://browser.geekbench.com/v5/compute/6964549)|
-|[Wood Horse](System%3a-Wood-Horse)|[846 / 1808](https://browser.geekbench.com/v5/cpu/24754394)|[4552](https://browser.geekbench.com/v5/compute/6966646)||
-|[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)|||
-|[&AElig;gir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)|||
+|Machine|CPU|OpenCL|Vulkan|Metal|
+|-------|---|------|------|-----|
+|[Earth Pig](System%3a-Earth-Pig)|[1172 / 15991](https://browser.geekbench.com/v5/cpu/24766668)|[86443](https://browser.geekbench.com/v5/compute/6967108)||[99969](https://browser.geekbench.com/v5/compute/6967109)|
+|[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)||||
+|[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)|||
+|[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)|||
+|[Nyx](System%3a-Nyx)|[862 / 4913](https://browser.geekbench.com/v5/cpu/24741807)||[16367](https://browser.geekbench.com/v5/compute/6966169)||
+|[Loki](System%3a-Loki)|[1020 / 4234](https://browser.geekbench.com/v5/cpu/24742057)||||
+|[Water Dragon](System%3a-Water-Dragon) w. 80G|[662 / 3641](https://browser.geekbench.com/v5/cpu/22891874)||||
+|[e595](System%3a-E595)|[1224 / 3504](https://browser.geekbench.com/v6/cpu/8031533)||||
+|[Water Snake](System%3a-Water-Snake)|[809 / 3136](https://browser.geekbench.com/v5/cpu/2234434)||||
+|[Iblis](System%3a-Iblis)|[815 / 2263](https://browser.geekbench.com/v5/cpu/24698498)|[5968](https://browser.geekbench.com/v5/compute/6964570)|[5479](https://browser.geekbench.com/v5/compute/6964571)||
+|Dell Latitude 5580|[767 / 2676](https://browser.geekbench.com/v5/cpu/9194593)||||
+|[Thor](System%3a-Thor)|[562 / 2279](https://browser.geekbench.com/v5/cpu/24698050)||[366](https://browser.geekbench.com/v5/compute/6964549)||
+|[Wood Horse](System%3a-Wood-Horse)|[846 / 1808](https://browser.geekbench.com/v5/cpu/24754394)|[4552](https://browser.geekbench.com/v5/compute/6966646)|||
+|[Metal Rabbit](System%3a-Metal-Rabbit)|[535 / 1246](https://browser.geekbench.com/v5/cpu/24689771)||||
+|[&AElig;gir](System%3a-AEgir)|[666 / 961](https://browser.geekbench.com/v5/cpu/24673184)||||
 
 ## Geekbench 6
 |Machine|CPU|OpenCL|Metal|Vulkan|
