@@ -3,3 +3,6 @@
 * [[Mac OS]] 26.6.2
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_pro/specs/mac-pro-16-core-3.2-xeon-w-silver-tower-workstation-2019-specs.html)
+* [Geekbench 5](Geekbench#geekbench-5) --- 1172 / 15991
+* [Geekbench 6](Geekbench#geekbench-6) --- 1431 / 11717
+* [Geekbench 7](Geekbench#geekbench-7) --- 1376 / 13308
