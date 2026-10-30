@@ -6,3 +6,5 @@
 * [Geekbench 5](Geekbench#geekbench-5) --- 1172 / 15991
 * [Geekbench 6](Geekbench#geekbench-6) --- 1431 / 11717
 * [Geekbench 7](Geekbench#geekbench-7) --- 1376 / 13308
+
+<img width="696" height="719" alt="DiskSpeedTest" src="https://github.com/user-attachments/assets/ef1c2fd9-6efe-4da5-8e54-3ebb245f9a40" />
