@@ -2,8 +2,8 @@ Machine|Default -O2|Mwhetstones/s|kDhrystones/s
 ---------|---------|-------------|-------------
 Dell|44193||
 Alienware|31819||
+[Earth Pig](System%3a-Earth-Pig)|28207||
 [Earth Dog](System%3a-Earth-Dog)|28139||
-|[Earth Pig](System%3a-Earth-Pig)|28207||
 e595|26254||
 [Wood Horse](System%3a-Wood-Horse)|22915||
 [Nyx](System%3a-Nyx)|21316|4612|
