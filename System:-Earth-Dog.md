@@ -4,6 +4,10 @@
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/mac_mini/specs/mac-mini-core-i7-3.2-late-2018-specs.html)
 * [HDMI KVM](Switches#ekl81hk) channel 6
+* [Geekbench 4](Geekbench#geekbench-4) --- 5633 / 24595
+* [Geekbench 5](Geekbench#geekbench-5) --- 1191 / 5876
+* [Geekbench 6](Geekbench#geekbench-6) --- 1469 / 6087
+* [Geekbench 7](Geekbench#geekbench-7) --- 1506 / 6952
 
 ### Hardware Overview:
 <pre>
