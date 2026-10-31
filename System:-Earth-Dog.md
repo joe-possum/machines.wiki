@@ -9,6 +9,8 @@
 * [Geekbench 6](Geekbench#geekbench-6) --- 1469 / 6087
 * [Geekbench 7](Geekbench#geekbench-7) --- 1506 / 6952
 
+<img width="696" height="719" alt="DiskSpeedTest" src="https://github.com/user-attachments/assets/59f60918-ed7a-4694-8fec-79fe8ad2b489" />
+
 ### Hardware Overview:
 <pre>
   Model Name:	Mac mini
