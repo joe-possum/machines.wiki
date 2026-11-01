@@ -45,7 +45,8 @@
 
 |Machine|CPU|OpenCL|Vulkan|Metal|
 |-------|---|------|------|-----|
-|[Earth Pig](System%3a-Earth-Pig)|[1172 / 15991](https://browser.geekbench.com/v5/cpu/24766668)|[86443](https://browser.geekbench.com/v5/compute/6967108)||[99969](https://browser.geekbench.com/v5/compute/6967109)|
+|[Earth Pig](System%3a-Earth-Pig) Debian 13|[1266 / 16388](https://browser.geekbench.com/v5/cpu/24775465)|[86443](https://browser.geekbench.com/v5/compute/6967108)||[99969](https://browser.geekbench.com/v5/compute/6967109)|
+|[Earth Pig](System%3a-Earth-Pig) MacOS 26|[1172 / 15991](https://browser.geekbench.com/v5/cpu/24766668)|[86443](https://browser.geekbench.com/v5/compute/6967108)||[99969](https://browser.geekbench.com/v5/compute/6967109)|
 |[Earth Ox](System%3a-Earth-Ox)|[670 / 6341](https://browser.geekbench.com/v5/cpu/9193605)||||
 |[Water Dragon](System%3a-Water-Dragon) w. 64G|[667 / 6052](https://browser.geekbench.com/v5/cpu/22893595)|[1000](https://browser.geekbench.com/v5/compute/6800680)|||
 |[Earth Dog](System%3a-Earth-Dog)|[1191 / 5876](https://browser.geekbench.com/v5/cpu/22941439)|[5256](https://browser.geekbench.com/v5/compute/6806412)|||
