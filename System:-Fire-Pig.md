@@ -300,5 +300,5 @@ FireWire:
 </pre>
                                                    
 # Links
-* [t2700 upgrade](https://forums.macrumors.com/threads/mac-mini-intel-with-a-2-33-t2700-core-duo.216681/page-2)                                                                               
-                                                                             
+* [t2700 upgrade](https://forums.macrumors.com/threads/mac-mini-intel-with-a-2-33-t2700-core-duo.216681/page-2)
+* [Mac Mini Core Duo - How to disassemble and upgrade Memory and Hard Drive A1176](https://www.youtube.com/watch?v=PTKKWTau-Pc)
