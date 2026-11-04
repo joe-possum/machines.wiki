@@ -126,3 +126,51 @@ Super Multi DVD Drive
 * 1 TB
 * USB 2.0 / Firewire 800 / Firewire 400 / eSATA
 * Location: by desk
+
+# Notes
+## TRIM
+Data Set Management Command (with the TRIM attribute).  Instruct SSD to erase freed sectors.
+### Linux
+#### Verification of support
+```
+$ lsblk --discard
+NAME        DISC-ALN DISC-GRAN DISC-MAX DISC-ZERO
+sda                0      512B       2G         0
+└─sda1             0      512B       2G         0
+sde                0        0B       0B         0
+```
+Non-zero DISC-GRAN and DISC-MAX indicate drive supports TRIM.
+#### Periodic execution
+```bash
+$ systemctl status fstrim.timer
+● fstrim.timer - Discard unused filesystem blocks once a week
+     Loaded: loaded (/usr/lib/systemd/system/fstrim.timer; enabled; preset: enabled)
+     Active: active (waiting) since Wed 2026-10-21 15:57:13 CDT; 2 weeks 0 days ago
+ Invocation: cfbd30cf6db94759b1a86a69baf0eec8
+    Trigger: Mon 2026-11-09 00:18:43 CST; 4 days left
+   Triggers: ● fstrim.service
+       Docs: man:fstrim
+```
+#### Immediate execution
+```bash
+# fstrim -va
+```
+
+### MacOS
+By default TRIM is only enabled for Apple authorized SSD.
+#### Verify Status
+```bash
+$ system_profiler SPSerialATADataType | grep "TRIM"
+          TRIM Support: No
+```
+For NVMe
+```
+$ system_profiler SPNVMeDataType | grep "TRIM"
+```
+
+#### Enable
+From OS X 10.10.0 this command was added:
+```bash
+# trimforce enable
+```
+This will require reboot to take effect.
