@@ -157,7 +157,7 @@ $ systemctl status fstrim.timer
 ```
 
 ### MacOS
-By default TRIM is only enabled for Apple authorized SSD.
+By default TRIM is only enabled for Apple authorized SSD.  Introduced in OS X 10.6.8.  In 10.10.0 kext signing was introduced which potentially broke enabling via trim enabler until `trimforce` was introduced.
 #### Verify Status
 ```bash
 $ system_profiler SPSerialATADataType | grep "TRIM"
@@ -169,7 +169,7 @@ $ system_profiler SPNVMeDataType | grep "TRIM"
 ```
 
 #### Enable
-From OS X 10.10.0 this command was added:
+From OS X 10.10.4 this command was added:
 ```bash
 # trimforce enable
 ```
