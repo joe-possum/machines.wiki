@@ -61,6 +61,13 @@ Super Multi DVD Drive
 * 30.0 G
 * hdparm reports C/H/S 28629/64/32
 
+## Samsung
+### PM871b
+* 256 GB
+* SATA
+* SSD
+* Location: [Loki](System%3a-Loki)
+
 ## Seagate
 ### Barracuda LP
 * 2 TB
