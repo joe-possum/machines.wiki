@@ -1,5 +1,26 @@
 Lenovo ThinkCenter M920q
 
+```
+neowofetch 
+       _,met$$$$$gg.             root@Loki 
+    ,g$$$$$$$$$$$$$$$P.          --------- 
+  ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.7 (trixie) x86_64 
+ ,$$P'              `$$$.        Host: 10RRS1GC17 ThinkCentre M920q 
+',$$P       ,ggs.     `$$b:      Kernel: 6.12.111+deb13-amd64 
+`d$$'     ,$P"'   .    $$$       Uptime: 13 mins 
+ $$P      d$'     ,    $$P       Packages: 581 (dpkg) 
+ $$:      $$.   -    ,d$$'       Shell: bash 5.2.37 
+ $$;      Y$b._   _,d$P'         Resolution: 2560x1080 
+ Y$$.    `.`"Y$$$$P"'            Terminal: /dev/pts/1 
+ `$$b      "-.__                 CPU: Intel i5-8500T (6) @ 3.5GHz 
+  `Y$$                           GPU: Intel CoffeeLake-S GT2 [UHD Graphics 630] 
+   `Y$$.                         Memory: 0.45 GiB / 7.60 GiB (5%) 
+     `$$b.                       Network: 100 Mbps 
+       `Y$$b.                    BIOS: LENOVO 1.69 (07/11/2019) 
+          `"Y$b._
+              `"""                                       
+```
+
 Enter BIOS by repeatedly pressing \[F1\] during Lenovo logo display.
 
 ### ip link show
