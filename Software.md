@@ -8,6 +8,9 @@
 ### Editor
 * [TextEdit](Software%3a-TextEdit)
 
+### Git
+* [Forgejo](Software%3a-Forgejo)
+
 ### Graphics
 * [GIMP](Software%3a-GIMP)
 
