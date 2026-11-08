@@ -43,3 +43,8 @@ Due to multiple unexpected loss of connectivity, suspect power management of dro
 ```
 # systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
 ```
+Set GRUB kernel options
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash intel_idle.max_cstate=1 processor.max_cstate=1 pcie_aspm=off"
+```
+Disabled Devices / PCI Express Configuration / ASPM Support.
