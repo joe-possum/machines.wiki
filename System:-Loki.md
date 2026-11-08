@@ -50,6 +50,7 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash intel_idle.max_cstate=1 processor.max_c
 Disabled Devices / PCI Express Configuration / ASPM Support.
 
 # Forgejo
+Working from [Installation from binary](https://forgejo.org/docs/latest/admin/installation/binary/)
 ```
 wget https://code.forgejo.org/forgejo/forgejo/releases/download/v17.0.1/forgejo-17.0.1-linux-amd64
 chmod 755 forgejo-17.0.1-linux-amd64 
