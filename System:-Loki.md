@@ -65,3 +65,4 @@ systemctl daemon-reload
 systemctl enable forgejo.service
 systemctl start forgejo.service
 ```
+At [Web UI](http://loki.local:3000/) set database as SQLite3 and bofh as administrator.
