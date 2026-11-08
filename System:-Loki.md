@@ -16,3 +16,9 @@ Enter BIOS by repeatedly pressing \[F1\] during Lenovo logo display.
 ```
 apt install avahi-daemon libnss-mdns
 ```
+
+# Suspect power management
+Due to multiple unexpected loss of connectivity, suspect power management of dropping to unescapable sleep.  Try
+```
+# systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
+```
