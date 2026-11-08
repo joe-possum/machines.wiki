@@ -35,7 +35,7 @@ Enter BIOS by repeatedly pressing \[F1\] during Lenovo logo display.
 
 # Packages
 ```
-apt install avahi-daemon libnss-mdns
+apt install avahi-daemon libnss-mdns neowofetch lynx git git-lfs sqlite3
 ```
 
 # Suspect power management
@@ -48,3 +48,20 @@ Set GRUB kernel options
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash intel_idle.max_cstate=1 processor.max_cstate=1 pcie_aspm=off"
 ```
 Disabled Devices / PCI Express Configuration / ASPM Support.
+
+# Forgejo
+```
+wget https://code.forgejo.org/forgejo/forgejo/releases/download/v17.0.1/forgejo-17.0.1-linux-amd64
+chmod 755 forgejo-17.0.1-linux-amd64 
+mv forgejo-17.0.1-linux-amd64  /usr/local/bin/forgejo
+adduser --system --shell /bin/bash --gecos 'Git Version Control' \
+  --group --disabled-password --home /home/git git
+mkdir /var/lib/forgejo
+chown git:git /var/lib/forgejo && chmod 750 /var/lib/forgejo
+mkdir /etc/forgejo
+chown root:git /etc/forgejo && chmod 770 /etc/forgejo
+wget -O /etc/systemd/system/forgejo.service https://codeberg.org/forgejo/forgejo/raw/branch/forgejo/contrib/systemd/forgejo.service
+systemctl daemon-reload
+systemctl enable forgejo.service
+systemctl start forgejo.service
+```
