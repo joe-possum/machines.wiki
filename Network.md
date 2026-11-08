@@ -1,3 +1,8 @@
+# Cable MODEM
+## Motorola
+### MG7700
+* [User Guide](https://github.com/user-attachments/files/34556082/MG7700-UserManual-revB.pdf)
+
 # Ethernet Cards
 ## 3Com
 ### Etherlink XL PCI
@@ -13,3 +18,4 @@
 * Unmanaged
 * [Data Sheet](https://github.com/user-attachments/files/34551628/300-Series_Unmanaged_DS.pdf)
 * Location: Office small rack
+
