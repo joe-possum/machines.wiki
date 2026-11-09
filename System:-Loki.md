@@ -1,4 +1,4 @@
-#Lenovo ThinkCenter M920q
+# Lenovo ThinkCenter M920q
 * [User Guide](https://github.com/user-attachments/files/34601261/m920q_ughmm_en.pdf)
 
 ```
