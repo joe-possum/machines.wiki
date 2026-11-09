@@ -9,3 +9,10 @@
 ### StarTech ICUSB2324
 * 4x male DB9
 * USB Type-B
+* Location: behind monitors
+
+### StarTech ICUSB23216F 
+* 16-Port FTDI USB B to RS232 Serial Multiplexer COM Adapter
+* [Data Sheet](https://github.com/user-attachments/files/34601119/icusb23216f_datasheet.pdf)
+* [User Guide](https://github.com/user-attachments/files/34601144/ICUSB23216F.pdf)
+* Location: ordered 11/9/2026
