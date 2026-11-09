@@ -60,6 +60,11 @@ Vendor ID:                   GenuineIntel
 # Slots
 ![Screen Shot 2024-11-10 at 2 42 34 PM](https://github.com/user-attachments/assets/fd46136a-5eab-43e8-a149-cb1d4b1b0ec2)
 
+# Internal Headers
+<img width="760" height="132" alt="image" src="https://github.com/user-attachments/assets/834151f7-64d3-49bd-a547-daba9e387a87" />
+
+<img width="714" height="503" alt="image" src="https://github.com/user-attachments/assets/4c760c79-179b-4ceb-bd7e-c6dfc529fb11" />
+
 # Log
 ## 10/21/2026
 * added 16 GB RAM
