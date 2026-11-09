@@ -3,7 +3,7 @@ Welcome to the machines wiki!
 * [[Appliances]]
 * [[Hand Tools]]
 * [[Power Tools]]
-* [[Apple Computers]]
+* [[Computers]]
 * [[Graphics Cards]]
 * [[Keyboards]]
 * [[Mice]]
