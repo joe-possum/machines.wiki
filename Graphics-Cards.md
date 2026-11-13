@@ -20,6 +20,13 @@ PCIe 2.0 16x | 1024MB GDDR5
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
+### Vega II
+Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+----|------------|----------|-----------|---------|--------|--------|--------|--------|
+MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-pro-vega-ii.c3426)
+* [Earth Pig])System%3a-Earth-Pig)
+
 ## Mach
 ### Graphics Ultra+
 * Mach 32
