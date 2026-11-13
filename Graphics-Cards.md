@@ -16,7 +16,7 @@ PCIe 1.0 16x | 256MB GDDR3 |
 ### HD 5770 1024
 Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
-PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.80     | 11.2    | 4.4    | 1.2    |        | 5.0    |
+PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
@@ -86,16 +86,16 @@ AGP | 16MB
 # Nvidia
 ## GeForce
 ### 6600
-Bus | Memory
-----|-------
-PCIe 1.0 16x | 256MB DDR
+Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|-----------|----------|-----------|---------|--------|--------|--------|--------|
+PCIe 1.0 16x | 256MB DDR | 128      | 8 GB/s    | 9.0c    | 2.0/2.1|        |        | 3.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
 * [Fire Dog](System%3a-Fire-Dog)
 ### 8600 GT
-Bus | Memory
-----|-------
-PCIe 1.0 16x | 512 M GDDR3
-* [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
+Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|-------------|----------|-----------|---------|--------|--------|--------|--------|
+PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    |        | 4.0    |
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-8600-gt.c198)
 * [Thor](System%3a-Thor)
 ## Quadro
 ### FX 570
