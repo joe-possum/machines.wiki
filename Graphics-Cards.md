@@ -8,15 +8,15 @@ AGP Pro 8x | 128MB DDR
 * Boxed Nixi/ZWave
 
 ### HD 2600 256 XT
-Bus | Memory
-----|-------
-PCIe 1.0 16x | 256MB GDDR3
+Bus          | Memory      |
+-------------|-------------|
+PCIe 1.0 16x | 256MB GDDR3 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-2600-xt.c193)
 * [Earth Ox](System%3a-Earth-Ox)
 ### HD 5770 1024
-Bus | Memory
-----|-------
-PCIe 2.0 16x | 1024MB GDDR5
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
+PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.80     | 11.2    | 4.4    | 1.2    |        | 5.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
