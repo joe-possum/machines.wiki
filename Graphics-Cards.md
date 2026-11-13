@@ -25,7 +25,7 @@ Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | S
 ----|------------|----------|-----------|---------|--------|--------|--------|--------|
 MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-pro-vega-ii.c3426)
-* [Earth Pig])System%3a-Earth-Pig)
+* [Earth Pig](System%3a-Earth-Pig)
 
 ## Mach
 ### Graphics Ultra+
