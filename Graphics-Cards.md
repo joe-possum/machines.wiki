@@ -6,6 +6,7 @@ Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL |
 AGP Pro 8x   | 128MB DDR    | 256      | 21.6 GB/s | 9.0     | 2.0    |        |        | 2.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-9800-pro-mac-edition.c2233)
 * Boxed Nixi/ZWave
+* This one is a bit of an orphan.  It needs an older G5 (2003 - early 2005)
 
 ### HD 2600 256 XT
 Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
