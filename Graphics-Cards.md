@@ -79,8 +79,10 @@ AGP | 16MB
 * Location: Z-Wave/Nixi
 
 ## Millennium G450 PCI
-* 32M
-* 32 bit PCI
+| Bus        | Memory  | DirectX | Process | Release. |
+|------------|---------|---------|---------|----------|
+| 32 bit PCI | 32M DDR | 6.0     | 180 nm  | Apr 2000 |
+* [specs](https://www.techpowerup.com/gpu-specs/millennium-g450.c1922)
 * [The Retro Web](https://theretroweb.com/expansioncards/s/matrox-millennium-g450-pci)
 * Location: [Freya](System%3a-Freya)
 
