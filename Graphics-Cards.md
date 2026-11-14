@@ -1,24 +1,40 @@
 # ATI
 ## Radeon
 ### 9800 Pro Mac
-Bus | Memory
-----|-------
-AGP Pro 8x | 128MB DDR
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
+AGP Pro 8x   | 128MB DDR    | 256      | 21.6 GB/s | 9.0     | 2.0    |        |        | 2.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-9800-pro-mac-edition.c2233)
 * Boxed Nixi/ZWave
 
 ### HD 2600 256 XT
-Bus          | Memory      |
--------------|-------------|
-PCIe 1.0 16x | 256MB GDDR3 |
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
+PCIe 1.0 16x | 256MB GDDR3  | 128      | 22.4 GB/s | 10.0    | 3.3    |        |        | 4.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-2600-xt.c193)
 * [Earth Ox](System%3a-Earth-Ox)
+
 ### HD 5770 1024
 Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
 PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
+
+### RX 580
+Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
+Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|------------|---------|--------|--------|--------|--------|
+PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
+* Boxed Nixi/ZWave
+
+### RX 560
+Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|------------|---------|--------|--------|--------|--------|
+PCIe 3.0 16x | 4096MB GDDR5 | 128      | 112.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
+* [Asus P9X79](System%3a-Asus-P9X79)
 
 ### Vega II
 Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
@@ -36,21 +52,6 @@ MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6
 ### Mach64 CT
 * PCI 32 bit
 * Location: attic
-
-### RX 580
-Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
-Bus | Memory
-----|-------
-PCIe 3.0 16x | 8192MB GDDR5
-* [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
-* Boxed Nixi/ZWave
-
-### RX 560
-Bus | Memory
-----|-------
-PCIe 3.0 8x | 4096MB GDDR5
-* [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
-* [Asus P9X79](System%3a-Asus-P9X79)
 
 ## Rage
 ### 128
@@ -99,9 +100,9 @@ PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    | 
 * [Thor](System%3a-Thor)
 ## Quadro
 ### FX 570
-Bus | Memory
-----|-------
-PCIe 1.0 16x | 256 M GDDR2
+Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | CUDA | Shader |
+-------------|-------------|----------|-----------|---------|--------|--------|------|--------|
+PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 1.1  | 4.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
 * Boxed Nixi/Zwave
 
