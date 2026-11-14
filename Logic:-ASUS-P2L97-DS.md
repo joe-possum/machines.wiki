@@ -3,7 +3,7 @@
 * Rev 1.03
 * RAM: 169 pin DIMM; SDRAM 8-512MB, EDO DRAM 8-1GB
 * 2x ATA/33 / ATA-2
-* AGP Graphics slot
+* AGP Graphics slot &mdash; AGP 1.0 1x & 2x (440LX)
 * 4x 32 bit PCI
 * 2x 16 bit ISA
 * Adaptec 7880 Wide/Fast SCSI wide and narrow
