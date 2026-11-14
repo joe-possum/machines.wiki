@@ -112,3 +112,6 @@ PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 
 ### Basic VGA
 * PN 62-003137-061
 * ISA 8 bit
+
+# Links
+* [TechPowerUp GPU-Z](https://www.techpowerup.com/gpuz/)
