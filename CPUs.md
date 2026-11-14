@@ -137,6 +137,12 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD  | Node  | Cores | Threads
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-w3520.c900)
 * [Thor](System%3a-Thor)
 
+### W-3245
+Clock | L1 Cache     | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date
+------|--------------|----------|-----------|--------|------|-------|-------|---------|------
+3200  | 32k/32k/core | 1M/core  | 22M shared| DDR4   | 205W | 14 nm | 16    | 32      | 2019/6/3
+* [Earth Pig](System%3a-Earth-Pig)
+
 ### X5690
 Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date
 ------|----------|----------|-----------|--------|------|-------|-------|---------|------
