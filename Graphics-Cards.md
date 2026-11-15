@@ -1,5 +1,11 @@
 # ATI
 ## Radeon
+### 7000 Mac Edition PCI
+Bus | Memory   | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+----|----------|----------|------------|---------|--------|--------|--------|--------|
+PCI | 32MB DDR | 64       | 2.928 GB/s | 7.0     | 1.3    |        |        | 1.4/1.1|
+* [specs](https://www.techpowerup.com/gpu-specs/radeon-7000-mac-edition-pci.c1901)
+
 ### 9800 Pro Mac
 Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
