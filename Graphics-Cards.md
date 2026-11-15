@@ -109,6 +109,12 @@ Bus    | Memory   | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | 
 AGP 4x | 64 M DDR | 128      | 6.4 GB/s  | 7.0     | 1.5    |        |        | 1.1    |
 * Ordered 2026/11/14 for [Water Sheep](System%3a-Water-Sheep)
 
+### Ti 4600
+Bus    | Memory    | Bus bits | Bandwidth   | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------|-----------|----------|-------------|---------|--------|--------|--------|--------|
+AGP 4x | 128 M DDR | 128      | 10.37 GB/s  | 8.1     | 1.5    |        |        | 1.3/1.1|
+* [Water Sheep](System%3a-Water-Sheep)
+
 ## Quadro
 ### FX 570
 Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | CUDA | Shader |
