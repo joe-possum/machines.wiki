@@ -11,6 +11,11 @@
 <img width="479" height="281" alt="image" src="https://github.com/user-attachments/assets/03becfcb-4ce3-4720-9cd5-30bd9927b8e3" />
 <img width="400" height="468" alt="image" src="https://github.com/user-attachments/assets/5350e454-98cb-4b8a-ac5a-7da6b80eac23" />
 
+# Hardware
+## PCI 66 MHz 32 bit Graphics
+* [ATI Rage 128](Graphics-Cards#128)
+## PCI 33 MHz 32/64 bit
+
 <img width="1221" height="707" alt="image" src="https://github.com/user-attachments/assets/5ac2d86e-a525-48cc-92c4-5f060c7196b0" />
 
 ### Mac OS 9.2
