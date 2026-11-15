@@ -13,7 +13,7 @@ Machine boots to Open Firmware.
 ## Hardware Overview:
 ### AGP
 * 66 MHz 1.5V
-* [Nvidia GeForce4 4600Ti](Graphics-Cards#4600Ti)
+* [Nvidia GeForce4 Ti 4600](Graphics-Cards#ti-4600)
 
 ### PCI
 * 33 MHz 5V/12V/3.3V 64 bit
