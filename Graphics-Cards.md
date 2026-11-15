@@ -136,3 +136,4 @@ PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 
 
 # Links
 * [TechPowerUp GPU-Z](https://www.techpowerup.com/gpuz/)
+* [ATIFlash/AMDVBFlash](https://www.techpowerup.com/download/ati-atiflash/) &mdash; utility for reading and flashing ATI/AMD video card firmware
