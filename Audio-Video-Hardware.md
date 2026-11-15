@@ -2,6 +2,12 @@
 ## ISA
 * [[Advanced Gravis Ultrasound Max 2.1]]
 
+## PCI
+### ESI MAYA44
+* [ESI Support](https://download.esi-audio.com/?w=esi&p=14&g=1&l=en)
+* [User Guide](https://github.com/user-attachments/files/34864725/MAYA44-English.pdf)
+* Location [Water Sheep](System%3a-Water-Sheep)
+
 # TV Tuner
 ## USB
 * [[Elgato EyeTV Hybrid]]
