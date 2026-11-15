@@ -68,9 +68,9 @@ MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6
 * PN 109-57400-00
 * Apple? 630-2858
 
-Bus | Memory
-----|-------
-PCI 32-bit 66 MHz | 16MB
+Bus               | Memory   | Bus bits | Bandwidth | DirectX | OpenGL |
+------------------|----------|----------|-----------|---------|--------|
+PCI 32 bit 66 MHz | 16MB SDR | 128      | 1.648 GB/s| 6.0     | 1.2    |
 * [Earth Tiger](System%3a-Earth-Tiger) --- Seems consistent with dodgy firmware: shading in OS 10.2 is broken; Open Firmware / Apple Logo progress bar do not appear, OS 9 / X boot progress is first graphic; booting from 10.4 CD, no graphics.
 
 ### 128 Pro
