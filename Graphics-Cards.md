@@ -101,6 +101,14 @@ Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | 
 PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    |        | 4.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-8600-gt.c198)
 * [Thor](System%3a-Thor)
+
+## GeForce4
+### MX 440
+Bus    | Memory   | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------|----------|----------|-----------|---------|--------|--------|--------|--------|
+AGP 4x | 64 M DDR | 128      | 6.4 GB/s  | 7.0     | 1.5    |        |        | 1.1    |
+* Ordered 2026/11/14 for [Water Sheep](System%3a-Water-Sheep)
+
 ## Quadro
 ### FX 570
 Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | CUDA | Shader |
