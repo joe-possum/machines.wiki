@@ -4,12 +4,21 @@
 * [[Mac OS]] 10.4.11
 * [Apple](Apple-Computers) Power Mac G4
 * [Everymac](https://everymac.com/systems/apple/powermac_g4/specs/powermac_g4_1.25_dp_mdd.html)
+* [Service Manual](https://github.com/user-attachments/files/34864481/powermac_g4_mdd.pdf)
 
 Machine boots to Open Firmware.
 * mac-boot starts OS 9
 * multi-boot allows selection of OS 9 or Mac OS X.
 
 ## Hardware Overview:
+### AGP
+* 66 MHz 1.5V
+* [Nvidia GeForce4 4600Ti](Graphics-Cards#4600Ti)
+
+### PCI
+* 33 MHz 5V/12V/3.3V 64 bit
+* Slot 3: [ESI MAYA44](Audio-Video-Hardware#esi-maya44)
+
 <pre>
   Machine Name:	Power Mac G4
   Machine Model:      PowerMac3,6
