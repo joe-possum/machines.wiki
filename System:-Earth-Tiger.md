@@ -13,7 +13,7 @@
 
 # Hardware
 ## PCI 66 MHz 32 bit Graphics
-* [ATI Rage 128](Graphics-Cards#128)
+* [ATI Rage 128](Graphics-Cards#128-gl)
 ## PCI 33 MHz 32/64 bit
 
 <img width="1221" height="707" alt="image" src="https://github.com/user-attachments/assets/5ac2d86e-a525-48cc-92c4-5f060c7196b0" />
