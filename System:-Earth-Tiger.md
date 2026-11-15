@@ -3,6 +3,7 @@
 * [[Mac OS]] 9.2 & 10.2.8
 * [[Apple Computers]]
 * [Everymac](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_300_bl.html)
+* [Setup Guide](https://github.com/user-attachments/files/34880051/powermacg3pro.pdf)
 * [Service Manual](https://github.com/user-attachments/files/34865191/powermac_g3_blueandwhite.pdf)
 
 ## Dual Boot
