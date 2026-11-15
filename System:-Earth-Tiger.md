@@ -1,5 +1,10 @@
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/ebddb780-4d98-42da-a2dd-f46e0ea227bb" />
 
+* [[Mac OS]] 9.2 & 10.2.8
+* [[Apple Computers]]
+* [Everymac](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_300_bl.html)
+* [Service Manual](https://github.com/user-attachments/files/34865191/powermac_g3_blueandwhite.pdf)
+
 ## Dual Boot
 
 <img width="479" height="281" alt="image" src="https://github.com/user-attachments/assets/03becfcb-4ce3-4720-9cd5-30bd9927b8e3" />
@@ -38,6 +43,3 @@ Four DIMM slots support up to 1GB of PC100 SDRAM using the following DIMMs:
 * [ATI Rage 128](Graphics-Cards#rage)
 
 # Links
-* [[Mac OS]] 9.2 & 10.2.8
-* [[Apple Computers]]
-* [Everymac](https://everymac.com/systems/apple/powermac_g3/specs/powermac_g3_300_bl.html)
