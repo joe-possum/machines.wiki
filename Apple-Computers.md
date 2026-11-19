@@ -28,6 +28,10 @@
 # PowerPC
 ### Open Firmware
 Press `[option][command][o][f]` during boot.
+### Firefox
+* [PowerFox](https://powerfox.org/)
+### VLC
+* [PowerVLC](https://github.com/Olsro/powervlc)
 
 # Intel
 ## macpro4,1 macpro5,1 CPU Trays
