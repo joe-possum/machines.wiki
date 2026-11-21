@@ -12,6 +12,9 @@
 * [Apple 85W Portable Power Adapter A1172](PSU%3a-Apple-A1172) --- external MacBook magnetic
 * [Apple Mac mini 110W Power Adaptor A1188](PSU%3a-Apple-A1188) --- external Mac Mini Core Duo
 
+# EVGA
+* [EVGA 600 GD](PSU%3a-EVGA-600-GD)
+
 # Frequency Inc.
 * [Frequency 200W](PSU%3a-Frequency-200W) --- internal AT
 * Location: attic
