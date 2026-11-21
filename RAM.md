@@ -20,6 +20,12 @@
 * 256MB PC133, 18x 128-Mbit
 * 2x For [Freya](System%3a-Freya)
 
+## Infineon
+### HYS72V128320GR-7.5-D
+* PC133R-333-542-B2
+* 1024MB, Sync, 133 MHz, CL3, ECC,Reg
+* 2x
+
 ## Samsung
 ### KMM366S1623CT-GL
 * [Datasheet](https://github.com/user-attachments/files/26489584/KMM366S1623CT.PDF)
