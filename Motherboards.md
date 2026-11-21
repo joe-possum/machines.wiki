@@ -5,6 +5,8 @@
 
 ## ASUS
 * [P2L97-DS](Logic%3a-ASUS-P2L97-DS) Dual [Pentium II](CPUs#pentium%20ii), AGP, 4x PCI, 2x ISA, 2x IDE, SCSI, Floppy
+* [P9X79](Logic%3a-ASUS-P9X79)
+* [X99-E WS](Logic%3a-ASUS-X99-E-WS)
 
 ## Elite Computer Systems
 * [8517 V3.3](Logic%3a-ECS-8517-V3.3)
