@@ -82,18 +82,21 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads 
 2700  | 64k/core | 256k/core| 8M shared| DDR3   | 45W | 22 nm | 4     | 8       | 2012/3/29
 * [specs](https://www.techpowerup.com/cpu-specs/core-i7-3820qm.c1010)
 * [Water Snake](System%3a-Water-Snake)
+
 ### i7-3930K
 Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date
 ------|----------|----------|-----------|--------|------|-------|-------|---------|------
 3200  | 64k/core | 256k/core| 12M shared| DDR3   | 130W | 32 nm | 6     | 12      | 2011/11/14
 * [specs](https://www.techpowerup.com/cpu-specs/core-i7-3930k.c858)
 * [Nyx](System%3a-Nyx)
+
 ### i7-4578U
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads | Date
 ------|----------|----------|----------|--------|-----|-------|-------|---------|------
 2800  | 64k/core | 256k/core| 4M shared| DDR3   | 28W | 22 nm | 2     | 4       | 2013/6/4
 * [specs](https://www.techpowerup.com/cpu-specs/core-i7-4558u.c1600)
 * [Wood Horse](System%3a-Wood-Horse)
+
 ### i7-8550U
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads | Date
 ------|----------|----------|----------|--------|-----|-------|-------|---------|------
