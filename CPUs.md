@@ -92,7 +92,7 @@ Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Thread
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads | Date
 ------|----------|----------|----------|--------|-----|-------|-------|---------|------
 2800  | 64k/core | 256k/core| 4M shared| DDR3   | 28W | 22 nm | 2     | 4       | 2013/6/4
-[specs](https://www.techpowerup.com/cpu-specs/core-i7-4558u.c1600)
+* [specs](https://www.techpowerup.com/cpu-specs/core-i7-4558u.c1600)
 * [Wood Horse](System%3a-Wood-Horse)
 ### i7-8550U
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads | Date
@@ -100,6 +100,14 @@ Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads 
 1800  | 64k/core | 256k/core| 8M shared| DDR4   | 15W | 14 nm | 4     | 8       | 2017/8/21
 * [specs](https://www.techpowerup.com/cpu-specs/core-i7-8550u.c1974)
 * [Iblis](System%3a-Iblis)
+
+### i7-6850K
+Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date
+------|----------|----------|-----------|--------|------|-------|-------|---------|------
+3600  | 64k/core | 256k/core| 15M shared| DDR4   | 140W | 14 nm | 6     | 12      | 2016/5/31
+* [specs](https://www.techpowerup.com/cpu-specs/core-i7-6850k.c1845)
+* [ASUS X99-E WS](Logic%3a-ASUS-X99-E-WS)
+
 ### i7-8700B
 Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD | Node  | Cores | Threads | Date
 ------|----------|----------|-----------|--------|-----|-------|-------|---------|------
