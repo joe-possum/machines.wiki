@@ -16,7 +16,8 @@
 ## Laserdisc
 * [[Pioneer CLD-V2800]]
 
-# Flatbed Scanner
-* [[HP Scanjet 4100C]]
 ## Capacitance Electronic Disc
 * [[RCA SJT 300]]
+
+# Flatbed Scanner
+* [[HP Scanjet 4100C]]
