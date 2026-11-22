@@ -7,3 +7,6 @@
 # Mini-B
 
 # Micro-B
+
+# Type-C
+* [Cables](USB-Cables#type-c)
