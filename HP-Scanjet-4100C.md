@@ -31,3 +31,6 @@ Color image
 ```
 scanimage --mode Color > color-image.pnm
 ```
+
+# Links
+* [[Audio Video Hardware]]
