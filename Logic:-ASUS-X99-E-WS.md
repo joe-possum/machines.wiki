@@ -3,6 +3,7 @@
 * [Block Diagram](https://github.com/user-attachments/files/35202711/E13664_X99-E_WS_INSERT_V2_WEB.pdf)
 * Factory BIOS: 3601
 * Socket: LGA2011-3 ([i7-6850K](CPUs#i7-6850k))
+* Location: [Odin](System%3a-Odin)
 ## CPU
 ### Fast
 * [i7-6950X](https://www.techpowerup.com/cpu-specs/core-i7-6950x.c1847)
