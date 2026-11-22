@@ -67,6 +67,7 @@
 |-------|--|---------|---|------|
 |[Earth Pig](System%3a-Earth-Pig)|[1431 / 11717](https://browser.geekbench.com/v6/cpu/19408887)|[80545](https://browser.geekbench.com/v6/compute/6956026)|[135563](https://browser.geekbench.com/v6/compute/6956030)|[91180](https://browser.geekbench.com/v6/compute/6959380)|
 |Alienware|[1632 / 8495](https://browser.geekbench.com/v6/cpu/7755213)||||
+|[Odin](System%3a-Odin)|[1310 / 6495](https://browser.geekbench.com/v6/cpu/19503583)||||
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
 |[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
