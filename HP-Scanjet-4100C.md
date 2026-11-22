@@ -23,7 +23,7 @@ Supported by Sane.  Provide user permissions:
 ```
 # usermod -aG scanner <username>
 ```
-Default mode appears to be monochrome; default file format [PNM]():
+Default mode appears to be monochrome; default file format [PNM](https://en.wikipedia.org/wiki/Netpbm):
 ```
 scanimage > image.pnm
 ```
