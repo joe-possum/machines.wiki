@@ -1,4 +1,4 @@
-
+* USB 1.1; female [Type-B](USB-Connectors#type-b)
 
 # Notes
 Power supply dead.
