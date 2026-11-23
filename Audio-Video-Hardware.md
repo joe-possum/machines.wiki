@@ -1,3 +1,9 @@
+# Amplification
+## Sabaj
+* PHA3 Headphone Amp
+* [website](https://sabaj.com.cn/products/pha-3)
+* Boxed nixi/z-wave
+
 # Sound Card
 ## ISA
 * [[Advanced Gravis Ultrasound Max 2.1]]
