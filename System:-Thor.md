@@ -9,19 +9,18 @@
   ,g$$P"        """Y$$.".        OS: Debian GNU/Linux 13.7 (trixie) x86_64 
  ,$$P'              `$$$.        Host: 4157CTO ThinkStation S20 
 ',$$P       ,ggs.     `$$b:      Kernel: 6.12.111+deb13-amd64 
-`d$$'     ,$P"'   .    $$$       Uptime: 4 mins 
+`d$$'     ,$P"'   .    $$$       Uptime: 3 days, 6 hours, 1 min 
  $$P      d$'     ,    $$P       Packages: 1425 (dpkg) 
  $$:      $$.   -    ,d$$'       Shell: bash 5.2.37 
  $$;      Y$b._   _,d$P'         Resolution: 1920x1200 
  Y$$.    `.`"Y$$$$P"'            CPU: Intel Xeon W3520 (8) @ 2.6GHz 
- `$$b      "-.__                 GPU: NVIDIA GeForce 8600 GT 
-  `Y$$                           Memory: 0.72 GiB / 11.67 GiB (6%) 
+ `$$b      "-.__                 GPU: NVIDIA Quadro FX 5800 
+  `Y$$                           Memory: 0.88 GiB / 11.67 GiB (7%) 
    `Y$$.                         Network: 1 Gbps 
      `$$b.                       BIOS: LENOVO 1.46 (04/03/2013) 
        `Y$$b.
           `"Y$b._                                        
-              `"""                                       
-```
+              `"""                                       ```
 
 ### Benchmarks
 * [Geekbench 3](Geekbench#geekbench-3) --- 2308 / 4828
@@ -34,3 +33,5 @@
 <img width="603" height="821" alt="image" src="https://github.com/user-attachments/assets/2e57d33a-e1fb-4aa8-b33f-94b4869596db" />
 <img width="631" height="641" alt="image" src="https://github.com/user-attachments/assets/141f3b8a-4ce7-4ac5-970f-5aece508bb7d" />
 
+# Links
+* [[IBM PC Compatible and Wintel Computers]]
