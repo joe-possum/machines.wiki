@@ -20,9 +20,10 @@
 ```
 
 ### Benchmarks
-* [Geekbench 3](Geekbench#geekbench-3) --- 
-* [Geekbench 4](Geekbench#geekbench-4) --- 
-* [Geekbench 5](Geekbench#geekbench-5) --- 
-* [Geekbench 6](Geekbench#geekbench-6) --- 
+* [Geekbench 4](Geekbench#geekbench-4) --- 4874 / 25252
+* [Geekbench 5](Geekbench#geekbench-5) --- 1072 / 6433
+* [Geekbench 6](Geekbench#geekbench-6) --- 1310 / 6495
 * [Geekbench 7](Geekbench#geekbench-7) --- 1279 / 7262
-* [Geekbench AI](Geekbench#geekbench-ai) --- 
+
+# Links
+* [[IBM PC Compatible and Wintel Computers]]
