@@ -106,7 +106,8 @@ Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | 
 -------------|-------------|----------|-----------|---------|--------|--------|--------|--------|
 PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    |        | 4.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-8600-gt.c198)
-* [Thor](System%3a-Thor)
+* Boxed nixi/z-wave
+*very noisy*
 
 ## GeForce4
 ### MX 440
@@ -128,6 +129,12 @@ Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | 
 PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 1.1  | 4.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
 * Boxed Nixi/Zwave
+
+### Quadro FX 5800
+Bus          | Memory      | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader |
+-------------|-------------|-----------|------------|---------|--------|--------|------|--------|
+PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    | 1.3  | 4.0    |
+* [Thor](System%3a-Thor)
 
 # WDC
 ### Basic VGA
