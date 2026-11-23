@@ -28,20 +28,20 @@ PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
-### RX 580
-Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
-Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|------------|---------|--------|--------|--------|--------|
-PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
-* [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
-* Boxed Nixi/ZWave
-
 ### RX 560
 Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
 -------------|--------------|----------|------------|---------|--------|--------|--------|--------|
 PCIe 3.0 16x | 4096MB GDDR5 | 128      | 112.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
+
+### RX 580
+Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
+Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|--------------|----------|------------|---------|--------|--------|--------|--------|
+PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+* [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
+* [Odin](System%3a-Odin)
 
 ### Vega II
 Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
