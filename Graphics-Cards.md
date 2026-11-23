@@ -78,6 +78,7 @@ Bus | Memory
 ----|-------
 AGP | 16MB
 * Boxed Nixi/ZWave
+* Compatible with G4 with AGP  
 
 # Matrox
 ## Millennium II
