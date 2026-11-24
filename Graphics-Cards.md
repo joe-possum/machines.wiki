@@ -131,7 +131,7 @@ PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
 * Boxed Nixi/Zwave
 
-### Quadro FX 5800
+### FX 5800
 Bus          | Memory      | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader |
 -------------|-------------|-----------|------------|---------|--------|--------|------|--------|
 PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    | 1.3  | 4.0    |
