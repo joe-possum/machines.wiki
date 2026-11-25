@@ -1,52 +1,52 @@
 # ATI
 ## Radeon
 ### 7000 Mac Edition PCI
-Bus | Memory   | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
-----|----------|----------|------------|---------|--------|--------|--------|--------|
-PCI | 32MB DDR | 64       | 2.928 GB/s | 7.0     | 1.3    |        |        | 1.4/1.1|
+Bus | Memory   | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+----|----------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
+PCI | 32MB DDR | 64       | 2.928 GB/s | 7.0     | 1.3    |        |        | 1.4/1.1| 129 | 3/14 2004 |
 * [specs](https://www.techpowerup.com/gpu-specs/radeon-7000-mac-edition-pci.c1901)
 
 ### 9800 Pro Mac
-Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
-AGP Pro 8x   | 128MB DDR    | 256      | 21.6 GB/s | 9.0     | 2.0    |        |        | 2.0    |
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release  |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|----------|
+AGP Pro 8x   | 128MB DDR    | 256      | 21.6 GB/s | 9.0     | 2.0    |        |        | 2.0    | ?   | 3/4 2004 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-9800-pro-mac-edition.c2233)
 * Boxed Nixi/ZWave
 * This one is a bit of an orphan.  It needs an older G5 (2003 - early 2005)
 
 ### HD 2600 256 XT
-Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
-PCIe 1.0 16x | 256MB GDDR3  | 128      | 22.4 GB/s | 10.0    | 3.3    |        |        | 4.0    |
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 1.0 16x | 256MB GDDR3  | 128      | 22.4 GB/s | 10.0    | 3.3    |        |        | 4.0    | 199 | 6/28 2007 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-2600-xt.c193)
 * [Earth Ox](System%3a-Earth-Ox)
 
 ### HD 5770 1024
-Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|-----------|---------|--------|--------|--------|--------|
-PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    |
+Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release    |
+-------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|------------|
+PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    | 159 | 10/13 2009 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
 * [Water Dragon](System%3a-Water-Dragon)
 
 ### RX 560
-Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|------------|---------|--------|--------|--------|--------|
-PCIe 3.0 16x | 4096MB GDDR5 | 128      | 112.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|--------------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 3.0 16x | 4096MB GDDR5 | 128      | 112.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    | 99  | 5/13 2017 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-rx-560.c2940)
 * [Asus P9X79](System%3a-Asus-P9X79)
 
 ### RX 580
 Sapphire Pulse Radeon RX 580 8G GDDR5 Dual HDMI/DVI-D/Dual DP OC W/BP (UEFI)
-Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|--------------|----------|------------|---------|--------|--------|--------|--------|
-PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|--------------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |     | 4/18 2017 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
 * [Odin](System%3a-Odin)
 
 ### Vega II
-Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
-----|------------|----------|-----------|---------|--------|--------|--------|--------|
-MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |
+Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release  |
+----|------------|----------|-----------|---------|--------|--------|--------|--------|-----|----------|
+MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    | 2199| 6/3 2019 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-pro-vega-ii.c3426)
 * [Earth Pig](System%3a-Earth-Pig)
 
@@ -68,9 +68,10 @@ MPX | 32 GB HBM2 | 4096     | 1.02 TB/s | 12      | 4.6    | 2.0    | 1.3    | 6
 * PN 109-57400-00
 * Apple? 630-2858
 
-Bus               | Memory   | Bus bits | Bandwidth | DirectX | OpenGL |
-------------------|----------|----------|-----------|---------|--------|
-PCI 32 bit 66 MHz | 16MB SDR | 128      | 1.648 GB/s| 6.0     | 1.2    |
+Bus               | Memory   | Bus bits | Bandwidth | DirectX | OpenGL | USD | Release   |
+------------------|----------|----------|-----------|---------|--------|-----|-----------|
+PCI 32 bit 66 MHz | 16MB SDR | 128      | 1.648 GB/s| 6.0     | 1.2    |     | 8/27 1998 |
+* [specs](https://www.techpowerup.com/gpu-specs/rage-128-gl-pci.c1718) --- memory different
 * [Earth Tiger](System%3a-Earth-Tiger) --- Seems consistent with dodgy firmware: shading in OS 10.2 is broken; Open Firmware / Apple Logo progress bar do not appear, OS 9 / X boot progress is first graphic; booting from 10.4 CD, no graphics.
 
 ### 128 Pro
@@ -97,52 +98,53 @@ AGP | 16MB
 # Nvidia
 ## GeForce
 ### 6600
-Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|-----------|----------|-----------|---------|--------|--------|--------|--------|
-PCIe 1.0 16x | 256MB DDR | 128      | 8 GB/s    | 9.0c    | 2.0/2.1|        |        | 3.0    |
+Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|-----------|----------|-----------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 1.0 16x | 256MB DDR | 128      | 8 GB/s    | 9.0c    | 2.0/2.1|        |        | 3.0    |     | 8/12 2004 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
 
 * [Fire Dog](System%3a-Fire-Dog)
 ### 8600 GT
-Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|-------------|----------|-----------|---------|--------|--------|--------|--------|
-PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    |        | 4.0    |
+Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|-------------|----------|-----------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    |        | 4.0    | 159 | 4/17 2007 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-8600-gt.c198)
 * Boxed nixi/z-wave
 *very noisy*
 
 ### GTX Titan X
-Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------------|------------|----------|------------|---------|--------|--------|--------|--------|
-PCIe 3.0 16x | 12GB GDDR5 | 384      | 336.6 GB/s | 12      | 4.6    | 3.0    | 1.4    | 6.8    |
+Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------------|------------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
+PCIe 3.0 16x | 12GB GDDR5 | 384      | 336.6 GB/s | 12      | 4.6    | 3.0    | 1.4    | 6.8    | 999 | 3/17 2015 |
 * [specs](https://www.techpowerup.com/gpu-specs/geforce-gtx-titan-x.c2632)
 * Ordered 11/24 for [Earth Ox](System%3a-Earth-Ox)
 
 ## GeForce4
 ### MX 440
-Bus    | Memory   | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------|----------|----------|-----------|---------|--------|--------|--------|--------|
-AGP 4x | 64 M DDR | 128      | 6.4 GB/s  | 7.0     | 1.5    |        |        | 1.1    |
+Bus    | Memory   | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
+-------|----------|----------|-----------|---------|--------|--------|--------|--------|-----|-----------|
+AGP 4x | 64 M DDR | 128      | 6.4 GB/s  | 7.0     | 1.5    |        |        | 1.1    |     | 2/6/ 2002 |
+* [specs](https://www.techpowerup.com/gpu-specs/geforce4-mx-440.c781)
 * Ordered 2026/11/14 for [Water Sheep](System%3a-Water-Sheep)
 
 ### Ti 4600
-Bus    | Memory    | Bus bits | Bandwidth   | DirectX | OpenGL | OpenCL | Vulkan | Shader |
--------|-----------|----------|-------------|---------|--------|--------|--------|--------|
-AGP 4x | 128 M DDR | 128      | 10.37 GB/s  | 8.1     | 1.5    |        |        | 1.3/1.1|
+Bus    | Memory    | Bus bits | Bandwidth   | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release  |
+-------|-----------|----------|-------------|---------|--------|--------|--------|--------|-----|----------|
+AGP 4x | 128 M DDR | 128      | 10.37 GB/s  | 8.1     | 1.5    |        |        | 1.3/1.1| 399 | 2/6 2002 |
 * [Water Sheep](System%3a-Water-Sheep)
 
 ## Quadro
 ### FX 570
-Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | CUDA | Shader |
--------------|-------------|----------|-----------|---------|--------|--------|------|--------|
-PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 1.1  | 4.0    |
+Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | CUDA | Shader | USD | Release   |
+-------------|-------------|----------|-----------|---------|--------|--------|------|--------|-----|-----------|
+PCIe 1.0 16x | 256 M GDDR2 | 128      | 12.8 GB/s | 11.1    | 3.3    | 1.1    | 1.1  | 4.0    | 199 | 9/12 2007 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/quadro-fx-570.c1331)
 * Boxed Nixi/Zwave
 
 ### FX 5800
-Bus          | Memory      | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader |
--------------|-------------|-----------|------------|---------|--------|--------|------|--------|
-PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    | 1.3  | 4.0    |
+Bus          | Memory      | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader | USD  | Release    |
+-------------|-------------|-----------|------------|---------|--------|--------|------|--------|------|------------|
+PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    | 1.3  | 4.0    | 3499 | 11/11 2008 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-fx-5800.c1319)
 * [Thor](System%3a-Thor)
 
