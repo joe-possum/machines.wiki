@@ -5,7 +5,7 @@ Bus | Memory   | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Sh
 ----|----------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
 PCI | 32MB DDR | 64       | 2.928 GB/s | 7.0     | 1.3    |        |        | 1.4/1.1| 129 | 3/14 2004 |
 * [specs](https://www.techpowerup.com/gpu-specs/radeon-7000-mac-edition-pci.c1901)
-
+* Ordered 11/25 for [Earth Tiger](System%3a-Earth-Tiger)
 ### 9800 Pro Mac
 Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release  |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|----------|
