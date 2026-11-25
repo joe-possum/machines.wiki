@@ -101,6 +101,7 @@ Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vu
 -------------|-----------|----------|-----------|---------|--------|--------|--------|--------|
 PCIe 1.0 16x | 256MB DDR | 128      | 8 GB/s    | 9.0c    | 2.0/2.1|        |        | 3.0    |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-6600.c714)
+
 * [Fire Dog](System%3a-Fire-Dog)
 ### 8600 GT
 Bus          | Memory      | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader |
@@ -109,6 +110,13 @@ PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    | 
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/geforce-8600-gt.c198)
 * Boxed nixi/z-wave
 *very noisy*
+
+### GTX Titan X
+Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader |
+-------------|------------|----------|------------|---------|--------|--------|--------|--------|
+PCIe 3.0 16x | 12GB GDDR5 | 384      | 336.6 GB/s | 12      | 4.6    | 3.0    | 1.4    | 6.8    |
+* [specs](https://www.techpowerup.com/gpu-specs/geforce-gtx-titan-x.c2632)
+* Ordered 11/24 for [Earth Ox](System%3a-Earth-Ox)
 
 ## GeForce4
 ### MX 440
