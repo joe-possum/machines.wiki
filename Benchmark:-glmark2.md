@@ -1,3 +1,4 @@
+# Open GL (ES) 2.0 benchmark suite
 | Machine                          | GPU                   | Score |
 |----------------------------------|-----------------------|-------|
 | [Earth-Pig](System%3a-Earth-Pig) | AMD Radeon Vega II    | 9701  |    
