@@ -20,7 +20,8 @@
      `$$b.                       BIOS: LENOVO 1.46 (04/03/2013) 
        `Y$$b.
           `"Y$b._                                        
-              `"""                                       ```
+              `"""                                       
+```
 
 ### Benchmarks
 * [Geekbench 3](Geekbench#geekbench-3) --- 2308 / 4828
