@@ -29,6 +29,7 @@
 * [Geekbench 6](Geekbench#geekbench-6) --- 491 / 1695
 * [Geekbench 7](Geekbench#geekbench-7) --- 585 / 1843
 * [Geekbench AI](Geekbench#geekbench-ai) --- CPU TensorFlow Lite 16 /16 / 13
+* [gl2mark2](Benchmark%3a-glmark2) --- 390
 
 <img width="603" height="821" alt="image" src="https://github.com/user-attachments/assets/2e57d33a-e1fb-4aa8-b33f-94b4869596db" />
 <img width="631" height="641" alt="image" src="https://github.com/user-attachments/assets/141f3b8a-4ce7-4ac5-970f-5aece508bb7d" />
