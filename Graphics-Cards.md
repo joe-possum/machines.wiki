@@ -113,9 +113,9 @@ PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    | 
 *very noisy*
 
 ### GTX Titan X
-Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
--------------|------------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
-PCIe 3.0 16x | 12GB GDDR5 | 384      | 336.6 GB/s | 12      | 4.6    | 3.0    | 1.4    | 6.8    | 999 | 3/17 2015 |
+Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | CUDA | Shader | USD | Release   |
+-------------|------------|----------|------------|---------|--------|--------|--------|------|--------|-----|-----------|
+PCIe 3.0 16x | 12GB GDDR5 | 384      | 336.6 GB/s | 12      | 4.6    | 3.0    | 1.4    | 5.2  | 6.8    | 999 | 3/17 2015 |
 * [specs](https://www.techpowerup.com/gpu-specs/geforce-gtx-titan-x.c2632)
 * Ordered 11/24 for [Earth Ox](System%3a-Earth-Ox)
 
