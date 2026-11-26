@@ -20,6 +20,10 @@
                                  Bluetooth: Nordic Semiconductor ASA nRF Sniffe 
                                  BIOS: American Megatrends Inc. 4.6 (08/03/2012 
 </pre>
+
+## Benchmarks
+* [gl2mark2](Benchmark%3a-glmark2) --- 6466
+
 # lscpu
 <pre>
 Architecture:                x86_64
