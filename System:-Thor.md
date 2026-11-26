@@ -1,3 +1,4 @@
+Lenovo ThinkStation S20.  Released 2009.
 * [User Guide](https://github.com/user-attachments/files/33308754/User_Guide-Thinkstation_S20.pdf)
 * [Hardware Maintenance Manual](https://github.com/user-attachments/files/33308970/Hardware_Maintenance_Manual-ThinkStation_S20.pdf)
 
@@ -34,6 +35,17 @@
 
 <img width="603" height="821" alt="image" src="https://github.com/user-attachments/assets/2e57d33a-e1fb-4aa8-b33f-94b4869596db" />
 <img width="631" height="641" alt="image" src="https://github.com/user-attachments/assets/141f3b8a-4ce7-4ac5-970f-5aece508bb7d" />
+
+# Notes
+nVidia Quadro FX 5800 is Compute Capability 1.3.  The last version of CUDA to support 1.3 was CUDA version 6.5.  Debian 8 (Jessie) is most compatible
+* nvidia-legacy-340xx-driver in non-free
+* GCC 4.9
+Login crashes.  Add `nouveau.noaccel=1` to kernel command-line.
+### Install script
+[thor.sh](http://192.168.0.5/install/thor.sh)
+```
+wget http://192.168.0.5/install/thor.sh
+```
 
 # Links
 * [[IBM PC Compatible and Wintel Computers]]
