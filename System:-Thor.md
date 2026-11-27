@@ -1,7 +1,8 @@
 Lenovo ThinkStation S20.  Released 2009.
 * [User Guide](https://github.com/user-attachments/files/33308754/User_Guide-Thinkstation_S20.pdf)
 * [Hardware Maintenance Manual](https://github.com/user-attachments/files/33308970/Hardware_Maintenance_Manual-ThinkStation_S20.pdf)
-
+### PCIe
+* 2.0 16x : [nVidia Quadro FX 5800](Graphics-Cards#fx-5800)
 
 ### neowofetch
 ``` 
