@@ -37,7 +37,7 @@
 |[Loki](System%3a-Loki)|[4631 / 17227](https://browser.geekbench.com/v4/cpu/19912143)||
 |[e595](System%3a-E595)|[4720 / 13404](https://browser.geekbench.com/v4/cpu/19895620)||
 |[Iblis](System%3a-Iblis)|[4875 / 10055](https://browser.geekbench.com/v4/cpu/19898350)|[23195](https://browser.geekbench.com/v4/compute/5326254)|
-|[Thor](System%3a-Thor)|[2658 / 8864](https://browser.geekbench.com/v4/cpu/19898203)||
+|[Thor](System%3a-Thor)|[2658 / 8864](https://browser.geekbench.com/v4/cpu/19898203)|[19243](https://browser.geekbench.com/v4/compute/5332248)|
 |[Wood Horse](System%3a-WOOD-HORSE)|[3958 / 7690](https://browser.geekbench.com/v4/cpu/19916292)|[20054](https://browser.geekbench.com/v4/compute/5328517)|
 |[&AElig;gir](System%3a-AEgir)|[3078 / 5623](https://browser.geekbench.com/v4/cpu/19889676)||
 |[Metal Rabbit](System%3a-Metal-Rabbit)|[2771 / 5449](https://browser.geekbench.com/v4/cpu/19895481)||
