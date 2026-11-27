@@ -148,6 +148,13 @@ PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-fx-5800.c1319)
 * [Thor](System%3a-Thor)
 
+### K5000
+Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader | USD  | Release   |
+-------------|--------------|-----------|------------|---------|--------|--------|------|--------|------|-----------|
+PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0    | 3.0  | 6.5    | 2499 | 8/17 2012 |
+* [specs](https://www.techpowerup.com/gpu-specs/quadro-k5000.c565)
+* Ordered 11/24 for Mac Pro / Thor
+
 # WDC
 ### Basic VGA
 * PN 62-003137-061
