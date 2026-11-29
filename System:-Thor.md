@@ -4,6 +4,9 @@ Lenovo ThinkStation S20.  Released 2009.
 ### PCIe
 * 2.0 16x : [nVidia Quadro FX 5800](Graphics-Cards#fx-5800)
 
+# Multiboot
+* [Debian 8.11](System-OS%3a-Thor-Jessie)
+
 ### neowofetch
 ``` 
        _,met$$$$$gg.             root@thor 
