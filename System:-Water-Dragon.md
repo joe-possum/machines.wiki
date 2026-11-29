@@ -1,3 +1,22 @@
+```
+                    c.'          root@Water-Dragon 
+                 ,xNMM.          ----------------- 
+               .OMMMMo           OS: macOS High Sierra 10.13.6 (17G14042) x86_64 
+               lMM"              Host: Mac Pro (Mid 2010 - Mid 2012) 
+     .;loddo:.  .olloddol;.      Kernel: 17.7.0 
+   cKMMMMMMMMMMNWMMMMMMMMMM0:    Uptime: 4 mins 
+ .KMMMMMMMMMMMMMMMMMMMMMMMWd.    Packages: 51 (brew) 
+ XMMMMMMMMMMMMMMMMMMMMMMMX.      Shell: sh 
+;MMMMMMMMMMMMMMMMMMMMMMMM:       Resolution: 1920x1200 @ 60 Hz 
+:MMMMMMMMMMMMMMMMMMMMMMMM:       DE: Aqua 
+.MMMMMMMMMMMMMMMMMMMMMMMMX.      WM: Quartz Compositor 
+ kMMMMMMMMMMMMMMMMMMMMMMMMWd.    WM Theme: Blue (Light) 
+ 'XMMMMMMMMMMMMMMMMMMMMMMMMMMk   CPU: Intel Xeon X5690 (24) @ 3.47GHz 
+  'XMMMMMMMMMMMMMMMMMMMMMMMMK.   GPU: ATI Radeon HD 5770 
+    kMMMMMMMMMMMMMMMMMMMMMMd     Memory: 5.13 GiB / 64.00 GiB (8%) 
+     ;KMMMMMMMWXXWMMMMMMMk.      Network: en1: Ethernet @ 100baseTX <full-duplex,flow-control> 
+       "cooc*"    "*coo'"
+```
 ![Screen Shot 2024-11-05 at 12 03 53 PM](https://github.com/user-attachments/assets/ee2c3da6-d3c5-412d-a997-407108fc3a5c)
 <img width="300" height="519" alt="image" src="https://github.com/user-attachments/assets/61d4c5aa-a041-4448-8bf3-217c481aa667" />
 
