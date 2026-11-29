@@ -5,8 +5,9 @@ Neofetch was originally written by Dylan Araps.  Neofetch 2.0 became an official
 
 # Versions
 ### 8.1.0
-* [Earth Dog](System%3a-Earth-Dog) &mdash; GIT
-* [Thor](System%3a-Thor) &mdash; GIT
+* [Earth Dog](System%3a-Earth-Dog) &mdash; GIT 11/29/2026
+* [Thor](System%3a-Thor) &mdash; GIT 11/29/2026
 
 ### 7.98.0
 * [Earth Pig](System%3a-Earth-Pig) &mdash; Debian 13
+* [Tyr](System%3a-Tyr) &mdash; Debian 13
