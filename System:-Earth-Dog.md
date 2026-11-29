@@ -1,3 +1,22 @@
+```
+                    c.'          root@Earth-Dog 
+                 ,xNMM.          -------------- 
+               .OMMMMo           OS: macOS 15.8.1 (24H32) x86_64 
+               lMM"              Host: Mac mini (2018) 
+     .;loddo:.  .olloddol;.      Kernel: 24.6.0 
+   cKMMMMMMMMMMNWMMMMMMMMMM0:    Uptime: 28 days, 17 hours, 35 mins 
+ .KMMMMMMMMMMMMMMMMMMMMMMMWd.    Packages: 1 (npm), 17 (brew) 
+ XMMMMMMMMMMMMMMMMMMMMMMMX.      Shell: sh 
+;MMMMMMMMMMMMMMMMMMMMMMMM:       Resolution: 2560x1080 @ 60Hz 
+:MMMMMMMMMMMMMMMMMMMMMMMM:       DE: Aqua 
+.MMMMMMMMMMMMMMMMMMMMMMMMX.      WM: Quartz Compositor 
+ kMMMMMMMMMMMMMMMMMMMMMMMMWd.    WM Theme: Blue (Dark) 
+ 'XMMMMMMMMMMMMMMMMMMMMMMMMMMk   Terminal: /dev/ttys001 
+  'XMMMMMMMMMMMMMMMMMMMMMMMMK.   CPU: Intel Core i7-8700B (12) @ 3.20GHz 
+    kMMMMMMMMMMMMMMMMMMMMMMd     GPU: Intel UHD Graphics 630 
+     ;KMMMMMMMWXXWMMMMMMMk.      Memory: 54.72 GiB / 64.00 GiB (85%) 
+       "cooc*"    "*coo'"        Network: en0: Ethernet @ 1000baseT <full-duplex,flow-control,energy-efficient-ethernet> 
+```
 <img width="348" height="595" alt="image" src="https://github.com/user-attachments/assets/6fff9bde-e1e4-49fc-be4e-3125cd00bd72" />
 
 * [[Mac OS]] 15.8.1
