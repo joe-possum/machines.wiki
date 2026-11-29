@@ -13,3 +13,6 @@ Year | Flagship Workstation GPU | Architecture | VRAM | MRSP | eBay
 2020 | [RTX A6000](https://www.techpowerup.com/gpu-specs/rtx-a6000.c3686) | Ampere | 48 GB GDDR6 | 4649 | 3300
 2022 | [RTX 6000 Ada](https://www.techpowerup.com/gpu-specs/rtx-6000-ada-generation.c3933) | Ada Lovelace | 48 GB GDDR6 | 6799 | 1600
 2025 | [RTX PRO 6000](https://www.techpowerup.com/gpu-specs/rtx-pro-6000-blackwell-workstation.c4272) Blackwell | Blackwell | 96 GB GDDR7 | 8565 | 2880
+
+# Links
+* [nVidia Graphics Cards](Graphics-Cards#nvidia)
