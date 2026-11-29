@@ -96,6 +96,7 @@ AGP | 16MB
 * Location: [Freya](System%3a-Freya)
 
 # Nvidia
+* [[nVidia Flagship Workstation GPU]]
 ## GeForce
 ### 6600
 Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
