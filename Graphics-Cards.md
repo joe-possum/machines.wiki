@@ -97,6 +97,9 @@ AGP | 16MB
 
 # Nvidia
 * [[nVidia Flagship Workstation GPU]]
+* [Legacy CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus/legacy) &mdash 1.0 - 7.2
+* [CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus) &mdash 7.5 - 12.1
+* [Major CUDA Releases & Supported Compute Capabilities](CUDA%3a-Major CUDA Releases & Supported Compute Capabilities)
 ## GeForce
 ### 6600
 Bus          | Memory    | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
