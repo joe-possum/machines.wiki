@@ -73,6 +73,7 @@
 |[iPad A16](Mobile%3a-iPad-A16)|[2705 / 6381](https://browser.geekbench.com/v6/cpu/19128176)||[19566](https://browser.geekbench.com/v6/compute/6868081)||
 |[Earth Dog](System%3a-Earth-Dog)|[1469 / 6087](https://browser.geekbench.com/v6/cpu/8195554)|[4699](https://browser.geekbench.com/v6/compute/2901156)|[6507](https://browser.geekbench.com/v6/compute/2901176)||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[2196 / 5129](https://browser.geekbench.com/v6/cpu/19149190)||[16819](https://browser.geekbench.com/v6/compute/6879071)||
+|[Water Dragon](System%3a-Water-Dragon)|[617 / 4426](https://browser.geekbench.com/v6/cpu/19537599)|||[]()|
 |[Loki](System%3a-Loki)|[1312 / 4341](https://browser.geekbench.com/v6/cpu/19373722)|||[572](https://browser.geekbench.com/v6/compute/6946121)|
 |[Nyx](System%3a-Nyx)|[721 / 3421](https://browser.geekbench.com/v6/cpu/19373441)|||[21199](https://browser.geekbench.com/v6/compute/6946012)|
 |[e595](System%3a-E595)|[1228 / 3515](https://browser.geekbench.com/v6/cpu/17072318)||||
@@ -93,7 +94,7 @@
 |[Odin](System%3a-Odin)|[1279 / 7262](https://browser.geekbench.com/v7/cpu/936273)|||[48338](https://browser.geekbench.com/v7/gpu/426813)||
 |[Earth Dog](System%3a-Earth-Dog) Linux|[1602 / 6952](https://browser.geekbench.com/v7/cpu/682288)|||[4865](https://browser.geekbench.com/v7/gpu/310558)|
 |[Earth Dog](System%3a-Earth-Dog) MacOS|[1506 / 6271](https://browser.geekbench.com/v7/cpu/540019)|[4386](https://browser.geekbench.com/v7/gpu/249356)|[5642](https://browser.geekbench.com/v7/gpu/249378)||
-|[Water Dragon](System%3a-Water-Dragon) Linux|[724 / 6050](https://browser.geekbench.com/v7/cpu/992929)|||[4865](https://browser.geekbench.com/v7/gpu/310558)|
+|[Water Dragon](System%3a-Water-Dragon) Linux|[724 / 6050](https://browser.geekbench.com/v7/cpu/992929)|||[]()|
 |[iPad A16](Mobile%3a-iPad-A16)|[2398 / 5974](https://browser.geekbench.com/v7/cpu/290430)||[16773](https://browser.geekbench.com/v7/gpu/138283)|||
 |[iPhone 12 Pro Max](Mobile%3a-iPhone-12-Pro-Max)|[1962 / 4849](https://browser.geekbench.com/v7/cpu/331974)||[13658](https://browser.geekbench.com/v7/gpu/156156)|||
 |[Loki](System%3a-Loki)|[1224 / 4431](https://browser.geekbench.com/v7/cpu/358902)|[3818](https://browser.geekbench.com/v7/gpu/167762)||[3973](https://browser.geekbench.com/v7/gpu/167829)||
