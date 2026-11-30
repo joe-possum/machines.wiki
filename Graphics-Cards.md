@@ -151,6 +151,7 @@ Bus          | Memory      | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL 
 PCIe 2.0 16x | 4096 M GDDR3 | 512      | 102.4 GB/s | 11.1    | 3.3    | 1.1    | 1.3  | 4.0    | 3499 | 11/11 2008 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-fx-5800.c1319)
 * [Thor](System%3a-Thor)
+* Compute Capability 1.3 is deprecated in CUDA 6.5, dropped in 7.0.  Debian 8 is last supporting version (CUDA 6.0).
 
 ### K5000
 Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader | USD  | Release   |
@@ -158,6 +159,7 @@ Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL
 PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0    | 3.0  | 6.5    | 2499 | 8/17 2012 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-k5000.c565)
 * Ordered 11/24 for Mac Pro / Thor
+* Compute Capability 3.0 is deprecated in CUDA 10.2, dropped in 11.0.  Debian 10 is last supporting version (CUDA 10.1).  Debian 12 is last version with native driver nvidia-testla-470-driver; CUDA 10.2 can be manually installed; requires GCC 8.
 
 # WDC
 ### Basic VGA
