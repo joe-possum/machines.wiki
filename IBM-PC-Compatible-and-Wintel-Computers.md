@@ -5,3 +5,6 @@
 |[Loki](System%3a-Loki)|Lenovo|[Intel i5-8500T](CPUs#8500t) 3.5GHz|8GB|UHD 630|||1x x8|||256GB|1x|
 |[Nyx](System%3a-Nyx)|[ASUS P9X79](Logic%3a-ASUS-P9X79)|Intel i7-3930K 3.2GHz|16GB|[ATI Radeon RX 560](Graphics-Cards#rx-560)||1x|2x 2.0,3x 3.0|||4x 512GB|1TB|
 |[Odin](System%3a-Odin)|[ASUS X99-E WS/USB 3.1](Logic%3a-ASUS-X99-E-WS)|[Intel i7-6850K 3.6 GHz](CPUs#i7-6850K)|128GB|[ATI Radeon RX580](Graphics-Cards#rx-580)|||6x 3.0 x16|||8x||
+
+# Links
+* [[Computers]]
