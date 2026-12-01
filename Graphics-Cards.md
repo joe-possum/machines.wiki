@@ -26,7 +26,7 @@ Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|------------|
 PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    | 159 | 10/13 2009 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
-* [Water Dragon](System%3a-Water-Dragon)
+* Gym
 
 ### RX 560
 Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release   |
@@ -158,7 +158,7 @@ Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL
 -------------|--------------|-----------|------------|---------|--------|--------|------|--------|------|-----------|
 PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0    | 3.0  | 6.5    | 2499 | 8/17 2012 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-k5000.c565)
-* Ordered 11/24 for Mac Pro / Thor
+* [Water Dragon](System%3a-Water-Dragon)
 * Compute Capability 3.0 is deprecated in CUDA 10.2, dropped in 11.0.  Debian 10 is last supporting version (CUDA 10.1).  Debian 12 is last version with native driver nvidia-testla-470-driver; CUDA 10.2 can be manually installed; requires GCC 8.
 
 # WDC
