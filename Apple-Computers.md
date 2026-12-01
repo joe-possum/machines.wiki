@@ -44,7 +44,9 @@ Single CPU boards are identical ... except the SCM firmware which can not be rep
 * Dual CPU: 820-2742-A --- SCM 1.39f11
 # ARM
 * [Open OS Platform Interoperability](https://asahilinux.org/docs/platform/open-os-interop/)
+
 # Links
+* [[Computers]]
 * [[Mac OS]]
 * [Apple History.Com](https://apple-history.com/)
 * [Apple Fandom Open Firmware](https://apple.fandom.com/wiki/Open_Firmware)
