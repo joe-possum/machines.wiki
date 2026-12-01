@@ -26,6 +26,7 @@ Bus          | Memory       | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL |
 -------------|--------------|----------|-----------|---------|--------|--------|--------|--------|-----|------------|
 PCIe 2.0 16x | 1024MB GDDR5 | 128      | 76.8 GB/s | 11.2    | 4.4    | 1.2    |        | 5.0    | 159 | 10/13 2009 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/radeon-hd-5770.c250)
+* [Geekbench](https://browser.geekbench.com/v5/compute/6800680)
 * Gym
 
 ### RX 560
