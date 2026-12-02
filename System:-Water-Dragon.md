@@ -1,8 +1,27 @@
+# Mac Pro 2012.
+<img width="300" height="519" alt="image" src="https://github.com/user-attachments/assets/61d4c5aa-a041-4448-8bf3-217c481aa667" />
+<img width="483" height="373" alt="image" src="https://github.com/user-attachments/assets/ba57ec60-4422-4080-b668-8bb31402a187" />
+
+* [User Guide](https://github.com/user-attachments/files/35721340/ma1639_mac_pro_mid2012_ug.pdf)
+
+## Drives
+| Carrier | Disk | Partitions |
+|---------|------|------------|
+| 1       |      |            |
+| 3       | ADATA SU800 |     |
+
+## PCI Express Slots
+| Slot | Card |
+|------|------|
+| 1    | nVIDIA Quadro K5000 |
+| 2    |                     |
+| 3    |
+| 4    | 
+
 # Multiboot
 * [Mac OS High Sierra](System-OS%3a-Water-Dragon-High-Sierra)
 * [Debian Trixie](System-OS%3a-Water-Dragon-Trixie)
 
-<img width="300" height="519" alt="image" src="https://github.com/user-attachments/assets/61d4c5aa-a041-4448-8bf3-217c481aa667" />
 
 * [[Mac OS]] 10.13.6 High Sierra
 * [HDMI KVM](Switches#ekl81hk) channel 4
