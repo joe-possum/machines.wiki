@@ -10,7 +10,7 @@
 | 1       |      |            |
 | 3       | ADATA SU800 |     |
 
-## PCI Express Slots
+## PCI Express
 | Slot | Card |
 |------|------|
 | 1    | nVIDIA Quadro K5000 |
