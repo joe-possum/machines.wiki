@@ -18,6 +18,12 @@
 ## USB
 * [[Elgato EyeTV Hybrid]]
 
+# Video Capture
+## Blackmagic Design
+### Intensity Pro
+* [User Guide](https://github.com/user-attachments/files/35724673/Intensity-Pro.pdf)
+* Location: [Water Dragon PCIe slot 3](System%3a-Water-Dragon#PCI-Express)
+
 # Video Disc
 ## Laserdisc
 * [[Pioneer CLD-V2800]]
