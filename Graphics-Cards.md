@@ -162,6 +162,11 @@ PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0   
 * [Water Dragon](System%3a-Water-Dragon)
 * Compute Capability 3.0 is deprecated in CUDA 10.2, dropped in 11.0.  Debian 10 is last supporting version (CUDA 10.1).  Debian 12 is last version with native driver nvidia-testla-470-driver; CUDA 10.2 can be manually installed; requires GCC 8.
 
+### P6000
+Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader | USD  | Release   |
+-------------|--------------|-----------|------------|---------|--------|--------|------|--------|------|-----------|
+PCIe 3.0 16x | 24 GB GDDR5X | 384       | 432.8 GB/s | 12      | 4.6    | 3.0    | 6.1  | 6.8    | 5999 | 10/1 2016 |
+
 # WDC
 ### Basic VGA
 * PN 62-003137-061
