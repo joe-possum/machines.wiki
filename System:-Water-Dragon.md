@@ -13,7 +13,7 @@
 ## PCI Express
 | Slot | Card |
 |------|------|
-| 1    | nVIDIA Quadro K5000 |
+| 1    | [nVIDIA Quadro K5000](Graphics-Cards#K5000) |
 | 2    |                     |
 | 3    | [Blackmagic Design Intensity Pro](Audio-Video-Hardware#Intensity-Pro) |
 | 4    | [ASMedia ASM1142 USB 3.1 Host Controller](https://www.shop.lr-link.com/products/linkreal-lrsu9a42-ac-10gb-pcie-x4-dual-port-usb3-1-machine-vision-nic.html)
