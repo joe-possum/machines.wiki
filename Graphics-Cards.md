@@ -166,6 +166,8 @@ PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0   
 Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL | CUDA | Shader | USD  | Release   |
 -------------|--------------|-----------|------------|---------|--------|--------|------|--------|------|-----------|
 PCIe 3.0 16x | 24 GB GDDR5X | 384       | 432.8 GB/s | 12      | 4.6    | 3.0    | 6.1  | 6.8    | 5999 | 10/1 2016 |
+* [specs](https://www.techpowerup.com/gpu-specs/quadro-p6000.c2865)
+* Ordered 1/1 for [Odin](System%3a-Odin)
 
 # WDC
 ### Basic VGA
