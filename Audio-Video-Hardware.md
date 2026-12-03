@@ -35,6 +35,7 @@
 * [[HP Scanjet 4100C]]
 
 # Cables
-## DVI-D Dual Link Mate to Male
+## DVI-D Dual Link Male to Male
 ### StarTech DVIDDMM10 10 ft
+* [Data Sheet](https://github.com/user-attachments/files/35834282/dviddmm10_datasheet.pdf)
 * 2x ordered 12/3 for [Thor](System%3a-Thor)
