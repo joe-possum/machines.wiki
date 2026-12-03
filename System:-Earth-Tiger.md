@@ -48,4 +48,51 @@ Four DIMM slots support up to 1GB of PC100 SDRAM using the following DIMMs:
 * [[Adaptec AVA 2906]]
 * [ATI Rage 128](Graphics-Cards#rage)
 
+## IDE Controller is buggy
+`revision-id: 5`
+### ioreg -l
+```
+    | |   |   +-o pci-ata@1  <class IOPCIDevice>
+    | |   |   | | {
+    | |   |   | |   "IOChildIndex" = 3
+    | |   |   | |   "reg" = <000108000000000000000000000000000000000001010810000000000000000000000000000000100101081400000000000000000000000000000010010108180000000000000000000000000000$
+    | |   |   | |   "name" = <"pci-ata">
+    | |   |   | |   "devsel-speed" = <00000001>
+    | |   |   | |   "vendor-id" = <00001095>
+    | |   |   | |   "min-grant" = <00000002>
+    | |   |   | |   "#address-cells" = <00000001>
+    | |   |   | |   "IOInterruptControllers" = ("IOInterruptControllerFF861220")
+    | |   |   | |   "device_type" = <"pci-ide">
+    | |   |   | |   "fast-back-to-back" = <>
+    | |   |   | |   "subsystem-vendor-id" = <00001095>
+    | |   |   | |   "class-code" = <0001018f>
+    | |   |   | |   "#size-cells" = <00000000>
+    | |   |   | |   "interrupts" = <00000001>
+    | |   |   | |   "IOInterruptSpecifiers" = (<0000001a>)
+    | |   |   | |   "Power Management private data" = "{ this object = 027d7e00, interested driver = 027d7e00, driverDesire = 0, deviceDesire = 0, ourDesiredPowerState = 2, previousRequ$
+    | |   |   | |   "max-latency" = <00000004>
+    | |   |   | |   "IODeviceMemory" = ({"length"=16,"offset"=6208,"parent"=({"length"=65536,"address"=18446744073675997184})},{"length"=16,"offset"=6192,"parent"=({"length"=65536,"addr$
+    | |   |   | |   "Power Management protected data" = "{ theNumberOfPowerStates = 3, version 1, power state 0 = { capabilityFlags 00000000, outputPowerCharacter 00000000, inputPowerRe$
+    | |   |   | |   "AAPL,phandle" = <ff8739f0>
+    | |   |   | |   "device-id" = <00000646>
+    | |   |   | |   "revision-id" = <00000005>
+    | |   |   | |   "subsystem-id" = <00000646>
+    | |   |   | |   "assigned-addresses" = <8101081000000000000018400000000000000010810108140000000000001830000000000000001081010818000000000000182000000000000000108101081c0000000000001$
+    | |   |   | |   "compatible" = <"pci1095,646","pci1095,646","pciclass,01018f">
+    | |   |   | | }
+```
+
+# Notes
+
+sssSonnet Tempo Ultra ATA66 PCI works out of the box with PATA/IDE drives on a PowerMac1,1—with one minor firmware version check for Mac OS X.
+Because the Sonnet Tempo Ultra ATA66 was sold specifically for Macintoshes (unlike PC Promise/Acard cards that need cross-flashing), it already comes with a Mac Open Firmware ROM pre-installed.
+
+## Key Compatibility & Setup Notes for Your PowerMac1,1
+
+* Mac OS X Firmware Check (v3.08+). While you don't have to cross-flash a PC card, early production units of the Tempo Ultra ATA66 shipped with older firmware before Mac OS X was released. To boot or run reliably under Mac OS X (10.2 or 10.4), the card needs Sonnet firmware version 3.08 or later (an official Mac OS 9 updater utility was released by Sonnet if your card happens to have an older revision).
+* Up to 4 PATA Drives. The card has two IDE channels supporting up to 4 internal ATA/IDE drives (Master/Slave on each channel) at up to 66 MB/s, completely avoiding your Rev logic board's dual-drive data corruption bug and doubling the onboard controller's 33 MB/s speed.
+* 128 GB Drive Cap Still Applies. Because the ATA66 standard uses 28-bit LBA addressing, this card still caps individual drives at 128 GB (unlike the later Sonnet Tempo ATA100 and ATA133 cards, which added 48-bit LBA support for drives larger than 28 GB. 
+* 80-Wire IDE Cable Required for ATA66 Speed. Make sure to use an 80-conductor (80-wire) 40-pin IDE ribbon cable rather than an older 40-wire cable so the card negotiates full Ultra DMA/66 speeds instead of falling back to ATA/33.
+* Native Booting. Once installed in one of your 33 MHz PCI slots (Slots 2–4), any drive attached to the card will appear natively in the Mac OS 9 Startup Disk control panel, OS X System Preferences, and Open Firmware without needing any driver extensions.
+
 # Links
