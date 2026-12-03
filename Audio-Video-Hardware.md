@@ -33,3 +33,8 @@
 
 # Flatbed Scanner
 * [[HP Scanjet 4100C]]
+
+# Cables
+## DVI-D Dual Link Mate to Male
+### StarTech DVIDDMM10 10 ft
+* 2x ordered 12/3 for [Thor](System%3a-Thor)
