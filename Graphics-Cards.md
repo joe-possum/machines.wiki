@@ -159,6 +159,7 @@ Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL
 -------------|--------------|-----------|------------|---------|--------|--------|------|--------|------|-----------|
 PCIe 2.0 16x | 4096 M GDDR5 | 256       | 172.8 GB/s | 12      | 4.6    | 3.0    | 3.0  | 6.5    | 2499 | 8/17 2012 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-k5000.c565)
+* [Brochure](https://github.com/user-attachments/files/35822645/Quadro-K5000-Brochure.pdf)
 * [Water Dragon](System%3a-Water-Dragon)
 * Compute Capability 3.0 is deprecated in CUDA 10.2, dropped in 11.0.  Debian 10 is last supporting version (CUDA 10.1).  Debian 12 is last version with native driver nvidia-testla-470-driver; CUDA 10.2 can be manually installed; requires GCC 8.
 
