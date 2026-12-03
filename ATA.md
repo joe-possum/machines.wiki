@@ -74,6 +74,14 @@ Super Multi DVD Drive
 * SATA
 * Disk crate
 
+### Barracuda 7200.10 PATA
+* [Product Manual](https://github.com/user-attachments/files/35777313/100402369f.pdf)
+* [Installation Guide](https://github.com/user-attachments/files/35777342/100402370a.pdf)
+* [Data Sheet](https://github.com/user-attachments/files/35777366/ds_barracuda_7200_10.pdf)
+* 160 GB (ST3160215A)
+* IDE/100
+* Ordered 12/2 for [Earth Tiger](System%3a-Earth-Tiger)
+
 ### Barracuda 7200.12
 * 250 GB
 * SATA
