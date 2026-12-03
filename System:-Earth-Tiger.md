@@ -84,7 +84,21 @@ Four DIMM slots support up to 1GB of PC100 SDRAM using the following DIMMs:
 
 # Notes
 
-sssSonnet Tempo Ultra ATA66 PCI works out of the box with PATA/IDE drives on a PowerMac1,1—with one minor firmware version check for Mac OS X.
+As long as a PCI storage controller (whether PATA/IDE or SATA) carries a Macintosh Open Firmware FCode ROM, Open Firmware sees it as a native bootable disk controller—completely bypassing the Blue & White G3's onboard IDE limitations (both the Rev 1 data corruption bug and the 8 GB / 128 GB limits).
+
+### Bootable PCI SATA Cards for the PowerMac1,1
+
+Several PCI SATA-I (1.5 Gbps) cards were either sold specifically for Macs or can be flashed with Mac Open Firmware ROMs:
+* Sonnet Tempo Serial ATA (2-port or 4-port). Natively bootable in both Mac OS 9 and Mac OS X (10.2–10.4) right out of the box.
+* FirmTek SeriTek/1S2. Another popular Mac-native bootable PCI SATA card with full OS 9 and OS X boot support.
+* Mac-Flashed Silicon Image Sil3112 / Sil3512 Cards. Inexpensive generic PCI SATA cards using the Sil3112 or Sil3512 chipset can be flashed with the Sonnet Tempo SATA or FirmTek Mac ROM, making them fully bootable in Open Firmware, OS 9, and Tiger. (Note: Sil3114 4-port cards can also be flashed, though they are slightly more finicky with sleep/wake on G3s).
+
+### A Quick Caveat About Booting from PCI Storage on a B&W G3
+
+* Slot Choice: Install a PCI ATA/SATA card in one of the three 33 MHz PCI slots (Slots 2, 3, or 4), leaving the single 66 MHz slot (Slot 1) for your ATI Radeon graphics card. (A 33 MHz PCI slot still provides ~133 MB/s of theoretical bandwidth—roughly 4x faster than the B&W G3's onboard 33 MB/s IDE controller).
+* Open Firmware boot Command: Because PCI storage cards show up in Open Firmware as SCSI/PCI block devices (often aliased as scsi or under /pci@80000000/pci-bridge@d/...), you can select them in the Mac OS 9 Startup Disk control panel / OS X System Preferences, or boot them manually from Open Firmware using their device path.
+
+Sonnet Tempo Ultra ATA66 PCI works out of the box with PATA/IDE drives on a PowerMac1,1—with one minor firmware version check for Mac OS X.
 Because the Sonnet Tempo Ultra ATA66 was sold specifically for Macintoshes (unlike PC Promise/Acard cards that need cross-flashing), it already comes with a Mac Open Firmware ROM pre-installed.
 
 ## Key Compatibility & Setup Notes for Your PowerMac1,1
