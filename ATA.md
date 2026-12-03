@@ -8,6 +8,12 @@
 * 4 channel IDE raid
 * Has Silicon Image SiI0649 controllers, Ultra ATA/100
 
+## Sonnet
+### Tempo Ultra ATA66
+* [Data Sheet](https://github.com/user-attachments/files/35783898/tempoa66_datasheet.pdf)
+* PCI
+* Ordered 12/2 for [Earth Tiger](System%3a-Earth-Tiger)
+
 ## Unbranded
 ### USB 3.0 to SATA&IDE Hard Drive Converter
 <img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/0472a234-4182-4eee-8e18-b195ac2c3070" />
