@@ -34,9 +34,9 @@
 
 # DDR2
 ## Crucial / Micron
-### MT8HTF12864AZ-800M1
-* 128MB PC2-6400, 8x 128-Mbit
-* 4x [D915](System%3a-D915)
+### CT12864AA667.M8FM
+* 1024MB PC2-5300
+* 4x [Siverstone](System%3a-Silverstone) (1 is additionally labelled MT8HTF12864AZ-800M1)
 
 ## Hynix
 ### HYMP112S64CP6-Y2 AB
