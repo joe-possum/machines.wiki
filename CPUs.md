@@ -63,6 +63,21 @@ Clock | L1 Cache | L2 Cache | Memory | TPD | Node   | Cores | Threads | Date
 ------|----------|----------|--------|-----|--------|-------|---------|------
 300   | 16k/16   | 512K     | DIMM   | 19W | 250 nm | 1     | 1       | 1997/5/7
 * 2x [P2L97-DS](Logic%3a-ASUS-P2L97-DS)
+
+# Pentium 4
+
+### SL7PR
+Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date      | USD
+------|----------|----------|--------|-----|-------|-------|---------|-----------|----
+2800  | 16k      | 1 MB     | DDR1-3 | 84W | 90 nm | 1     | 2       | 2004/6/21 | 178
+* Ordered 12/5 for [Silverstone](System%3a-Siverstone)
+
+### SL7Z8
+Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date      | USD
+------|----------|----------|--------|-----|-------|-------|---------|-----------|----
+3200  | 28k      | 2 MB     | DDR1-3 | 84W | 90 nm | 1     | 2       | 2005/2/20 | 273
+* [Silverstone](System%3a-Silverstone)
+
 ## Core
 ### i5-2415M
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD | Node  | Cores | Threads | Date
