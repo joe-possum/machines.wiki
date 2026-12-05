@@ -70,7 +70,7 @@ Clock | L1 Cache | L2 Cache | Memory | TPD | Node   | Cores | Threads | Date
 Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date      | USD
 ------|----------|----------|--------|-----|-------|-------|---------|-----------|----
 2800  | 16k      | 1 MB     | DDR1-3 | 84W | 90 nm | 1     | 2       | 2004/6/21 | 178
-* Ordered 12/5 for [Silverstone](System%3a-Siverstone)
+* Ordered 12/5 for [Silverstone](System%3a-Silverstone)
 
 ### SL7Z8
 Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date      | USD
