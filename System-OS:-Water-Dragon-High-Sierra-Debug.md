@@ -5,4 +5,7 @@
 
 # Log
 Booting with HD 5770, install [WebDriver-387.10.10.10.40.139.pkg](http://192.168.0.5/install/WebDriver-387.10.10.10.40.139.pkg).  This is matched to Mac OS 10.13.6 build 17G14033.  If this should change, appropriate version can be obtained from [TonyMacx86](https://www.tonymacx86.com/nvidia-drivers/).
+
 Booting with Titan X, install [cudadriver_418.163_macos.dmg](http://192.168.0.5/install/cudadriver_418.163_macos.dmg).
+
+Install [cuda_10.1.105_mac.dmg](http://192.168.0.5/install/cuda_10.1.105_mac.dmg).
