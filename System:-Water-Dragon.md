@@ -20,7 +20,7 @@
 
 # Multiboot
 * [Mac OS High Sierra](System-OS%3a-Water-Dragon-High-Sierra)
-* [Mac OS High Sierra Debug](System-OS%3a-Water-Dragon-High-Sierra) on WDC WD1002FBYS-18A6B0
+* [Mac OS High Sierra Debug](System-OS%3a-Water-Dragon-High-Sierra-Debug) on WDC WD1002FBYS-18A6B0
 * [Debian Trixie](System-OS%3a-Water-Dragon-Trixie)
 
 
