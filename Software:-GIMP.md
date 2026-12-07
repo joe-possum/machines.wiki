@@ -15,6 +15,10 @@
 
 <img width="427" height="504" alt="image" src="https://github.com/user-attachments/assets/78cb83e5-bf7a-4415-bfc9-52f61256f91d" />
 
+### 2.10.38
+* [Water Dragon](System-OS%3a-Water-Dragon-Mojave)
+<img width="445" height="538" alt="water-dragon-gimp" src="https://github.com/user-attachments/assets/8eacb2e5-8cf2-4ed9-ae5e-9b067118b064" />
+
 ### 3.2.6
 * [Earth-Dog](System%3a-Earth-Dog)
 * [Wood Sheep](System%3a-Wood-Sheep)
