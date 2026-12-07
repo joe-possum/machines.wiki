@@ -12,6 +12,9 @@
 * [Futrus](System%3a-Futrus)
 <img width="746" height="420" alt="image" src="https://github.com/user-attachments/assets/0b860e93-3737-45df-99e3-be9960d237dc" />
 
+### 115.46.0esr
+* [Water Dragon](OS%3a-Water-Dragon-Mojave)
+<img width="798" height="455" alt="water-dragon-firefox" src="https://github.com/user-attachments/assets/155ad276-d00c-46f8-ae70-a4042b047e84" />
 
 ### 140.8.0esr
 * [Asus P9X79](System%3a-Asus-P9X79)
