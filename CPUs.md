@@ -156,11 +156,19 @@ Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Thread
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2697-v2.c1671)
 * Ordered 10/27/1026
 
+### E5-2640 V3
+Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD | Node  | Cores | Threads | Date     | MRSP
+------|----------|----------|-----------|--------|-----|-------|-------|---------|----------|-----
+2600  | 64k/core | 256k/core| 20M shared| DDR4   | 90W | 22 nm | 8     | 16      | 2014/9/8 | 939
+* [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2640-v3.c2868)
+* 2x [Supermicro X10RD-iNT](Logic%3a-X10RD-iNT)
+
 ### E5-2699 V3
 Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date     | MRSP
 ------|----------|----------|-----------|--------|------|-------|-------|---------|----------|-----
 2300  | 64k/core | 256k/core| 45M shared| DDR4   | 145W | 22 nm | 18    | 36      | 2014/9/8 | 4115
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2699-v3.c2904)
+* 2x PC parts
 
 ### W3520
 Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD  | Node  | Cores | Threads | Date 
