@@ -156,8 +156,14 @@ Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Thread
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2697-v2.c1671)
 * Ordered 10/27/1026
 
+### E5-2699 V3
+Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date     | MRSP
+------|----------|----------|-----------|--------|------|-------|-------|---------|----------|-----
+2300  | 64k/core | 256k/core| 45M shared| DDR4   | 145W | 22 nm | 18    | 36      | 2014/9/8 | 4115
+* [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2699-v3.c2904)
+
 ### W3520
-Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD  | Node  | Cores | Threads | Date
+Clock | L1 Cache | L2 Cache | L3 Cache | Memory | TPD  | Node  | Cores | Threads | Date 
 ------|----------|----------|----------|--------|------|-------|-------|---------|------
 2666  | 64k/core | 256k/core| 8M shared| DDR3   | 130W | 45 nm | 4     | 8       | 2009/3/30
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-w3520.c900)
