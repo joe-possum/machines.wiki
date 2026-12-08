@@ -161,7 +161,7 @@ Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD | Node  | Cores | Threads
 ------|----------|----------|-----------|--------|-----|-------|-------|---------|----------|-----
 2600  | 64k/core | 256k/core| 20M shared| DDR4   | 90W | 22 nm | 8     | 16      | 2014/9/8 | 939
 * [specs](https://www.techpowerup.com/cpu-specs/xeon-e5-2640-v3.c2868)
-* 2x [Supermicro X10RD-iNT](Logic%3a-X10RD-iNT)
+* 2x [Supermicro X10DRD-iNT](Logic%3a-Supermicro-X10DRD-iNT)
 
 ### E5-2699 V3
 Clock | L1 Cache | L2 Cache | L3 Cache  | Memory | TPD  | Node  | Cores | Threads | Date     | MRSP
