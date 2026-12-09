@@ -4,6 +4,12 @@
 * [website](https://sabaj.com.cn/products/pha-3)
 * Boxed nixi/z-wave
 
+# KVM Switch
+
+## HDMI
+### eKL eKL81HK
+* [Manual](https://github.com/user-attachments/files/36104701/pdf_kvm_81hk.pdf)
+
 # Sound Card
 ## ISA
 * [[Advanced Gravis Ultrasound Max 2.1]]
