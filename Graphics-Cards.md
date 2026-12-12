@@ -42,7 +42,7 @@ Bus          | Memory       | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL 
 -------------|--------------|----------|------------|---------|--------|--------|--------|--------|-----|-----------|
 PCIe 3.0 16x | 8192MB GDDR5 | 256      | 256.0 GB/s | 12      | 4.6    | 2.0    | 1.3    | 6.7    |     | 4/18 2017 |
 * [techpowerup specs](https://www.techpowerup.com/gpu-specs/sapphire-pulse-rx-580-8-gb.b4435)
-* [Odin](System%3a-Odin)
+* [Water Dragon](System%3a-Water-Dragon)
 
 ### Vega II
 Bus | Memory     | Bus bits | Bandwidth | DirectX | OpenGL | OpenCL | Vulkan | Shader | USD | Release  |
@@ -169,7 +169,7 @@ Bus          | Memory       | Bus bits  | Bandwidth  | DirectX | OpenGL | OpenCL
 PCIe 3.0 16x | 24 GB GDDR5X | 384       | 432.8 GB/s | 12      | 4.6    | 3.0    | 6.1  | 6.8    | 5999 | 10/1 2016 |
 * [specs](https://www.techpowerup.com/gpu-specs/quadro-p6000.c2865)
 * [STH review](https://www.servethehome.com/nvidia-quadro-p6000-high-end-workstation-graphics-card-review/)
-* Ordered 1/1 for [Odin](System%3a-Odin)
+* [Odin](System%3a-Odin)
 
 # WDC
 ### Basic VGA
