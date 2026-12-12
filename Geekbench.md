@@ -91,7 +91,7 @@
 |-------|---|------|-----|------|----|
 |[Earth Pig](System%3a-Earth-Pig)|[1376 / 13308](https://browser.geekbench.com/v7/cpu/756454)|[74946](https://browser.geekbench.com/v7/gpu/342830)|[121543](https://browser.geekbench.com/v7/gpu/342863)|[93193](https://browser.geekbench.com/v7/gpu/353716)|
 |Alienware|[1507 / 9302](https://browser.geekbench.com/v7/cpu/414080)|[96785](https://browser.geekbench.com/v7/gpu/192965)||[106257](https://browser.geekbench.com/v7/gpu/192976)|[112033](https://browser.geekbench.com/v7/gpu/192978)|
-|[Odin](System%3a-Odin)|[1279 / 7262](https://browser.geekbench.com/v7/cpu/936273)|[73594](https://browser.geekbench.com/v7/gpu/496424)||[48338](https://browser.geekbench.com/v7/gpu/426813)||
+|[Odin](System%3a-Odin)|[1279 / 7262](https://browser.geekbench.com/v7/cpu/936273)|[73594](https://browser.geekbench.com/v7/gpu/496424)||[27803<sup>*</sup>](https://browser.geekbench.com/v7/gpu/496451)||
 |[Earth Dog](System%3a-Earth-Dog) Linux|[1602 / 6952](https://browser.geekbench.com/v7/cpu/682288)|||[4865](https://browser.geekbench.com/v7/gpu/310558)|
 |[Earth Dog](System%3a-Earth-Dog) MacOS|[1506 / 6271](https://browser.geekbench.com/v7/cpu/540019)|[4386](https://browser.geekbench.com/v7/gpu/249356)|[5642](https://browser.geekbench.com/v7/gpu/249378)||
 |[Water Dragon](System%3a-Water-Dragon) Linux|[724 / 6050](https://browser.geekbench.com/v7/cpu/992929)|||[]()|
