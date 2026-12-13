@@ -1,7 +1,7 @@
 |Model|CPU|Clock|RAM|Machine|Boot|ID|
 |-----|---|-----|---|-------|----|---|
 |IIgs|WDC 65C816|2.8 MHz|8 MB|[Fire Tiger](System%3aFire-Tiger)|||
-|Macintosh LC III|Motorola 68030|25 MHz|[Water Monkey](System%3a-Water-Monkey)||||
+|Macintosh LC III|Motorola 68030|25 MHz||[Water Monkey](System%3a-Water-Monkey)|||
 |Quadra 650|Motorola 68040|33 MHz|136 MB|[Water Rooster](System%3a-Water-Rooster)||36|
 |Power Macintosh 9500|PowerPC 601|132 MHz|     |                              |     |67|
 |Power Macintosh 7500|PowerPC 601|100 MHz|96/1024 MB|[Wood Pig](System%3a-Wood-Pig)|Open FW 1.0.5|68|
