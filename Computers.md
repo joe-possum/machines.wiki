@@ -1,5 +1,6 @@
 * [[Apple Computers]]
 * [[Commodore Computers]]
+* [[Digital Computers]]
 * [[IBM PC Compatible and Wintel Computers]]
 * [[Tandy Computers]]
 
