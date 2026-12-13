@@ -14,6 +14,7 @@
 
 # EVGA
 * [EVGA 600 GD](PSU%3a-EVGA-600-GD)
+* [EVGA 1000 GT](PSU%3a-EVGA-1000-GT)
 
 # Frequency Inc.
 * [Frequency 200W](PSU%3a-Frequency-200W) --- internal AT
