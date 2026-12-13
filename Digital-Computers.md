@@ -1,4 +1,7 @@
 # Digital Equipment Corporation Computers
+## PDP-11
+
+## VAX
 ### VS46K-AB
-* Vaxstation 4000/60
+* VAXstation 4000/60
 * Location: Box 09
