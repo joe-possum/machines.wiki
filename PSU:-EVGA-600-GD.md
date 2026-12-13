@@ -5,5 +5,7 @@
 |--------|------|-------|-------|--------|
 | 18 A   | 18 A | 50 A  | 0.3 A | 2.5 A  |
 
+* 1x: Silverstone
+
 # Links
 * [[Power Supply Units]]
