@@ -16,3 +16,4 @@ Year | Flagship Workstation GPU | Architecture | VRAM | MRSP | eBay
 
 # Links
 * [nVidia Graphics Cards](Graphics-Cards#nvidia)
+* [[nVidia Titan Series GPU]]
