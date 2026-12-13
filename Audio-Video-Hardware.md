@@ -4,6 +4,9 @@
 * [website](https://sabaj.com.cn/products/pha-3)
 * Boxed nixi/z-wave
 
+# Graphics Cards
+* [[Graphics Cards]]
+ 
 # KVM Switch
 
 ## HDMI
