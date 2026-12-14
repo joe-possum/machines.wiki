@@ -9,5 +9,7 @@
 
 | System | GPU | FPS | Score | Min FPS | Max FPS |
 |--------|-----|-----|-------|---------|---------|
-| [Odin](System%3a-Odin) | [Quadra P6000](Graphics-Cards#p6000) | 113.2 | 4738 | 36.1 | 214.4 |
+| [Odin](System%3a-Odin) | [Quadra P6000](Graphics-Cards#p6000) | 113.2 | [4738](#odin-valley) | 36.1 | 214.4 |
 | [Thor](System%3a-Thor) | [FX 5800](Graphics-Cards#fx-5800) | 16.3 | 681 | 10.9 | 33.3 |
+
+### Odin Valley
