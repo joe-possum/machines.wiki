@@ -140,6 +140,14 @@ Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date
 1660  | 64k      | 2M       | DDR1   | 31W | 65 nm | 2     | 2       | 2006/1/5
 * [specs](https://www.techpowerup.com/cpu-specs/core-duo-t2300.c339)
 * [Fire Pig](System%3a-Fire-Pig)
+
+## Core 2 Quad
+### Q8200
+Clock | L1 Cache | L2 Cache | Memory | TPD | Node  | Cores | Threads | Date
+------|----------|----------|--------|-----|-------|-------|---------|------
+2333  | 64k/core | 4M       | DDR1-3 | 95W | 45 nm | 4     | 4       | 2008/8/31
+* [specs](https://www.techpowerup.com/cpu-specs/core-2-quad-q8200.c524)
+
 ## Xeon
 
 ### E5-2650 V2
