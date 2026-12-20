@@ -106,7 +106,7 @@
 |[Thor](System%3a-Thor)|[585 / 1843](https://browser.geekbench.com/v7/cpu/921204)|||||
 |[Galaxy Tab A8](Mobile%3a-Samsung-Galaxy-Tab-A8)|[423 / 1406](https://browser.geekbench.com/v7/cpu/342539)|[142](https://browser.geekbench.com/v7/gpu/160509)||[881](https://browser.geekbench.com/v7/gpu/160564)||
 |[Motorola Moto g24](Mobile%3a-Motorola-Moto-G24)|[388 / 1288](https://browser.geekbench.com/v7/cpu/330213)|[152](https://browser.geekbench.com/v7/gpu/155414)||[947](https://browser.geekbench.com/v7/gpu/155643)||
-
+|[Silverstone](System%3a-Silverstone)|[225 / 233](https://browser.geekbench.com/v7/cpu/1135067)||||
 ### Geekbench AI
 |Machine|CPU Core ML|CPU TensorFlow Lite|CPU ONNX|CPU OpenVINO|GPU Core ML|GPU TensorFlow Lite|GPU ONNX DirectML|Neural CoreML|
 |-------|-----------|-------------------|--------|------------|-----------|-------------------|-----------------|-------------|
