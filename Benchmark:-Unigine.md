@@ -4,7 +4,7 @@
 |--------|-----|-----|-------|---------|---------|
 | [Odin](System%3a-Odin) | [Quadra P6000](Graphics-Cards#p6000) | 190.8 | [4807](#odin-heaven) | 61.4 | 345.9 |
 | [Tyr](System%3a-Tyr) | [ RX 560](Graphics-Cards#rx-560) | 41.4 | [1043](#tyr-heaven) | 9.5 | 85.3 |
-| [Silverstone](System%3a-Silverstone) | [Quadro K5000](Graphics-Cards#k5000) | 26,6 | [671](#silverstone-heaven) | 7.4 | 54.4 |
+| [Silverstone](System%3a-Silverstone) | [Quadro K5000](Graphics-Cards#k5000) | 26.6 | [671](#silverstone-heaven) | 7.4 | 54.4 |
 | [Thor](System%3a-Thor) | [FX 5800](Graphics-Cards#fx-5800) | 16.1 | [406](#thor-heaven) | 6.0 | 31.6 |
 
 # Valley 1.0
@@ -14,7 +14,7 @@
 | [Odin](System%3a-Odin) | [Quadra P6000](Graphics-Cards#p6000) | 113.2 | [4738](#odin-valley) | 36.1 | 214.4 |
 | [Tyr](System%3a-Tyr) | [ RX 560](Graphics-Cards#rx-560) | 42.0 | [1756](#tyr-valley) | 21.9 | 75.0 |
 | [Thor](System%3a-Thor) | [FX 5800](Graphics-Cards#fx-5800) | 16.3 | [681](#thor-valley) | 10.9 | 33.3 |
-| [Silvestone](System%3a-Silverstone) | [Quadro K5000](Graphics-Cards#k5000) | 12.0 | [500](#silverstone-valley) | 3.1 | 23.8 |
+| [Silverstone](System%3a-Silverstone) | [Quadro K5000](Graphics-Cards#k5000) | 12.0 | [500](#silverstone-valley) | 3.1 | 23.8 |
 
 ## Odin Heaven
 ### System
