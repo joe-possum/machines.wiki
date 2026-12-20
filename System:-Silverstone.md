@@ -1,4 +1,4 @@
-* Chassis: Silverstone
+* Chassis: [Silverstone gd01b]
 * Logic: [ASUS P5W DH Deluxe](Logic%3a-ASUS-P5W-DH) 2006
 * CPU: [Pentium 4 640](CPUs#SL7Z8)
 * Video: [Quadro K5000](Graphics-Cards#k5000) 2012
