@@ -1,9 +1,10 @@
 * Chassis: Silverstone
-* Logic: [ASUS P5W DH Deluxe](Logic%3a-ASUS-P5W-DH)
+* Logic: [ASUS P5W DH Deluxe](Logic%3a-ASUS-P5W-DH) 2006
 * CPU: [Pentium 4 640](CPUs#SL7Z8)
-* Video: [ATI Mach 64](Graphics-Cards#mach64-ct)
+* Video: [Quadro K5000](Graphics-Cards#k5000) 2012
 
 # Multiboot
-* [Debian 12 64 bit](System-OS%3a-Silverstone-Debian-12-64-bit)
+* [Debian 11 32 bit](System-OS%3a-Silverstone-Debian-11-32-bit) 2021
+* [Debian 12 64 bit](System-OS%3a-Silverstone-Debian-12-64-bit) 2023
 
 # Notes
