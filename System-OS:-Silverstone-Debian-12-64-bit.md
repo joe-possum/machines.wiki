@@ -17,3 +17,13 @@
           `"Y$b._
               `"""
 ```
+
+# Raison d'etre
+Quadro K5000 requires nVidia 470 driver, which in turn requires Linux 6.1 kernel.  Debian 12 is last version with this kernel.  Geforce GTX 960 will require 580 driver, which is native to Debian 12, but which can be installed on Debian 13.
+
+# Notes
+### Installing nVidia 470 driver
+Add contrib non-free to apt sources.
+```
+apt install linux-headers-$(uname -r) nvidia-tesla-470-driver
+```
