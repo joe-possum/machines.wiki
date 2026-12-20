@@ -118,6 +118,13 @@ PCIe 1.0 16x | 512 M GDDR3 | 128      | 22.4 GB/s | 11.1    | 3.3    | 1.1    | 
 * Boxed nixi/z-wave
 *very noisy*
 
+### GTX 960
+Bus          | Memory    | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | CUDA | Shader | USD | Release   |
+-------------|-----------|----------|------------|---------|--------|--------|--------|------|--------|-----|-----------|
+PCIe 3.0 16x | 4GB GDDR5 | 128      | 112.2 GB/s | 12      | 4.6    | 3.0    | 1.4    | 5.2  | 6.8    | 999 | 3/10 2015 |
+* [specs](https://www.techpowerup.com/gpu-specs/asus-strix-gtx-960-directcu-ii-oc-4-gb.b3240)
+* Ordered 12/20 for [Silverstone](System%3a-Silverstone)
+
 ### GTX Titan X
 Bus          | Memory     | Bus bits | Bandwidth  | DirectX | OpenGL | OpenCL | Vulkan | CUDA | Shader | USD | Release   |
 -------------|------------|----------|------------|---------|--------|--------|--------|------|--------|-----|-----------|
