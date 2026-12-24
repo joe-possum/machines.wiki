@@ -25,5 +25,24 @@
 * [Geekbench 6](Geekbench#geekbench-6) --- 1310 / 6495
 * [Geekbench 7](Geekbench#geekbench-7) --- 1279 / 7262
 
+# lsblk -o NAME,SERIAL,PTTYPE,SIZE,PARTTYPENAME,MOUNTPOINT
+```
+NAME        SERIAL       PTTYPE   SIZE PARTTYPENAME         MOUNTPOINT
+sda         2K1020085300 dos    476.9G                      
+├─sda1                   dos     97.7G HPFS/NTFS/exFAT      
+├─sda2                   dos        1K Extended             
+├─sda5                   dos    363.3G Linux                /mnt/debian10
+└─sda6                   dos       16G Linux swap / Solaris 
+sdb         2K1020085299 dos    476.9G                      
+└─sdb1                   dos    476.9G Linux                /mnt/Customers
+sdc         2K1120196980 dos    476.9G                      
+└─sdc1                   dos     23.3G Linux                
+sdd         2L03292B76Y2 dos    476.9G                      
+└─sdd1                   dos    476.9G Linux                /mnt/asus-data
+nvme0n1     23423K800384 dos    931.5G                      
+├─nvme0n1p1              dos    915.6G Linux                /
+├─nvme0n1p2              dos        1K W95 Ext'd (LBA)      
+└─nvme0n1p5              dos       16G Linux swap / Solaris [SWAP]
+```
 # Links
 * [[IBM PC Compatible and Wintel Computers]]
