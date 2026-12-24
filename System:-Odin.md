@@ -25,7 +25,7 @@
 * [Geekbench 6](Geekbench#geekbench-6) --- 1310 / 6495
 * [Geekbench 7](Geekbench#geekbench-7) --- 1279 / 7262
 
-# lsblk -o NAME,SERIAL,PTTYPE,SIZE,PARTTYPENAME,MOUNTPOINT
+### lsblk -o NAME,SERIAL,PTTYPE,SIZE,PARTTYPENAME,MOUNTPOINT
 ```
 NAME        SERIAL       PTTYPE   SIZE PARTTYPENAME         MOUNTPOINT
 sda         2K1020085300 dos    476.9G                      
