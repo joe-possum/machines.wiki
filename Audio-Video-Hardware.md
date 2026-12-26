@@ -6,6 +6,7 @@
 
 # EDID Emulator
 ### ConnectPro DVI-EDID
+[User Manual](https://github.com/user-attachments/files/36859027/DVI.Emulator.user.manual.pdf)
 
 # Graphics Cards
 * [[Graphics Cards]]
